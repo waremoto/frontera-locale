@@ -1,5 +1,7 @@
 # Frontera Online — locale tables
 
+[![validate](https://github.com/waremoto/frontera-locale/actions/workflows/validate.yml/badge.svg)](https://github.com/waremoto/frontera-locale/actions/workflows/validate.yml)
+
 Every line of text the game [Frontera Online](https://rompe.maremoto.dev) shows a player, in every language it
 speaks. Fix a typo, improve a translation or start a new language with a pull request; the game picks up merged
 changes on its next update.
