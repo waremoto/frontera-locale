@@ -1,0 +1,25 @@
+# CRAFT-JOBS.2a - every refusal door 2 and tempering can answer (Simulation/Crafting/Jobs/CrafterRefusals.cs), plus the Kafra Link lines for a fine craft. es/ and pt/ carry the same keys (NpcLocaleParityTests); CraftJobsLocaleTests pins coverage.
+# Each line is read in a toast: one short sentence, two lines at most (docs/reference/writing-voice.md).
+
+[craftjobs.refusal]
+disabled = "The crafting jobs are closed right now."
+lent = "A body on loan cannot craft."
+workshop_only = "Only the Kafra workshop makes that."
+need_blade = "You need Smith Blade Weapon for blades."
+need_blunt = "You need Smith Blunt Weapon for maces."
+need_piercing = "You need Smith Piercing Weapon for spears."
+need_brew = "You need Pharmacy to brew."
+need_binding = "That weapon also needs Weapon Binding."
+need_oridecon = "That tier needs Oridecon Research."
+need_stone_skill = "Stones need Enchanted Stone Craft."
+bad_stone = "That is not an element stone."
+bad_qty = "Weapons come one at a time; a batch has a limit."
+no_crafter = "That crafter is not on your account, or is away."
+forge_later = "The forge game is not open yet."
+forge_busy = "You already have a forge order open."
+unknown_temper = "There is no such tempering."
+need_temper = "You need the tempering skill for that."
+
+[craftjobs.link]
+excellent = "Excellent work!"
+masterpiece = "Masterpiece!"

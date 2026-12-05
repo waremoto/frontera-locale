@@ -1,0 +1,17 @@
+# ROM-313.6 - the Rhythm Attack tutorial window (RhythmAttackWindow). Mirrored to the client by Regenerate Locale Mirror.
+
+[ui.rhythm]
+title = "Rhythm Attack"
+lead = "Click again just as your next attack comes up to keep full speed. Perfect timing can also land a critical."
+practice = "Practice"
+bar = "Show the bar in combat"
+sound = "Timing sounds"
+continue = "Continue"
+cap_click = "Click the stage as the marker meets the gold line."
+cap_perfect = "Perfect"
+cap_good = "Good"
+cap_normal = "Normal: the attack still lands"
+cap_ontime = "On time: Perfect"
+cap_early = "A little early: Good, it waits for the swing"
+cap_late = "A little late: still Good"
+cap_none = "No click: a normal attack, nothing lost"

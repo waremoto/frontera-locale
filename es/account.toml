@@ -1,0 +1,74 @@
+# ACCOUNT-ROSTER.2.10 - las lineas del roster de la cuenta (lineas del Kafra Link, raiser "account"). Redaccion PROVISIONAL: el operador juzga el tono.
+# Mismas claves y mismos {0} que en/ (NpcLocaleParityTests). {0} es el nombre del companero. Cada linea, con un nombre de 24 caracteres, cabe en 60.
+
+[account.called]
+title = "{0} llegó."
+body = "Trajo un sándwich. Ya se comió la mitad."
+
+[account.dismissed]
+title = "{0} volvió con la Kafra."
+body = "Tu asiento sigue tibio."
+
+[account.down]
+title = "{0} cayó."
+body = "Una Hoja de Yggdrasil ayudaría."
+
+[account.rested.dead]
+title = "{0} volvió cojeando a la Kafra."
+body = "Hay sopa."
+
+[account.rested.map]
+title = "{0} se quedó afuera."
+body = "El pasillo es angosto."
+
+[account.rested.duel]
+title = "{0} se sienta esta ronda."
+body = "Alguien tiene que cuidar los abrigos."
+
+[account.refusal]
+own-main = "Ya estás aquí. Llama a otro."
+already-live = "{0} ya anda por ahí."
+call-pending = "{0} todavía se ata las botas."
+not-found = "Ese puesto es una silla vacía."
+load-failed = "La lista se atascó. Intenta otra vez."
+not-called = "No hay nadie afuera. Nada que despachar."
+cap-reached = "La banca está llena. Alguien se sienta."
+on-cooldown = "Con calma. La tetera sigue caliente."
+map-cap = "El pasillo es muy angosto para compañía."
+party-duel = "Nada de compañía en duelo. Espera la campana."
+in-combat = "En plena pelea no. Respira primero."
+possessing = "Estás dentro de otro. Sal primero."
+target-possessed = "Alguien más maneja a {0}."
+no-kafra = "Busca una Kafra primero."
+busy = "Manos ocupadas. Intenta en un momento."
+swap-pending = "Un cambio a la vez."
+zone-locked = "Aquí afuera está muy duro para cambiar."
+party-full = "El grupo no tiene silla para ese cambio."
+no-slot = "Todos los puestos están ocupados."
+training-off = "Hoy nadie entrena."
+rate-limited = "Más despacio. La lista no da abasto."
+unavailable = "Esa puerta está cerrada ahora."
+
+# ACCOUNT-ROSTER.3 - la puerta de la Kafra, el cambio de principal, el segundo personaje. Redaccion PROVISIONAL.
+[account.menu]
+account = "Personajes"
+
+[account.swap]
+cancelled = "Nadie cambió de lugar."
+
+[account.swap.start]
+title = "Cambiando de lugar con {0}."
+body = "Quédate quieto."
+
+[account.swap.done]
+title = "{0} va al frente."
+body = "Los demás lo siguen."
+
+[account.created]
+title = "{0} está en la lista."
+body = "Botas nuevas. Aún duras."
+
+# ACCOUNT-ROSTER.4.1 - Training. Wording PROVISIONAL.
+[account.trained]
+title = "{0} volvió del patio."
+body = "Adolorido. Más afilado. Con hambre."

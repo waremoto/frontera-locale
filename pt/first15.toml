@@ -1,0 +1,23 @@
+# FIRST-15.1c.5 - as linhas de uma partida first-15 (docs/FIRST-15-IMPL.md). Mesmas chaves e mesmos {N} que en/ (NpcLocaleParityTests).
+# Cada valor cabe em duas linhas de 60 caracteres (First15LineBudgetTests). Todas as chaves sao enviadas pelo SERVIDOR; nenhuma chega ao espelho do cliente.
+
+[first15]
+nursery_card_offer = "Experimente sua carta de Poring. Jogue-a em uma célula próxima."
+nursery_card_done = "Seu Poring chegou. Experimente lutar ao lado dele."
+ob0 = "Um Poporing comeu uma faca! Quer pegar de volta?"
+ob2 = "Ai. Tente os Primeiros Socorros."
+ob3 = "Que lamina boa!"
+ob4 = "Jellopy! Mais algumas = uma faca melhor."
+ob6 = "Isso é uma conta. Você vai ter uma."
+ob8 = "Job 10! Qualquer Kafra troca seu job."
+fb1 = "Clique em um Poring para lutar."
+fb3 = "Sem faca ainda? Continue caçando Porings."
+fb4 = "Porings soltam Jellopy. Junte algumas."
+lore1 = "Os enxames estão cada vez maiores."
+lore2 = "A Kafra Corp mantém o mundo funcionando."
+hk2 = "Quer um parceiro?"
+
+# FIRST-15.4.3 - the "Equip?" card the equip: show raises (CLIENT-side words, mirrored to RebuildClient/Assets/Resources/Locale by Ragnarok > Localization > Regenerate Locale Mirror).
+[ui.first15]
+equip_title = "Equipar?"
+equip_action = "Equipar"

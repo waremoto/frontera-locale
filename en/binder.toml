@@ -1,0 +1,32 @@
+# ROM-323.5.1 (card-album BN.2b) - the Binder window's client words. Mirrored to RebuildClient/Assets/Resources/Locale by
+# LocaleMirror (prefix ui.). Source-of-truth locale: es/ and pt/ carry the same keys and the same {N} placeholders (NpcLocaleParityTests).
+# PROVISIONAL wording; every line is short (show, don't tell). {0}/{1} in found_of = found, total; level_chapter = level, chapter name.
+
+[ui.binder]
+search = "Search"
+title = "Binder"
+refused = "This client is too old for the Binder. Update to open it."
+off = "The Binder is closed on this server."
+loading = "Opening the Binder..."
+found_of = "{0} / {1} found"
+seen_n = "{0} seen"
+unlocked_n = "{0} unlocked"
+mastered_n = "{0} mastered"
+filter_all = "All"
+filter_found = "Found"
+filter_seen = "Seen"
+filter_sealed = "Sealed"
+filter_boss = "Boss"
+sort_chapter = "By chapter"
+sort_name = "By name"
+chapter_all = "All chapters"
+none = "No pages match."
+pick = "Pick a page."
+level_chapter = "Lv {0} - {1}"
+boss = "BOSS"
+mark_found = "Found"
+mark_seen = "Seen"
+mark_sealed = "Sealed"
+hint_seen = "You met it. Its card is still out there."
+hint_sealed = "Not met yet."
+chapterless = "Elsewhere"

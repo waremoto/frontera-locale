@@ -1,0 +1,29 @@
+# FIRST-15.1c.5 - the lines a first-15 run raises (docs/FIRST-15-IMPL.md; design/rompe-sandbox.md 4.2). Source-of-truth locale: es/ and pt/ carry the same keys
+# and the same {N} placeholders (NpcLocaleParityTests). Every value fits two drawn lines of 60 characters (First15LineBudgetTests): show, don't tell.
+#
+# All keys are SERVER-raised (resolved per account language, sent as the notification text). None starts with a client-mirrored prefix (ui., job., kafra.sign,
+# express.sign.), so none reaches RebuildClient/Assets/Resources/Locale - except the two CLIENT words under [ui.first15] at the end of this file (FIRST-15.4.3).
+#
+# ob0, ob2, ob3, ob4, ob6, ob8 = the step lines (ob.5 has none; ob.7's "Ready to craft!" is LEDGER's). fb* = the hint a timeout raises when it skips a step.
+# lore* = the two world lines, on a cooldown. hk2 = the account-of-two offer (hk.2).
+
+[first15]
+nursery_card_offer = "Try your Poring card. Throw it onto a nearby cell."
+nursery_card_done = "Your Poring is here. Try fighting alongside it."
+ob0 = "A Poporing ate a knife! Get it back?"
+ob2 = "Ouch. Try First Aid."
+ob3 = "Nice blade!"
+ob4 = "Jellopy! A few more = a better knife."
+ob6 = "That's an account. You'll have one."
+ob8 = "Job 10! Any Kafra can change your job."
+fb1 = "Click a Poring to fight it."
+fb3 = "No knife yet? Keep hunting Porings."
+fb4 = "Porings drop Jellopy. Gather a few."
+lore1 = "Swarms keep getting bigger."
+lore2 = "Kafra Corp keeps the world running."
+hk2 = "Want a partner?"
+
+# FIRST-15.4.3 - the "Equip?" card the equip: show raises (CLIENT-side words, mirrored to RebuildClient/Assets/Resources/Locale by Ragnarok > Localization > Regenerate Locale Mirror).
+[ui.first15]
+equip_title = "Equip?"
+equip_action = "Equip"

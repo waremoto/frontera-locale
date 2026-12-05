@@ -1,0 +1,114 @@
+# CLASSIC-RETURN lane A - Spanish (neutral Latin American). Same keys as ../en/jobs.toml.
+
+[job.name]
+0 = "Novice"
+1 = "Swordsman"
+2 = "Archer"
+3 = "Mage"
+4 = "Acolyte"
+5 = "Thief"
+6 = "Merchant"
+7 = "Knight"
+8 = "Wizard"
+9 = "Priest"
+10 = "Hunter"
+11 = "Assassin"
+12 = "Blacksmith"
+13 = "Crusader"
+14 = "Sage"
+15 = "Bard"
+16 = "Dancer"
+17 = "Monk"
+18 = "Rogue"
+19 = "Alchemist"
+20 = "Super Novice"
+26 = "Ultra Novice"
+
+[job.pitch]
+0 = "Todos empiezan aquí. Aprende lo básico y elige tu camino."
+1 = "Primera línea. Aguanta los golpes y golpea a la multitud."
+2 = "Se queda atrás y dispara a distancia."
+3 = "Frágil, pero domina el fuego, el hielo y el rayo."
+4 = "Cura y apoya a todo el grupo."
+5 = "Rápido y sigiloso. Ataca primero y ataca dos veces."
+6 = "Carga el botín y regatea por más."
+7 = "Caballería pesada con lanza y mucho daño."
+8 = "Lanza enormes hechizos de área que limpian una sala."
+9 = "Gran sanador que bendice y sostiene la línea."
+10 = "Trampas y halcones, letal a distancia."
+11 = "Dos hojas y veneno; se va antes de que lo veas."
+12 = "Forja equipo y maneja un martillo poderoso."
+13 = "Escudo y lanza sagrados que protegen al grupo."
+14 = "Estudia los elementos y doblega la magia."
+15 = "Toca canciones que fortalecen a todo el grupo."
+16 = "Bailes que bendicen a aliados y estorban a enemigos."
+17 = "Puños, combos y esferas espirituales."
+18 = "Roba, apuñala por la espalda y abre cualquier cerradura."
+19 = "Prepara pociones y lanza bombas."
+20 = "Empieza temprano y prueba un poco de todo."
+26 = "Reúne todos los árboles de habilidades, una habilidad a la vez."
+
+[job.step]
+keep = "Conservas: nivel base, stats y habilidades aprendidas."
+lose = "Tu nivel de trabajo vuelve a 1. Tu equipo se quita,\npero sigue siendo tuyo."
+notopen = "Aún no disponible."
+maintenance = "Las pruebas de gremio cierran hoy.\nKafra Corporation tramita tu cambio."
+done = "Listo. Bienvenido, {0}."
+
+[job.step.next]
+1 = "Siguiente: Knight o Crusader en el nivel de trabajo 40."
+2 = "Siguiente: Hunter, Bard o Dancer en el nivel de trabajo 40."
+3 = "Siguiente: Wizard o Sage en el nivel de trabajo 40."
+4 = "Siguiente: Priest o Monk en el nivel de trabajo 40."
+5 = "Siguiente: Assassin o Rogue en el nivel de trabajo 40."
+6 = "Siguiente: Blacksmith o Alchemist en el nivel de trabajo 40."
+
+[job.step.confirm]
+title = "¿Cambiar a {0}?"
+body = "Tu nivel de trabajo vuelve a 1 y puede que se desequipe alguna pieza. El cambio es permanente."
+yes = "Sí, cambiar"
+no = "Espera, volver"
+
+[job.refusal]
+level = "Aún no tienes el nivel de trabajo suficiente para ese trabajo."
+notopen = "Ese trabajo aún no está disponible."
+branch = "Ese trabajo no se deriva del tuyo actual."
+other = "Ese cambio de trabajo no es posible ahora."
+invalid = "La opción venció. Abre la lista de jobs con una Kafra."
+nokafra = "Debes estar junto a una Kafra para cambiar de trabajo."
+
+[ui]
+back = "Atrás"
+next = "Siguiente"
+replay = "Repetir"
+step = "Paso {0} de {1}"
+eligible_job_change = "¡Nivel de trabajo 10! Habla con cualquier Kafra para cambiar de trabajo."
+
+[ui.conversation]
+title = "Conversación"
+leave = "Salir"
+enter = "Espacio"
+
+
+[ui.job_change]
+title = "Elige un trabajo"
+become = "Elegir"
+maintenance = "Sin prueba"
+close = "Cerrar"
+pick_hint = "Elige un trabajo. Cada tarjeta te muestra con él puesto."
+
+[ui.explainer.jobs]
+title = "El camino"
+1 = "Empiezas como Novice."
+2 = "Pelea fuera de la ciudad hasta llegar al nivel de trabajo 10."
+3 = "Con nivel de trabajo 10, cualquier Kafra tramita tu primer trabajo."
+4 = "El nivel de trabajo 40 abre el segundo trabajo. El 50 da todos los puntos."
+5 = "Todo el árbol de habilidades de tu trabajo es tuyo para comprar con puntos."
+
+[ui.explainer.supernovice]
+title = "Super Novice"
+1 = "Una Kafra puede adelantarte al nivel base 20 como Super Novice."
+2 = "En el nivel base 30, tu EXP espera mientras eliges."
+3 = "Quédate y llega a 99 para ser Ultra Novice con todos los árboles. O toma un primer trabajo en el nivel base 30."
+4 = "Pídeselo a cualquier Kafra y partes a Comodo, donde entrenan los Super Novice."
+5 = "Para volver, camina al este por la cueva de Mao, o paga a una Kafra para que te teletransporte."

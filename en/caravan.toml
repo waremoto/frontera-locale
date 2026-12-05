@@ -1,0 +1,59 @@
+# CARAVAN-LAYER.3.5 - the caravan's lines. {0}.. are string.Format slots. Every line is at most two drawn lines; a sign is one.
+
+[caravan.offer]
+staging = "A caravan leaves for {0}. Escort it?"
+launch = "The caravan to {0} is rolling. Join the road?"
+
+[caravan.refuse]
+disabled = "The caravan is not running."
+none = "No caravan on this road."
+admin = "Only an admin can do that."
+full = "That side is full."
+bandits_only = "Raids on this road are for bandits only."
+version = "Update your client to use the caravan."
+consign = "Cargo consigning opens soon."
+
+[caravan.result]
+arrived_paid = "The wagon reached {0}. You earned {1} zeny."
+arrived = "The wagon reached {0}."
+broken_paid = "The wagon fell. Your share: {0} zeny."
+broken = "The wagon fell."
+stalled = "The wagon stalled on the road. No pay."
+stopped = "The caravan was called off."
+
+[caravan.consign]
+not_built = "Cargo consigning opens soon."
+empty = "You have nothing to consign."
+done = "{0} loaded on the wagon."
+fee = "The wagon takes {0} zeny."
+refuse_off = "The caravan desk is closed."
+refuse_norun = "No wagon is loading here now."
+refuse_nodesk = "Ask the Kafra for the caravan again."
+refuse_stack = "That cargo is not in your warehouse."
+refuse_count = "The warehouse cannot send that many."
+refuse_full = "The wagon is full."
+refuse_share = "You already have your share of the wagon."
+refuse_poor = "You need {0} zeny for the fee."
+refuse_missing = "That cargo just left your warehouse."
+refuse_busy = "The warehouse is busy. Try again."
+refuse_far = "Stay close to the Kafra."
+arrived = "Your goods reached {0}."
+spilled = "The wagon fell. Your goods lie on the road."
+returned = "The run was called off. Goods and fee are back."
+refunded = "{0} zeny of wagon fee returned."
+
+[caravan.sign]
+1 = "Wagon to {0}. Mind the road."
+2 = "Bound for {0}. Bring a sword."
+3 = "{0} run. Room for guards."
+4 = "Heading to {0}. Hired hands welcome."
+5 = "Kafra freight, {0}-bound."
+6 = "To {0}, slow and steady."
+7 = "{0} or bust."
+8 = "Cargo for {0}. Do not poke."
+9 = "Next stop: {0}."
+10 = "Rolling to {0}. Walk beside us."
+11 = "{0} supplies on board."
+12 = "Escorts wanted for {0}."
+13 = "Long road to {0} today."
+14 = "Wheels turning for {0}."

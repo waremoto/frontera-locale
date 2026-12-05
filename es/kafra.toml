@@ -1,0 +1,127 @@
+# CLASSIC-RETURN lane A - Spanish (neutral Latin American). Same keys as ../en/kafra.toml.
+
+[kafra]
+sign = "¿Eres nuevo? Háblame."
+welcome = "Bienvenido a la Corporación Kafra~ ¿En qué puedo ayudarte hoy?"
+notmine = "Tu ficha está en {0}. Aun así puedo ayudarte."
+
+[kafra.menu]
+guide = "¿Qué debo hacer ahora?"
+save = "Guardar"
+storage = "Usar almacén"
+teleport = "Servicio de teletransporte"
+cart = "Alquilar carreta"
+falcon = "Alquilar halcón"
+ultra = "Ser un Ultra Novice"
+services = "Servicios Kafra"
+workshop = "Taller"
+market = "Mercado"
+caravan = "Caravana"
+drill = "Llamar a un Simulacro"
+cancel = "Cancelar"
+
+[kafra.where]
+prontera = "en la ciudad de Prontera"
+alberta = "en la ciudad de Alberta"
+morocc = "en la ciudad de Morroc"
+geffen = "en la ciudad de Geffen"
+payon = "en la ciudad de Payon"
+archer = "en la Aldea de los Arqueros"
+orcdun = "frente a la Mazmorra Orca"
+izlude = "en el pueblo de Izlude"
+comodo = "en el pueblo de Comodo"
+aldebaran = "en la ciudad de Aldebaran"
+
+[kafra.save]
+done = "Tu punto de reaparición quedó guardado {0}. Gracias por usar el Servicio Kafra."
+
+[kafra.storage]
+locked = "Lo siento, el almacén Kafra requiere Maestría Básica nivel 5. Vuelve cuando tengas más nivel."
+bulk = "Los bienes a granel van al almacén de la ciudad."
+
+[kafra.teleport]
+choose = "Por favor, elige tu destino."
+cost = "Ese viaje cuesta {0} zeny. ¿Te envío?"
+pay = "Sí, envíame"
+poor = "Lo siento, ese viaje cuesta {0} zeny y no te alcanza."
+
+[kafra.dest]
+izlude = "Izlude - {0}z"
+geffen = "Geffen - {0}z"
+payon = "Payon - {0}z"
+morocc = "Morroc - {0}z"
+orc = "Mazmorra Orco - {0}z"
+alberta = "Alberta - {0}z"
+prontera = "Prontera - {0}z"
+comodo = "Comodo - {0}z"
+paros = "Faro de Paros - {0}z"
+aldebaran = "Al De Baran - {0}z"
+mjolnir = "Fosa de Mjolnir - {0}z"
+archer = "Aldea de los Arqueros - {0}z"
+juno = "Juno - {0}z"
+
+[kafra.cart]
+offer = "El alquiler de una carreta cuesta 850 zeny. ¿Te parece bien?"
+yes = "Sí"
+no = "No"
+poor = "Ay, no tienes suficiente dinero. Vuelve con al menos 850 zeny."
+
+[kafra.falcon]
+offer = "El alquiler de un halcón cuesta 800 zeny. ¿Te parece bien?"
+poor = "Ay, no tienes suficiente dinero. Vuelve con al menos 800 zeny."
+
+[kafra.guide]
+novice = "Puedo marcar un campo de caza cercano. Tu primer oficio se desbloquea en el nivel de trabajo 10."
+road = "Ver clases"
+hunt = "Buscar monstruos"
+hunt_marked = "Marqué un lugar de caza cercano."
+hunt_none = "No encontré un lugar de caza seguro cerca."
+super_q = "Sobre el Super Novice"
+super = "Algunos aventureros se adelantan como Super Novice. Te muestro cómo."
+back = "Atrás"
+firstjob = "El nivel de trabajo 40 abre tu segundo trabajo. El 50 te da todos los puntos."
+nooffer = "Ahora no tengo nada que tramitar para ti. ¡Sigue aventurándote!"
+far = "Has llegado lejos, aventurero. Sigue adelante, te estoy animando."
+jobless = "Reúne habilidades del mundo mientras avanzas. Maestros y misiones te encontrarán."
+ready = "Estás listo para un trabajo."
+choose = "Elegir un trabajo"
+
+[kafra.sn]
+pitch = "Super Novice: nivel base 20, una build lista con equipo y un viaje a Comodo. ¿Quieres ir?"
+yes = "Sí, envíame"
+no = "Ahora no"
+certain = "Esto cambia tu clase hoy y te lleva a Comodo. ¿Listo?"
+go = "Llévame allí"
+later = "Cuando quieras. Aquí estaré."
+brief1 = "Bienvenido a Comodo. Los Marin rondan la playa y los Thara Frog esperan junto a las puertas de las cuevas."
+brief2 = "Golpea multitudes con tus habilidades de área. Caer aquí no te cuesta nada hasta el nivel base 30."
+elsewhere = "Tu zona de entrenamiento es {0}. Pelea allí hasta el nivel base 30."
+road = "Camina al este por la cueva de Mao hasta el camino, o te teletransporto a Morroc por {0}z."
+peco = "Un chofer de Peco puede llevarte por menos."
+thirty = "Nivel base 30. Tu EXP espera tu elección."
+
+[kafra.ultra]
+warn = "Ser Ultra Novice es <color=#FF0000>permanente</color>. Conservas nivel, stats, equipo y habilidades, pero nunca más cambiarás de clase."
+gain = "A cambio, un Ultra Novice puede reunir habilidades de todos los maestros de este mundo."
+tell = "Cuéntame más"
+ready = "Estoy listo"
+never = "Olvídalo"
+more = "Hoy no cambia nada salvo tu clase. Tu clase anterior sigue siendo el nombre con que el mundo te conoce."
+certain = "¿Estás completamente seguro? Una vez hecho, no hay vuelta atrás."
+yes = "Sí, hazme Ultra Novice"
+no = "No, espera"
+later = "Tómate tu tiempo. Aquí estaré cuando estés listo."
+done = "Está hecho. Bienvenido a las filas de los Ultra Novice, aventurero."
+
+# CR.9.10 - signs floated over the three Comodo cave gates (Script/Npcs/ComodoGates.txt). Under ui.* because the client
+# mirrors only ui.*, job.* and kafra.sign (LocaleMirror.Prefixes); the sign text travels as the key.
+[ui.sign]
+gate_karu = "Karu, la Cueva Oeste: acechan Medusas de nivel 79. Vuelve más fuerte."
+gate_ruande = "Cueva Ruande: monstruos de hasta nivel 60. No es para el nivel base 30."
+gate_mao = "Mao, la Cueva Este: monstruos de hasta nivel 45 y el camino de salida."
+
+[kafra.drill]
+started = "Simulacro llamado!\nLa manada de Poring viene."
+cooldown = "Ya se llamo uno aqui\nhace poco. Espera."
+busy = "Ya hay una batalla en\neste mapa. Unete!"
+no = "Ahora no.\nIntenta pronto."

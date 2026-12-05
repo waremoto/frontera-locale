@@ -1,0 +1,9 @@
+# OPEN-PATH OP.5.3 — the liberation plaque's dialogue keys (reference/ui-npc-dialogues.md
+# §Localization, design/ultra-open-path.md §6.2). Source of truth locale: every key here must
+# also exist, with the same {N} placeholder set and balanced rich-text tags, in ../es/ and ../pt/
+# — see NpcLocaleParityTests. Read by GameConfig/ServerData/Script/Npcs/OpenPath/LiberationPlaques.txt.
+
+[liberation]
+intro = "The city stands again because people like you fought for it. I have one gift left from the old order — pick what calls to you."
+none_qualify = "I have nothing left to teach you right now — you already carry everything I could offer, or you are not yet ready for what remains. Come back when that changes."
+granted = "Learn it well. The city will not forget what you did here."

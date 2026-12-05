@@ -1,0 +1,38 @@
+# Mesmas chaves e mesmos {N} que en/ (NpcLocaleParityTests). Texto PROVISORIO: o operador julga o tom contra docs/reference/writing-voice.md.
+# Uma linha, no maximo 140 caracteres. Sem acentos, como o resto deste idioma.
+
+[groups.duel]
+own_character = "Voce nao pode duelar com o seu proprio personagem."
+own_side = "Um dos seus personagens esta do outro lado."
+
+# GROUPS.2a.9 - o limite do grupo e as opcoes so do lider. Texto PROVISORIO, uma linha cada.
+[groups.party]
+full = "O grupo esta cheio."
+not_leader = "So o lider pode mudar isto."
+
+# GROUPS.3a.12 - as linhas da guilda. Texto PROVISORIO, uma linha cada.
+[groups.guild]
+invited = "Voce foi convidado para uma guilda. Abra a janela da guilda para responder."
+joined = "Voce entrou na guilda."
+left = "Voce saiu da guilda."
+kicked = "Voce foi removido da guilda."
+promoted = "Voce foi promovido na guilda."
+demoted = "Seu cargo na guilda foi reduzido."
+disbanded = "Sua guilda foi dissolvida."
+full = "A guilda esta cheia."
+cooldown = "Voce precisa esperar antes de entrar em outra guilda."
+not_officer = "Somente um oficial da guilda pode fazer isso."
+not_member = "Voce nao esta em uma guilda."
+
+# GROUPS.4a.7 - as linhas da fundacao: uma por condicao, depois ready / done / skipped. Texto PROVISORIO, uma linha cada.
+[groups.found]
+accounts = "Seu grupo precisa de {0} contas diferentes."
+time = "Seu grupo precisa de {0} horas juntos."
+feats = "Seu grupo precisa de {0} feitos em conjunto."
+fee = "Fundar uma guilda custa {0} zeny."
+not_leader = "Somente o lider do grupo pode fundar uma guilda."
+in_guild = "Voce ja esta em uma guilda."
+name = "Escolha outro nome de guilda, de 3 a 24 letras."
+ready = "Seu grupo pode virar uma guilda!"
+done = "Seu grupo virou uma guilda!"
+skipped = "{0} membros ficam na propria guilda."

@@ -1,0 +1,16 @@
+Frontera Online locale tables
+
+Copyright (c) 2026 waremoto and the Frontera Online translators
+
+The text in en/, es/, pt/ and every other language folder of this repository is
+licensed under the Creative Commons Attribution 4.0 International licence
+(CC BY 4.0): https://creativecommons.org/licenses/by/4.0/
+Full legal code: https://creativecommons.org/licenses/by/4.0/legalcode
+
+You may copy, change and share the text for any purpose, including commercially,
+as long as you credit "Frontera Online translators" and link to this repository.
+
+The scripts in tools/ are licensed separately under the MIT licence; see tools/LICENSE.
+
+By opening a pull request you agree that your contribution is released under these
+same licences.

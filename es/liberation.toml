@@ -1,0 +1,8 @@
+# OPEN-PATH OP.5.3 — the liberation plaque's dialogue keys. Neutral Latin-American Spanish
+# ("tú" register, never "vos"). Must match ../en/liberation.toml exactly by key name, {N}
+# placeholder set and balanced rich-text tags — see NpcLocaleParityTests.
+
+[liberation]
+intro = "La ciudad se levanta de nuevo porque gente como tú luchó por ella. Me queda un último regalo del viejo orden — elige lo que te llame."
+none_qualify = "No tengo nada más que enseñarte por ahora — ya llevas contigo todo lo que podía ofrecerte, o aún no estás listo para lo que queda. Vuelve cuando eso cambie."
+granted = "Apréndelo bien. La ciudad no olvidará lo que hiciste aquí."

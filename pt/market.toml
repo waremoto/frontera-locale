@@ -1,0 +1,48 @@
+# KAFRA-BOARD.5 - texto do servidor para o Quadro. Mesmas chaves e mesmos {N} que en/ (NpcLocaleParityTests + MarketLocaleTests). No maximo 140 caracteres por valor.
+
+[market.refuse]
+starting = "O Quadro esta abrindo. Tente em um momento."
+disabled = "O Quadro esta fechado por enquanto."
+nosession = "Fale com uma Kafra em uma cidade para usar o Mercado."
+nokafra = "Voce esta longe demais da Kafra."
+wrongcity = "Esse e o Quadro de outra cidade."
+notsupported = "O Quadro ainda nao aceita isso."
+badprice = "Esse preco nao e permitido."
+badquantity = "Essa quantidade nao e permitida."
+overflow = "Essa ordem vale zeny demais."
+toomanyorders = "Voce tem ordens abertas demais."
+insufficientzeny = "Voce nao tem zeny suficiente."
+insufficientitems = "Voce nao tem o suficiente desse item."
+notfound = "Essa ordem nao existe mais."
+notowner = "Essa ordem nao e sua."
+notopen = "Essa ordem esta em espera. Tente mais tarde."
+expired = "Essa oferta expirou."
+selftrade = "Voce nao pode negociar com a propria conta."
+notalisting = "Isso nao e uma oferta."
+commissionsoff = "As encomendas estao fechadas por enquanto."
+badterms = "Essa receita ou qualidade nao e valida."
+notacommission = "Isso nao e uma encomenda."
+belowminimum = "Saiu abaixo da qualidade pedida."
+wrongdoor = "Use a porta do artesao para essa qualidade."
+botsdonotcommission = "As encomendas sao para jogadores."
+
+[market.warehouse]
+disabled = "Os armazens da cidade estao fechados por enquanto."
+notloaded = "Seu armazem ainda esta carregando. Tente de novo."
+invalid = "Essa quantidade nao e permitida."
+notfound = "Esse item nao esta la."
+equipped = "Tire-o primeiro."
+full = "O armazem esta cheio."
+stacktoolarge = "Essa pilha e grande demais para o armazem."
+overweight = "Voce nao consegue carregar tanto."
+nospace = "Sua bolsa nao tem espaco."
+failed = "Nao funcionou. Nada foi movido."
+
+[market.price]
+line = "▸ quadro ({1}): {0}"
+
+[market.link]
+sold = "Vendeu {0} {1}. {2}z esperam em {3}."
+bought = "Comprou {0} {1}. Esperam em {2}."
+commissionsold = "Encomenda cumprida: {0}. {1}z esperando em {2}."
+commissionbought = "Sua encomenda esta pronta: {0}. Esperando em {1}."

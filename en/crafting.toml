@@ -1,0 +1,43 @@
+# CRAFTING.1b - every refusal the Crafting Book's server half can answer (ChatRooms/CraftingWindow.cs, Simulation/Crafting/CraftRefusals.cs).
+# Source-of-truth locale: es/ and pt/ carry the same keys (NpcLocaleParityTests); CraftingLocaleTests pins that every CraftRefusals key has a line here.
+# Each line is read in a toast or under a button: two lines at most, so one short sentence. The key tail is also the argument of the wire's refused frame.
+
+[craft.refuse]
+disabled = "The Kafra workshop is closed right now."
+nokafra = "Stand near a Kafra to use the workshop."
+unknown = "That recipe is not in the book."
+brew = "The workshop makes weapons only. Brews need a crafter."
+stone = "The workshop cannot use element stones."
+lent = "A body on loan cannot use the workshop."
+short = "You are missing materials for that."
+poor = "You do not have enough zeny for the fee."
+full = "Your bag is full."
+heavy = "That would be too heavy to carry."
+bad = "That recipe cannot be made right now."
+mint = "That recipe cannot be made right now."
+verb = "The workshop does not do that."
+arg = "Choose a recipe first."
+page = "There is no such page."
+later = "That is not ready yet."
+noledger = "Wants need the Ledger, which is off."
+wantdup = "You already want that recipe."
+wantfull = "You want too many recipes. Drop one first."
+wantfail = "The Ledger could not take that Want."
+notwanted = "You are not wanting that recipe."
+noitem = "You do not carry that item."
+uncrafted = "Only items made at a workshop can be salvaged."
+legacy = "That old crafted item cannot be salvaged."
+equipped = "Take that off before salvaging it."
+carded = "Remove its card before salvaging it."
+norecipe = "That item's recipe is gone from the book."
+nothing = "That would return nothing."
+
+# CRAFTING.3 - the Want Errand (source crafting:want) and salvage. Keys here are NOT under craft.refuse, so CraftingLocaleTests' orphan check ignores them.
+[crafting.want]
+ready = "Ready to craft!"
+title = "Want: {0}"
+craft = "Craft"
+
+[crafting.salvage]
+quote = "Salvage returns: {0}"
+done = "Salvaged. You got: {0}"

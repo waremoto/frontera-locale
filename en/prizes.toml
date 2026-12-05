@@ -1,0 +1,10 @@
+# CLASSIC-RETURN CR.4 - skill prize lines (design/classic-return.md section 4): the skill scroll,
+# the out-of-chain refusal and the minigame first-win line. Source-of-truth locale: es/ and pt/
+# carry the same keys with the same {N} placeholders (NpcLocaleParityTests).
+
+[prize]
+learned = "The scroll crumbles. You gained {0}, now level {1}."
+capped = "You already hold {0} at its highest level. The scroll stays in your bag."
+unlearnable = "This scroll has gone blank. Nothing can be learned from it."
+out_of_chain = "{0} is a prize skill outside your job. Skill points cannot raise it, only more scrolls."
+minigame_first_win = "A skill scroll drops out of the machine: {0}."

@@ -1,0 +1,42 @@
+# CRAFTING.1b - todas as recusas que o servidor do Livro de Criação pode dar (ChatRooms/CraftingWindow.cs). Mesmas chaves de en/ (NpcLocaleParityTests).
+# Cada linha é lida num aviso ou sob um botão: duas linhas no máximo, então uma frase curta.
+
+[craft.refuse]
+disabled = "A oficina Kafra está fechada por enquanto."
+nokafra = "Chegue perto de uma Kafra para usar a oficina."
+unknown = "Essa receita não está no livro."
+brew = "A oficina só faz armas. Poções precisam de um artesão."
+stone = "A oficina não pode usar pedras de elemento."
+lent = "Um corpo emprestado não pode usar a oficina."
+short = "Faltam materiais para isso."
+poor = "Você não tem zeny suficiente para a taxa."
+full = "Sua mochila está cheia."
+heavy = "Ficaria pesado demais para carregar."
+bad = "Essa receita não pode ser feita agora."
+mint = "Essa receita não pode ser feita agora."
+verb = "A oficina não faz isso."
+arg = "Escolha uma receita primeiro."
+page = "Não existe essa página."
+later = "Isso ainda não está pronto."
+noledger = "Os desejos precisam do Livro de Tarefas, que está desligado."
+wantdup = "Você já deseja essa receita."
+wantfull = "Você deseja receitas demais. Remova uma primeiro."
+wantfail = "O Livro de Tarefas não pôde aceitar esse desejo."
+notwanted = "Você não deseja essa receita."
+noitem = "Você não carrega esse item."
+uncrafted = "Só itens feitos numa oficina podem ser desmontados."
+legacy = "Esse item fabricado antigo não pode ser desmontado."
+equipped = "Tire isso antes de desmontar."
+carded = "Remova a carta antes de desmontar."
+norecipe = "A receita desse item saiu do livro."
+nothing = "Isso não devolveria nada."
+
+# CRAFTING.3 - the Want Errand (source crafting:want) and salvage. Keys here are NOT under craft.refuse, so CraftingLocaleTests' orphan check ignores them.
+[crafting.want]
+ready = "Pronto para fabricar!"
+title = "Desejo: {0}"
+craft = "Fabricar"
+
+[crafting.salvage]
+quote = "A desmontagem devolve: {0}"
+done = "Desmontado. Você recebeu: {0}"

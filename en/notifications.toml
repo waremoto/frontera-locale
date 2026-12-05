@@ -1,0 +1,5 @@
+# ROM-313 - the notifications pill's own words, raised by the CLIENT; mirrored to Resources/Locale. The card's chip labels.
+
+[ui.ntf]
+card_reward = "Reward"
+card_go = "Go to"

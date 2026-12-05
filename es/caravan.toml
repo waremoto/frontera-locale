@@ -1,0 +1,59 @@
+# CARAVAN-LAYER.3.5 - las lineas de la caravana. Espanol latinoamericano neutro.
+
+[caravan.offer]
+staging = "Una caravana sale hacia {0}. Quieres escoltarla?"
+launch = "La caravana a {0} ya va en camino. Te sumas?"
+
+[caravan.refuse]
+disabled = "La caravana no esta activa."
+none = "No hay caravana en este camino."
+admin = "Solo un admin puede hacer eso."
+full = "Ese bando esta lleno."
+bandits_only = "Los asaltos en este camino son solo para bandidos."
+version = "Actualiza tu cliente para usar la caravana."
+consign = "El envio de carga abre pronto."
+
+[caravan.result]
+arrived_paid = "El carro llego a {0}. Ganaste {1} zeny."
+arrived = "El carro llego a {0}."
+broken_paid = "El carro cayo. Tu parte: {0} zeny."
+broken = "El carro cayo."
+stalled = "El carro se detuvo en el camino. Sin paga."
+stopped = "Se cancelo la caravana."
+
+[caravan.consign]
+not_built = "El envio de carga abre pronto."
+empty = "No tienes nada que enviar."
+done = "{0} cargado en el carro."
+fee = "El carro cobra {0} zeny."
+refuse_off = "El mostrador de caravanas esta cerrado."
+refuse_norun = "Ahora no se carga ningun carro aqui."
+refuse_nodesk = "Pide la caravana a la Kafra otra vez."
+refuse_stack = "Esa carga no esta en tu almacen."
+refuse_count = "El almacen no puede enviar tanto."
+refuse_full = "El carro esta lleno."
+refuse_share = "Ya tienes tu parte del carro."
+refuse_poor = "Necesitas {0} zeny para la tarifa."
+refuse_missing = "Esa carga acaba de salir de tu almacen."
+refuse_busy = "El almacen esta ocupado. Reintenta."
+refuse_far = "Quedate cerca de la Kafra."
+arrived = "Tus bienes llegaron a {0}."
+spilled = "El carro cayo. Tus bienes yacen en el camino."
+returned = "Se cancelo el viaje. Bienes y tarifa devueltos."
+refunded = "Se devolvieron {0} zeny de tarifa del carro."
+
+[caravan.sign]
+1 = "Carro a {0}. Cuidado en el camino."
+2 = "Rumbo a {0}. Trae una espada."
+3 = "Viaje a {0}. Hay lugar para guardias."
+4 = "Voy a {0}. Se buscan brazos."
+5 = "Flete Kafra hacia {0}."
+6 = "A {0}, sin prisa y sin pausa."
+7 = "{0} o nada."
+8 = "Carga para {0}. No tocar."
+9 = "Proxima parada: {0}."
+10 = "Rodando a {0}. Camina a nuestro lado."
+11 = "Provisiones para {0} a bordo."
+12 = "Se buscan escoltas para {0}."
+13 = "Hoy el camino a {0} es largo."
+14 = "Las ruedas giran hacia {0}."

@@ -1,0 +1,27 @@
+# OP.2.9 — locale string table (reference/ui-npc-dialogues.md §Localization,
+# design/ultra-open-path.md OP.2.9). This file is the SOURCE OF TRUTH locale: every key
+# authored here must also exist, with the same {N} placeholder set and balanced rich-text tags
+# (<b>, <i>, <color=...>, <size=...>), in ../es/ and ../pt/ — see NpcLocaleParityTests. A key
+# missing from this file resolves to itself and logs a warning once.
+#
+# TOML shape: a `[section]` header plus `key = "text"` lines flatten to a dotted key at load
+# (RoRebuildServer/ScriptSystem/NpcLocale.cs, NpcLocaleTable.Flatten):
+#   [common]
+#   yes = "Yes"
+# becomes the lookup key "common.yes". A nested table flattens one level further:
+#   [common.lang]
+#   prompt = "..."
+# becomes "common.lang.prompt". One file per family (this one is the shared "common" table used
+# by every mentor/NPC script); every *.toml file under one locale directory is merged into a
+# single flat key -> text table for that locale. {0}/{1}/... are positional placeholders,
+# formatted server-side after lookup (invariant culture) — see NpcLocale.Format.
+
+[common]
+yes = "Yes"
+no = "No"
+cancel = "Cancel"
+continue = "Continue"
+back = "Back"
+
+[common.lang]
+prompt = "Choose your language / Elige tu idioma / Escolha seu idioma"

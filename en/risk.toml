@@ -1,0 +1,54 @@
+# RISK-ZONES.1b.2 - the lines the /risk admin verbs say (Simulation/RiskZones/RiskAdmin.cs). Same keys and same {N} in es/ and pt/ (NpcLocaleParityTests).
+# PROVISIONAL wording: the operator judges tone against docs/reference/writing-voice.md. One line each, at most 140 characters (RiskLocaleTests).
+# {0} is a colour name from [risk.colour]; {1} is a holder (risk:baseline, admin, rift:<runId>); {2} is a map count.
+
+[risk.colour]
+none = "no colour"
+blue = "blue"
+yellow = "yellow"
+red = "red"
+black = "black"
+
+[risk.status]
+untagged = "No risk colour on this map."
+colour = "This map is {0}, held by {1}."
+dial_on = "Risk zones are on."
+dial_off = "Risk zones are off."
+
+[risk.force]
+done = "Forced {0} on this map until restart."
+released = "Force released on this map."
+
+[risk.reload]
+done = "Risk tags reloaded: {0} maps."
+
+[risk.refuse]
+usage = "Try: status, force blue|yellow|red|black|off, reload."
+no_map = "You are not on a map."
+inert = "Risk zones are not loaded."
+mode = "The map said no: {0}."
+nothing_forced = "Nothing is forced on this map."
+
+[risk.victim]
+title = "Your things are in a Grave."
+two_minutes = "Two minutes."
+seconds = "{0} seconds."
+
+[risk.grave]
+far = "Too far from the Grave."
+not_yours = "Not yet. Those things are reserved."
+full = "Your bag cannot carry that."
+gone = "Someone got there first."
+dead = "Not while you are down."
+
+[risk.gear]
+crafted_only = "Black zone: crafted gear only."
+stripped = "Plain gear went to your bag. Crafted only here."
+worn_out = "This is worn out. Repair it before you wear it again."
+
+[risk.border]
+title_red = "Red zone ahead."
+title_black = "Black zone ahead."
+body_red = "Your bag can drop here."
+body_black = "Everything you carry can drop here."
+expired = "Border call timed out."

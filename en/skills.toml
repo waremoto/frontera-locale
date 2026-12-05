@@ -1,0 +1,37 @@
+# CLASSIC-RETURN CR.3 - the skills window's section map: focus tabs, the Mine view, locked and coming-soon sections.
+# Source-of-truth locale: es/ and pt/ carry the same keys and the same {N} (NpcLocaleParityTests). Mirrored to the client
+# (Resources/Locale) by Ragnarok > Localization > Regenerate Locale Mirror. Job names come from job.name.<id>, never from here.
+# Every line states what SkillsWindow really does; keep each one under 140 characters and two sentences.
+
+[ui.skills]
+tab_mine = "Mine"
+jobs_all = "All jobs"
+locked = "Locked"
+soon = "Coming soon."
+unlocked_only = "Unlocked only"
+other = "Other skills"
+other_job = "from another job"
+raise_locked = "Locked section"
+open_novice = "Everyone starts as a Novice."
+open_first = "Reach job level 10 as a Novice to open this job."
+open_second = "Reach job level 40 as a {0} to open this job."
+open_super = "A Kafra can fast-track a Novice to Super Novice at base level 20."
+collected = "Collected"
+title = "Skills"
+points = "Points"
+none = "None"
+not_gathered = "Not yet gathered"
+maxed = "Maxed"
+needs = "Needs {0}"
+no_points = "No skill points"
+raise = "Raise level"
+learned = "Learned"
+offered = "Offered"
+gatherable = "Gatherable"
+sealed = "Sealed"
+available = "Available"
+lock_points = "Lock points"
+known_only = "Known only"
+
+[plagiarism]
+copied = "Plagiarism: you copied {0}, level {1}."

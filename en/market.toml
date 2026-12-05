@@ -1,0 +1,53 @@
+# KAFRA-BOARD.5 - the Board's server-side text (docs/KAFRA-BOARD-IMPL.md). Source-of-truth locale: es/ and pt/ carry the same keys and the same {N} placeholders
+# (NpcLocaleParityTests + MarketLocaleTests). Every value fits two short lines (140 characters at most): player-facing text is never longer.
+#
+# [market.refuse.*]    why a Board verb was refused; the client shows the translated line. One key per BoardRefusal, lower-cased.
+# [market.warehouse.*] why a warehouse move or an inbox collect was refused. One key per WarehouseStatus, lower-cased.
+# [market.link.*]      the Kafra Link lines for a fill ({0} quantity, {1} item, {2} zeny or city, {3} city).
+
+[market.refuse]
+starting = "The Board is opening. Try again in a moment."
+disabled = "The Board is closed right now."
+nosession = "Talk to a Kafra in a city to use the Market."
+nokafra = "You are too far from the Kafra."
+wrongcity = "That is another city's Board."
+notsupported = "The Board does not take that yet."
+badprice = "That price is not allowed."
+badquantity = "That quantity is not allowed."
+overflow = "That order is worth too much zeny."
+toomanyorders = "You have too many open orders."
+insufficientzeny = "You do not have enough zeny."
+insufficientitems = "You do not have enough of that item."
+notfound = "That order is gone."
+notowner = "That order is not yours."
+notopen = "That order is on hold. Try again later."
+expired = "That listing has expired."
+selftrade = "You cannot trade with your own account."
+notalisting = "That is not a listing."
+commissionsoff = "Commissions are closed right now."
+badterms = "That recipe or quality is not allowed."
+notacommission = "That is not a commission."
+belowminimum = "That came out under the quality asked."
+wrongdoor = "Use the crafter door for that quality."
+botsdonotcommission = "Commissions are for players."
+
+[market.warehouse]
+disabled = "The city warehouses are closed right now."
+notloaded = "Your warehouse is still loading. Try again."
+invalid = "That amount is not allowed."
+notfound = "That item is not there."
+equipped = "Take it off first."
+full = "The warehouse is full."
+stacktoolarge = "That stack is too big for the warehouse."
+overweight = "You cannot carry that much."
+nospace = "Your bag has no room."
+failed = "That did not work. Nothing moved."
+
+[market.price]
+line = "▸ board ({1}): {0}"
+
+[market.link]
+sold = "Sold {0} {1}. {2}z waiting in {3}."
+bought = "Bought {0} {1}. Waiting in {2}."
+commissionsold = "Commission filled: {0}. {1}z waiting in {2}."
+commissionbought = "Your commission is ready: {0}. Waiting in {1}."

@@ -1,0 +1,119 @@
+[express.menu]
+title = "Kafra Express"
+board = "Ver ofertas de viagem"
+off = "Sair do serviço"
+on = "Entrar no serviço"
+ride = "Procurar uma viagem"
+
+[express.refuse]
+disabled = "O Kafra Express não está funcionando."
+unknown = "O Kafra Express não te encontrou. Tente de novo."
+in_trip = "Você já tem uma viagem em andamento."
+pvp = "Não em uma área PvP."
+instance = "O Kafra Express não opera aqui."
+not_here = "Você não pode viajar agora."
+stop = "Não há parada do Kafra Express com esse nome."
+already_there = "Você já está lá."
+no_route = "Nenhum caminho leva até lá daqui."
+zeny = "Você não tem o suficiente para a tarifa."
+taken = "Outra pessoa pegou essa viagem."
+not_on_duty = "Entre no serviço primeiro."
+rider_gone = "O passageiro não está mais aqui."
+same_account = "Você não pode levar a sua própria conta."
+too_far = "Seu condutor ainda não está perto o bastante."
+no_trip = "Não há nenhuma viagem para isso."
+job = "Só Knights e Crusaders podem conduzir pelo Kafra Express."
+no_peco = "Você precisa do seu Peco Peco para entrar no serviço."
+level = "Você precisa de mais experiência para conduzir pelo Kafra Express."
+suspended = "Seu serviço está suspenso por enquanto."
+dead = "Não enquanto você estiver caído."
+
+[express.warn]
+stalled = "Continue andando, seu passageiro está esperando."
+
+[express.escrow]
+refunded = "Sua tarifa do Kafra Express de {0} z foi devolvida."
+
+[express.trip]
+delivered = "Você chegou. Obrigado por viajar."
+paid = "Recebeu {0} z, bônus {1} z."
+void = "A viagem terminou antes da hora."
+
+[express.request]
+expired = "Nenhum condutor pegou sua viagem para {0}. Tente mais tarde."
+expired_warp = "Nenhum condutor pegou sua viagem para {0}. Posso te teleportar por {1} z."
+
+[express.seat]
+busy = "Você está viajando. Desça primeiro."
+
+[express.duty.ended]
+chosen = "Você saiu do serviço."
+dismounted = "Você desceu do Peco Peco, então seu serviço terminou."
+died = "Você caiu, então seu serviço terminou."
+loggedout = "Seu serviço terminou quando você saiu."
+pvpmap = "O serviço termina em áreas PvP."
+suspended = "Seu serviço está suspenso por enquanto."
+ineligible = "Você não pode mais conduzir, então seu serviço terminou."
+disabled = "O Kafra Express fechou por enquanto."
+
+[express.sign]
+1 = "Táxi peco ~ qualquer cidade"
+2 = "!! Kafra Express !!"
+3 = "*~ Viaje comigo ~*"
+4 = "táxi, me chama"
+5 = "Precisa de carona? Peco aqui"
+6 = "[ Express ] viagens baratas"
+7 = "-> Payon / Geffen / Morroc"
+8 = "peco rápido, sem monstros"
+9 = "Condutor Kafra Express"
+10 = "~ viagens rápidas ~"
+11 = "viagens! me chama"
+12 = "Peco Peco de aluguel"
+13 = "vai pra algum lugar?"
+14 = "Express :: aberto"
+
+[express.bubble.board]
+1 = "Suba e segure firme!"
+2 = "Todos a bordo, vamos lá!"
+3 = "Suba, o Peco conhece o caminho."
+4 = "Para cima! Próxima parada chegando."
+
+[ui.express]
+fare = "{0} z"
+cells = "a cerca de {0} células"
+offline = "Sem conexão. Tente de novo em instantes."
+loading = "Perguntando à Kafra..."
+close = "Fechar"
+
+[ui.express.request]
+title = "Kafra Express"
+hint = "Um condutor de Peco Peco te leva andando. Você paga só a viagem."
+empty = "Nenhuma parada Express pode ser alcançada daqui."
+ride = "Viajar"
+
+[ui.express.trip]
+title = "Kafra Express"
+offered = "Procurando um condutor para {0}..."
+coming = "Um condutor está a caminho. Suba quando ele chegar."
+pickup = "Pegue seu passageiro e siga para {0}."
+riding = "Viajando para {0}."
+driving = "Levando seu passageiro para {0}."
+ended = "Sua viagem terminou."
+none = "Nenhuma viagem agora."
+fare = "Tarifa {0}"
+earn = "Você ganha {0}"
+cancel = "Cancelar"
+board = "Subir"
+dismount = "Descer"
+
+[ui.express.offer]
+title = "Quadro Express"
+on = "Em serviço"
+off = "Fora de serviço"
+go_on = "Entrar no serviço"
+go_off = "Sair do serviço"
+cannot = "Só um Knight ou Crusader montado pode conduzir."
+empty = "Ainda não há pedidos de viagem por perto."
+pickup = "Passageiro a cerca de {0} células"
+pickup_far = "Passageiro em outro mapa"
+accept = "Aceitar"

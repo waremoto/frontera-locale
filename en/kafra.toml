@@ -1,0 +1,129 @@
+# CLASSIC-RETURN lane A - every line the Kafra says (Script/Npcs/Kafra.txt). Source-of-truth locale;
+# es/ and pt/ carry the same keys (NpcLocaleParityTests). Each line is read in a speech bubble:
+# one or two short sentences, 140 characters at most (KafraLocaleTests pins it).
+
+[kafra]
+sign = "New here? Talk to me."
+welcome = "Welcome to the Kafra Corporation~ How can I help you today?"
+notmine = "Your file is kept in {0}. I can still help."
+
+[kafra.menu]
+guide = "What should I do now?"
+save = "Save"
+storage = "Use Storage"
+teleport = "Teleport Service"
+cart = "Rent Push Cart"
+falcon = "Rent Falcon"
+ultra = "Become an Ultra Novice"
+services = "Kafra services"
+workshop = "Workshop"
+market = "Market"
+caravan = "Caravan"
+drill = "Call a Drill"
+cancel = "Cancel"
+
+[kafra.where]
+prontera = "in the city of Prontera"
+alberta = "in the city of Alberta"
+morocc = "in the city of Morroc"
+geffen = "in the city of Geffen"
+payon = "in the city of Payon"
+archer = "in the Archer Village"
+orcdun = "in front of the Orc Dungeon"
+izlude = "in the town of Izlude"
+comodo = "in the town of Comodo"
+aldebaran = "in the city of Aldebaran"
+
+[kafra.save]
+done = "Your Respawn Point has been saved {0}. Thank you for using the Kafra Service."
+
+[kafra.storage]
+locked = "Sorry, Kafra storage needs Basic Mastery level 5. Come back when you have a few more levels."
+bulk = "Bulk goods go to the city warehouse."
+
+[kafra.teleport]
+choose = "Please choose your destination."
+cost = "That trip costs {0} zeny. Shall I send you?"
+pay = "Yes, send me"
+poor = "Sorry, that trip costs {0} zeny and you don't have enough."
+
+[kafra.dest]
+izlude = "Izlude - {0}z"
+geffen = "Geffen - {0}z"
+payon = "Payon - {0}z"
+morocc = "Morroc - {0}z"
+orc = "Orc Dungeon - {0}z"
+alberta = "Alberta - {0}z"
+prontera = "Prontera - {0}z"
+comodo = "Comodo - {0}z"
+paros = "Paros Lighthouse - {0}z"
+aldebaran = "Al De Baran - {0}z"
+mjolnir = "Mjolnir Dead Pit - {0}z"
+archer = "Archer Village - {0}z"
+juno = "Juno - {0}z"
+
+[kafra.cart]
+offer = "The fee to rent a push cart is 850 zeny. Is that alright?"
+yes = "Yes"
+no = "No"
+poor = "Oh dear, you don't have enough money. Come back with at least 850 zeny."
+
+[kafra.falcon]
+offer = "The fee to rent a falcon is 800 zeny. Is that alright?"
+poor = "Oh dear, you don't have enough money. Come back with at least 800 zeny."
+
+[kafra.guide]
+novice = "I can mark a hunting field nearby. Your first job opens at job level 10."
+road = "Browse classes"
+hunt = "Find monsters"
+hunt_marked = "I marked a nearby hunting spot."
+hunt_none = "I couldn't find a safe hunting spot nearby."
+super_q = "About Super Novice"
+super = "Some adventurers skip ahead as a Super Novice. Let me show you how."
+back = "Back"
+firstjob = "Job level 40 opens your second job. Level 50 gives you every point."
+nooffer = "I have nothing to file for you right now. Keep adventuring!"
+far = "You have come far, adventurer. Keep going, I'm cheering for you."
+jobless = "Gather skills from the world as you go. Teachers and quests will find you."
+ready = "You are ready for a job."
+choose = "Choose a job"
+
+[kafra.sn]
+pitch = "Super Novice: base level 20, a ready build and gear, and a trip to Comodo. Want to go?"
+yes = "Yes, send me"
+no = "Not now"
+certain = "This changes your class today and takes you to Comodo. Ready?"
+go = "Take me there"
+later = "Whenever you like. I will be here."
+brief1 = "Welcome to Comodo. Marin roam the beach and Thara Frogs wait by the cave gates."
+brief2 = "Hit crowds with your area skills. Falling here costs you nothing until base level 30."
+elsewhere = "Your training ground is {0}. Fight there until base level 30."
+road = "Walk east through the Mao cave to the road out, or I warp you to Morroc for {0}z."
+peco = "A Peco driver may carry you for less."
+thirty = "Base 30. Your EXP waits for your choice."
+
+[kafra.ultra]
+warn = "Becoming an Ultra Novice is <color=#FF0000>permanent</color>. You keep your level, stats, gear and skills, but never change class again."
+gain = "In exchange, an Ultra Novice can gather skills from every teacher in this world."
+tell = "Tell me more"
+ready = "I'm ready"
+never = "Never mind"
+more = "Nothing changes today except your class. Your old class stays the name the world knows you by."
+certain = "Are you absolutely certain? Once this is done, there's no going back."
+yes = "Yes, make me an Ultra Novice"
+no = "No, wait"
+later = "Take your time. I'll be here when you're ready."
+done = "It is done. Welcome to the ranks of the Ultra Novices, adventurer."
+
+# CR.9.10 - signs floated over the three Comodo cave gates (Script/Npcs/ComodoGates.txt). Under ui.* because the client
+# mirrors only ui.*, job.* and kafra.sign (LocaleMirror.Prefixes); the sign text travels as the key.
+[ui.sign]
+gate_karu = "Karu, the West Cave: Medusas, level 79, lurk inside. Come back stronger."
+gate_ruande = "Ruande Cave: monsters up to level 60. Not for base 30."
+gate_mao = "Mao, the East Cave: monsters up to level 45, and the road out beyond."
+
+[kafra.drill]
+started = "Drill called!\nThe Poring pack is coming."
+cooldown = "A drill was called here\nrecently. Wait a bit."
+busy = "A battle is already on\nthis map. Join it!"
+no = "Not now.\nTry again soon."

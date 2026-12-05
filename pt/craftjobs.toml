@@ -1,0 +1,25 @@
+# CRAFT-JOBS.2a - todas as recusas que a porta 2 e a têmpera podem dar, mais as linhas do Elo Kafra para uma boa peça. Mesmas chaves de en/ (NpcLocaleParityTests).
+# Cada linha é lida em um aviso: uma frase curta, no máximo duas linhas.
+
+[craftjobs.refusal]
+disabled = "Os ofícios de fabricação estão fechados por enquanto."
+lent = "Um corpo emprestado não pode fabricar."
+workshop_only = "Isso só o ateliê Kafra faz."
+need_blade = "Você precisa de Forja de Lâminas para lâminas."
+need_blunt = "Você precisa de Forja de Contusão para maças."
+need_piercing = "Você precisa de Forja de Perfuração para lanças."
+need_brew = "Você precisa de Farmácia para preparar poções."
+need_binding = "Essa arma também precisa de Encadear Arma."
+need_oridecon = "Esse nível precisa de Pesquisa de Oridecon."
+need_stone_skill = "Pedras precisam de Pedra Encantada."
+bad_stone = "Isso não é uma pedra elemental."
+bad_qty = "Armas saem uma a uma; um lote tem limite."
+no_crafter = "Esse artesão não está na sua conta, ou está fora."
+forge_later = "O jogo da forja ainda não está aberto."
+forge_busy = "Você já tem um pedido de forja aberto."
+unknown_temper = "Não existe essa têmpera."
+need_temper = "Você precisa da habilidade de têmpera para isso."
+
+[craftjobs.link]
+excellent = "Excelente trabalho!"
+masterpiece = "Obra-prima!"

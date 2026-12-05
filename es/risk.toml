@@ -1,0 +1,53 @@
+# Mismas claves y mismos {N} que en/ (NpcLocaleParityTests). Texto PROVISIONAL: el operador juzga el tono contra docs/reference/writing-voice.md.
+# Una linea, como mucho 140 caracteres. Sin acentos, como el resto de este idioma.
+
+[risk.colour]
+none = "sin color"
+blue = "azul"
+yellow = "amarilla"
+red = "roja"
+black = "negra"
+
+[risk.status]
+untagged = "Este mapa no tiene color de riesgo."
+colour = "Este mapa es {0}, a cargo de {1}."
+dial_on = "Las zonas de riesgo estan activas."
+dial_off = "Las zonas de riesgo estan apagadas."
+
+[risk.force]
+done = "Forzado {0} en este mapa hasta reiniciar."
+released = "Fuerza liberada en este mapa."
+
+[risk.reload]
+done = "Etiquetas de riesgo recargadas: {0} mapas."
+
+[risk.refuse]
+usage = "Prueba: status, force blue|yellow|red|black|off, reload."
+no_map = "No estas en un mapa."
+inert = "Las zonas de riesgo no estan cargadas."
+mode = "El mapa dijo que no: {0}."
+nothing_forced = "No hay nada forzado en este mapa."
+
+[risk.victim]
+title = "Tus cosas estan en una Tumba."
+two_minutes = "Dos minutos."
+seconds = "{0} segundos."
+
+[risk.grave]
+far = "Muy lejos de la Tumba."
+not_yours = "Aun no. Esas cosas estan reservadas."
+full = "Tu bolso no puede cargar eso."
+gone = "Alguien llego primero."
+dead = "No mientras estas caido."
+
+[risk.gear]
+crafted_only = "Zona negra: solo equipo fabricado."
+stripped = "El equipo comun fue a tu bolso. Aqui solo fabricado."
+worn_out = "Esto esta gastado. Reparalo antes de usarlo otra vez."
+
+[risk.border]
+title_red = "Zona roja adelante."
+title_black = "Zona negra adelante."
+body_red = "Tu bolso puede caer aqui."
+body_black = "Todo lo que llevas puede caer aqui."
+expired = "La confirmacion de frontera expiro."

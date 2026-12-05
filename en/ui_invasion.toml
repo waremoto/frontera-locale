@@ -1,0 +1,14 @@
+# MW.2a.3b - the invasion card's pay lines, raised by the CLIENT (InvasionHudModel.Template looks up ui.<key>).
+# Mirrored to the client (Resources/Locale) by Ragnarok > Localization > Regenerate Locale Mirror. Same keys in en/es/pt.
+
+[ui.invasion]
+you = "You: {0} - Garrison Rank R{1}"
+
+[ui.invasion.reward]
+both = "Win: {0} + share of {1}z"
+zeny = "Win: share of {0}z"
+medals = "Win: {0}"
+
+[ui.invasion.medal]
+one = "1 Medal"
+many = "{0} Medals"

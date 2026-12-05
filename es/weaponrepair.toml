@@ -1,0 +1,10 @@
+# CRAFT-JOBS.2b.1 - lo que dice Reparar Arma (Simulation/Crafting/Jobs/WeaponRepair.cs). Mismas claves que en/ y pt/.
+# Cada línea se lee en un aviso: una frase corta, dos líneas como máximo.
+
+[weaponrepair]
+done = "Reparado."
+no_target = "Reparar Arma funciona sobre un jugador."
+not_crafted = "Solo el equipo fabricado se desgasta. Esa pieza no necesita arreglo."
+nothing_worn = "Aquí no hay nada fabricado que esté gastado."
+no_material = "Esa pieza no se repara con metal."
+missing_material = "Necesitas el metal justo: mena, hierro, acero u oridecon."

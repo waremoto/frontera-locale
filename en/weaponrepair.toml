@@ -1,0 +1,10 @@
+# CRAFT-JOBS.2b.1 - what Weapon Repair says (Simulation/Crafting/Jobs/WeaponRepair.cs). es/ and pt/ carry the same keys (NpcLocaleParityTests); WeaponRepairTests pins coverage.
+# Each line is read in a toast: one short sentence, two lines at most (docs/reference/writing-voice.md).
+
+[weaponrepair]
+done = "Repaired."
+no_target = "Weapon Repair works on a player."
+not_crafted = "Only crafted gear wears. That piece needs no repair."
+nothing_worn = "Nothing crafted is worn out here."
+no_material = "That piece cannot be repaired with metal."
+missing_material = "You need the right metal: ore, iron, steel or oridecon."

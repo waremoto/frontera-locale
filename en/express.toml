@@ -1,0 +1,119 @@
+[express.menu]
+title = "Kafra Express"
+board = "Open the driver board"
+off = "Go off duty"
+on = "Go on duty"
+ride = "Find a ride"
+
+[express.refuse]
+disabled = "Kafra Express is not running."
+unknown = "Kafra Express could not find you. Try again."
+in_trip = "You already have a ride going."
+pvp = "Not in a PvP area."
+instance = "Kafra Express does not run here."
+not_here = "You cannot ride right now."
+stop = "There is no Kafra Express stop by that name."
+already_there = "You are already there."
+no_route = "No road leads there from here."
+zeny = "You cannot cover the fare."
+taken = "Someone else took that job."
+not_on_duty = "Go on duty first."
+rider_gone = "The passenger is gone."
+same_account = "You cannot drive your own account."
+too_far = "Your driver is not close enough yet."
+no_trip = "There is no ride to act on."
+job = "Only Knights and Crusaders can drive for Kafra Express."
+no_peco = "You need your Peco Peco to be on duty."
+level = "You need more experience to drive for Kafra Express."
+suspended = "Your duty is suspended for now."
+dead = "Not while you are down."
+
+[express.warn]
+stalled = "Keep moving, your passenger is waiting."
+
+[express.escrow]
+refunded = "Your Kafra Express fare of {0} z was returned."
+
+[express.trip]
+delivered = "You have arrived. Thanks for riding."
+paid = "Paid {0} z, bonus {1} z."
+void = "The trip ended early."
+
+[express.request]
+expired = "No driver took your ride to {0}. Try again later."
+expired_warp = "No driver took your ride to {0}. I can warp you there for {1} z."
+
+[express.seat]
+busy = "You are riding. Dismount first."
+
+[express.duty.ended]
+chosen = "You are off duty."
+dismounted = "You left your Peco Peco, so your duty ended."
+died = "You fell, so your duty ended."
+loggedout = "Your duty ended when you left."
+pvpmap = "Duty ends in PvP areas."
+suspended = "Your duty is suspended for now."
+ineligible = "You can no longer drive, so your duty ended."
+disabled = "Kafra Express has closed for now."
+
+[express.sign]
+1 = "Peco taxi ~ any town"
+2 = "!! Kafra Express !!"
+3 = "*~ Ride with me ~*"
+4 = "taxi, ask me"
+5 = "Need a lift? Peco here"
+6 = "[ Express ] cheap rides"
+7 = "-> Payon / Geffen / Morroc"
+8 = "fast peco, no mobs"
+9 = "Kafra Express driver"
+10 = "~ quick rides ~"
+11 = "rides! pst me"
+12 = "Peco Peco for hire"
+13 = "going anywhere?"
+14 = "Express :: open"
+
+[express.bubble.board]
+1 = "Hop on, hold tight!"
+2 = "All aboard - off we go."
+3 = "Climb up, the Peco knows the way."
+4 = "On you get! Next stop coming up."
+
+[ui.express]
+fare = "{0} z"
+cells = "about {0} cells away"
+offline = "Not connected. Try again in a moment."
+loading = "Asking the Kafra..."
+close = "Close"
+
+[ui.express.request]
+title = "Kafra Express"
+hint = "A Peco Peco driver takes you there on foot. Pay only for the ride."
+empty = "No Express stop can be reached from here."
+ride = "Ride"
+
+[ui.express.trip]
+title = "Kafra Express"
+offered = "Looking for a driver to {0}..."
+coming = "A driver is on the way. Hop on when they reach you."
+pickup = "Pick up your passenger, then ride to {0}."
+riding = "Riding to {0}."
+driving = "Taking your passenger to {0}."
+ended = "Your ride has ended."
+none = "No ride right now."
+fare = "Fare {0}"
+earn = "You earn {0}"
+cancel = "Cancel"
+board = "Hop on"
+dismount = "Dismount"
+
+[ui.express.offer]
+title = "Express board"
+on = "On duty"
+off = "Off duty"
+go_on = "Go on duty"
+go_off = "Go off duty"
+cannot = "Only a mounted Knight or Crusader can drive."
+empty = "No ride requests near you yet."
+pickup = "Passenger about {0} cells away"
+pickup_far = "Passenger on another map"
+accept = "Accept"

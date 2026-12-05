@@ -1,0 +1,49 @@
+# CLASSIC-RETURN CR.9 - the Kafra's crossroads for a Super Novice (design/classic-return.md 5.2 to 5.4): the tray line raised
+# the first time EXP is held, and the refusals the 'crossroads' window gets back. Source-of-truth locale: es/ and pt/ carry
+# the same keys (NpcLocaleParityTests). The window's own labels live in the client's Locale json.
+
+[crossroads.notice]
+title = "The Kafra is waiting"
+body = "EXP is on hold at base 30. Pick your road with the Kafra."
+
+[crossroads.refusal]
+closed = "That choice is not open for you right now."
+stayed = "You chose to stay a Super Novice, so the first-job road is closed for you."
+bad_action = "The Kafra did not understand that."
+level = "Only a Super Novice at exactly base level 30 can take a first job here. You can still stay."
+job = "That first job is not open to you."
+failed = "The Kafra could not finish the change. Nothing was changed."
+
+# The window's own labels (CR.9.5). Mirrored to the client (Resources/Locale) by Ragnarok > Localization > Regenerate Locale Mirror.
+# Every consequence line states what CrossroadsWindow / Player.SuperNoviceHold really does; change them together.
+
+[ui.crossroads]
+title = "Kafra"
+hold_title = "Your road, Super Novice"
+hold_intro = "Your EXP is on hold at base level 30. Choose how you go on."
+stay_title = "Stay a Super Novice"
+stay_body = "Keep leveling to 99. At 99 you may become an Ultra Novice, with every skill tree open."
+stay_final = "This choice is final and cannot be undone. The Kafra will not offer you a first job again."
+convert_title = "Take a first job"
+convert_body = "Become a first job now, at base level 30. Pick one below."
+convert_pick = "Pick a first job. Each card shows you wearing it."
+convert_cost1 = "You leave Super Novice here, at base level 30 and job level 30. Your EXP bars start empty."
+convert_cost2 = "Your stats reset to 1 for one free re-spend. Skills clear, except prize skills and the Novice book."
+convert_cost3 = "Worn gear goes back to your bag."
+convert_off = "A first job needs exactly base level 30. You can still stay."
+confirm_stay = "Stay a Super Novice?"
+confirm_convert = "Become a {0}?"
+confirm_ascend = "Become an Ultra Novice?"
+ascend_title = "Become an Ultra Novice"
+ascend_body = "You reached base level 99. Every skill tree opens to you as an Ultra Novice."
+ascend_cost = "You keep your levels and stop being a Super Novice. This is final."
+choose = "Choose"
+confirm = "Confirm"
+back = "Back"
+later = "Not now"
+close = "Close"
+refused = "The Kafra could not do that right now."
+done_stay = "You stay a Super Novice. Level on to 99."
+done_convert = "You are now a {0}. Spend your stats again."
+done_ascend = "You are an Ultra Novice. Every skill tree is open."
+exp_held = "EXP is on hold at base level 30. Talk to the Kafra to choose your road."

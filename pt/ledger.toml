@@ -1,0 +1,152 @@
+# Mesmas chaves e mesmos {N} que en/ (NpcLocaleParityTests + LedgerLineRuleTests). Cada valor cabe em duas linhas de uns 60 caracteres.
+# Sem acentos, como o resto deste idioma.
+
+[ledger.example.have]
+title = "Tenha {1} {0}"
+
+[ledger.example.defeat]
+title = "Derrote {1} {0}"
+
+[ledger.example.reach]
+title = "Chegue em {0}"
+
+[ledger.state]
+ready = "Pronto!"
+done = "Feito!"
+paused = "Esperando quem deu"
+
+[ledger.reward]
+line = "Premio: {0}"
+zeny = "{0}z"
+exp_base = "{0}% EXP base"
+exp_job = "{0}% EXP de job"
+item = "{0} x{1}"
+more = "+{0} mais"
+
+[ledger.refuse]
+version = "Atualize o jogo, por favor."
+admin = "So para admins."
+unknown = "Esse pedido sumiu."
+pin_limit = "Solte outro pedido primeiro."
+not_abandonable = "Este pedido nao pode ser largado."
+not_offer = "Isso nao e uma oferta."
+bad_request = "Nao consegui fazer isso."
+not_ready = "Ainda nao esta pronto."
+unavailable = "O Ledger esta ocupado. Tente de novo."
+
+[ledger.opp]
+material_kill = "{0} solta {1}. {2}/{3}."
+scroll_use = "Pergaminho de habilidade: {0}. Usar?"
+skill_offer = "Aprenda {0}"
+
+[ledger.offer]
+accept = "Aceitar"
+
+[ledger.deliver]
+done = "Voce entregou {0}."
+short = "Voce nao tem nada para entregar aqui."
+
+[ledger.quest.dokebi_hunter]
+title = "Derrote o Dokebi vermelho"
+
+[ledger.quest.poporing_bounty]
+title = "Derrote o Poporing gigante"
+
+[ledger.quest.poporing_cleanup]
+title = "Limpe os Poporings divididos"
+
+[ledger.quest.culvert_swarm]
+title = "Derrote o enxame de Thief Bugs"
+
+[ledger.quest.jakk_king]
+title = "Derrote o Rei Jakk"
+
+[ledger.quest.mummy_lord]
+title = "Derrote o Senhor Múmia"
+
+[ledger.quest.superkill_takepart]
+title = "Termine uma rodada de SuperKill"
+where = "Onde: Ilha do Naufrágio, 10 min a cada 2 h"
+counts = "Conta: terminar uma rodada Super Kill"
+
+[ledger.quest.landfall_takepart]
+title = "Termine uma rodada de Landfall"
+where = "Onde: o Posto de Fronteira, 10 min a cada 90 min"
+counts = "Conta: estar la quando Landfall acabar"
+
+[ledger.quest.spawn_cards_takepart]
+title = "Termine um campo de Spawn Cards"
+where = "Onde: o campo de cartas, ao abrir"
+counts = "Conta: estar no campo quando acabar"
+
+[ledger.quest.spawn_cards_duel_takepart]
+title = "Termine um duelo de Spawn Cards"
+where = "Onde: um duelo de cartas, sem hora fixa"
+counts = "Conta: jogar um duelo ate o fim"
+
+[ledger.quest.rift_takepart]
+title = "Limpe uma Fenda Azul"
+where = "Onde: porta Campo Morroc 1, 15 min a cada 3 h"
+counts = "Conta: estar la ao limpar uma Fenda azul"
+
+[ledger.quest.caravan_takepart]
+title = "Escolte uma carroca ate o destino"
+where = "Onde: estrada Campo Prontera 8, 10 min a cada 1 h"
+counts = "Conta: escoltar a carroca ate Izlude"
+
+[ledger.quest.poker_first_hand]
+title = "Jogue uma partida de Poker"
+
+[ledger.quest.poker_clan]
+title = "Jogue uma mão Clan"
+
+[ledger.quest.poker_nest]
+title = "Jogue uma mão Nest"
+
+[ledger.quest.poker_pack]
+title = "Jogue uma mão Pack"
+
+[ledger.quest.poker_house]
+title = "Vença a casa no Poker"
+
+[ledger.quest.poker_streak]
+title = "Vença três partidas de Poker"
+
+[ledger.quest.invasion_wall_takepart]
+title = "Defenda a muralha"
+where = "Onde: a muralha de Geffen, quando há Cerco"
+counts = "Conta: lutar num Cerco que a cidade vence"
+
+[ledger.quest.invasion_drill_takepart]
+title = "Lute em um treino ou cerco"
+where = "Onde: Treino ou Cerco, sem hora fixa"
+counts = "Conta: lutar num, vencendo ou nao"
+
+[ledger.quest.invasion_rank1_takepart]
+title = "Rank 1: lute em um Treino"
+where = "Onde: Treino da cidade, sem hora fixa"
+counts = "Conta: termine um Treino, ganhe ou perca"
+
+[ledger.quest.invasion_rank2_takepart]
+title = "Rank 2: defenda a muralha"
+where = "Onde: a muralha de Geffen, quando há Cerco"
+counts = "Conta: lute em um Cerco que a cidade vence"
+
+[ledger.quest.payon_quiver]
+title = "A aljava roubada"
+
+# QUEST-AUDIT: the take-part givers' Details lines (LayerGivers.txt): line one of the timed layers, the whole two lines of the untimed ones.
+[ledger.layer]
+superkill = "Onde: Ilha do Naufrágio."
+landfall = "Onde: o Posto de Fronteira."
+rift = "Onde: porta Campo Morroc 1."
+caravan = "Onde: estrada Campo Prontera 8."
+wall = "Onde: a muralha de Geffen.\nQuando há Cerco; sem hora fixa."
+drill = "Onde: Treino ou Cerco.\nQuando um começa; sem hora fixa."
+duel = "Onde: um duelo de cartas.\nQuando você iniciar um; sem hora fixa."
+level = "Volte no nível {0}.\nSeu nível é {1}."
+rank1 = "Onde: Treino da cidade.\nQuando um começa; sem hora fixa."
+rank2 = "Onde: a muralha de Geffen.\nQuando há Cerco; sem hora fixa."
+cards = "Onde: o campo de cartas.\nEsteja nele quando acabar."
+moved = "O Capitão da Muralha\nem Geffen comanda os treinos."
+ranks = "Primeiro o Treino. Depois a muralha.\nAceita o rank?"

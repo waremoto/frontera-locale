@@ -1,0 +1,157 @@
+# LEDGER.4.3 - the Ledger's server-side text (docs/LEDGER-IMPL.md D9). Source-of-truth locale: es/ and pt/ carry the same keys and the same {N}
+# placeholders (NpcLocaleParityTests + LedgerLineRuleTests). Every value fits two lines of about 60 characters: player-facing text is never longer.
+#
+# [ledger.example.*]  titles of the three example Errands in ModData/Ledger/errands.toml ({0} {1} are the row's title_args).
+# [ledger.state.*]    the second line of an entry on the card.
+# [ledger.reward.*]   the reward line ("Reward: 150z, Red Potion x3"); {0} is the part list.
+# [ledger.refuse.*]   a refusal the server sends back to the client.
+
+[ledger.example.have]
+title = "Hold {1} {0}"
+
+[ledger.example.defeat]
+title = "Defeat {1} {0}"
+
+[ledger.example.reach]
+title = "Reach {0}"
+
+[ledger.state]
+ready = "Ready!"
+done = "Done!"
+paused = "Waiting for its giver"
+
+[ledger.reward]
+line = "Reward: {0}"
+zeny = "{0}z"
+exp_base = "{0}% base EXP"
+exp_job = "{0}% job EXP"
+item = "{0} x{1}"
+more = "+{0} more"
+
+[ledger.refuse]
+version = "Please update the game."
+admin = "Admins only."
+unknown = "That errand is gone."
+pin_limit = "Unpin another errand first."
+not_abandonable = "This errand cannot be dropped."
+not_offer = "That is not an offer."
+bad_request = "I could not do that."
+not_ready = "It is not ready yet."
+unavailable = "The Ledger is busy. Try again."
+
+[ledger.opp]
+material_kill = "{0} drops {1}. {2}/{3}."
+scroll_use = "Skill scroll: {0}. Use it?"
+skill_offer = "Learn {0}"
+
+[ledger.offer]
+accept = "Accept"
+
+[ledger.deliver]
+done = "You handed over {0}."
+short = "You have nothing to hand over here."
+
+[ledger.quest.dokebi_hunter]
+title = "Slay the red Dokebi"
+
+[ledger.quest.poporing_bounty]
+title = "Slay the giant Poporing"
+
+[ledger.quest.poporing_cleanup]
+title = "Clear the split Poporings"
+
+[ledger.quest.culvert_swarm]
+title = "Fell the Thief Bug swarm"
+
+[ledger.quest.jakk_king]
+title = "Slay the Jakk King"
+
+[ledger.quest.mummy_lord]
+title = "Slay the Mummy Lord"
+
+[ledger.quest.superkill_takepart]
+title = "Finish a SuperKill round"
+where = "Where: Shipwreck Island, 10 min every 2 h"
+counts = "Counts: finish a Super Kill round"
+
+[ledger.quest.landfall_takepart]
+title = "Finish a Landfall round"
+where = "Where: the Border Post, 10 min every 90 min"
+counts = "Counts: be there when Landfall ends"
+
+[ledger.quest.spawn_cards_takepart]
+title = "Finish a Spawn Cards field"
+where = "Where: the card field, when it opens"
+counts = "Counts: be on the field when it ends"
+
+[ledger.quest.spawn_cards_duel_takepart]
+title = "Finish a Spawn Cards duel"
+where = "Where: a card duel match, no set time"
+counts = "Counts: play a duel to its end"
+
+[ledger.quest.rift_takepart]
+title = "Clear a Blue Rift"
+where = "Where: Morroc Field 1 gate, 15 min every 3 h"
+counts = "Counts: be there when a blue Rift is cleared"
+
+[ledger.quest.caravan_takepart]
+title = "Escort a wagon to its goal"
+where = "Where: Prontera Field 8 road, 10 min every 1 h"
+counts = "Counts: escort the wagon to Izlude"
+
+[ledger.quest.poker_first_hand]
+title = "Play a Poker run"
+
+[ledger.quest.poker_clan]
+title = "Play a Clan hand"
+
+[ledger.quest.poker_nest]
+title = "Play a Nest hand"
+
+[ledger.quest.poker_pack]
+title = "Play a Pack hand"
+
+[ledger.quest.poker_house]
+title = "Beat the house at Poker"
+
+[ledger.quest.poker_streak]
+title = "Win three Poker runs"
+
+[ledger.quest.invasion_wall_takepart]
+title = "Hold the wall"
+where = "Where: Geffen's walls, when a Siege hits"
+counts = "Counts: fight in a Siege the town wins"
+
+[ledger.quest.invasion_drill_takepart]
+title = "Fight in a drill or siege"
+where = "Where: a town Drill or Siege, no set time"
+counts = "Counts: fight in one, win or lose"
+
+[ledger.quest.invasion_rank1_takepart]
+title = "Rank 1: fight in a Drill"
+where = "Where: a town Drill, no set time"
+counts = "Counts: finish a Drill, win or lose"
+
+[ledger.quest.invasion_rank2_takepart]
+title = "Rank 2: hold the wall"
+where = "Where: Geffen's walls, when a Siege hits"
+counts = "Counts: fight in a Siege the town wins"
+
+[ledger.quest.payon_quiver]
+title = "The stolen quiver"
+
+# QUEST-AUDIT: the take-part givers' Details lines (LayerGivers.txt): line one of the timed layers, the whole two lines of the untimed ones.
+[ledger.layer]
+superkill = "Where: Shipwreck Island."
+landfall = "Where: the Border Post."
+rift = "Where: Morroc Field 1 gate."
+caravan = "Where: Prontera Field 8 road."
+wall = "Where: Geffen's walls.\nWhen a Siege hits; no set time."
+drill = "Where: a town Drill or Siege.\nWhen one starts; no set time."
+duel = "Where: a card duel match.\nWhen you start one; no set time."
+level = "Come back at level {0}.\nYou are level {1}."
+rank1 = "Where: a town Drill.\nWhen one starts; no set time."
+rank2 = "Where: Geffen's walls.\nWhen a Siege hits; no set time."
+cards = "Where: the card field.\nBe on it when it ends."
+moved = "The Wall Captain in Geffen\nruns the drills now."
+ranks = "Drill first. Then the wall.\nTake the rank?"

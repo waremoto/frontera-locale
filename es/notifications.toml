@@ -1,0 +1,5 @@
+# ROM-313 - las palabras propias de la píldora de notificaciones (las usa el CLIENTE). Etiquetas de la tarjeta.
+
+[ui.ntf]
+card_reward = "Premio"
+card_go = "Ir a"

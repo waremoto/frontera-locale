@@ -1,0 +1,93 @@
+# NPC dialogue and options (server-side, passed as @key). Same keys in ../es/ and ../pt/. Two lines at most.
+
+[npc.layer]
+superkill_wait = "Watch for an arena. Play one\nround, then see me."
+superkill_offer = "A SuperKill arena opens now\nand then. Play one round?"
+landfall_wait = "Watch for a Landfall round.\nFinish one, then see me."
+landfall_offer = "Landfall rounds run on and off.\nPaint a few cells?"
+cards_wait = "A card field is open on\nthe plains. Finish it."
+cards_closed = "The card field is closed.\nTry the Duel Judge in Payon."
+duel_wait = "Win or lose, finish a duel.\nThen see me."
+duel_offer = "Card duels settle things here.\nFight one to the end?"
+rift_wait = "Find a Blue Rift and clear\nit, then see me."
+rift_offer = "A Blue Rift tears open now\nand then. Clear one?"
+caravan_wait = "Join an escort and see the\nwagon arrive. Then see me."
+caravan_offer = "The wagon needs guards on the\nroad north. Escort it?"
+wall_wait = "Fight when the walls are hit.\nHold, then see me."
+rank1_wait = "Join a drill in town.\nFinish it, then see me."
+rank1_offer = "Drills run in town. Fight\nin one, win or lose?"
+rank2_offer = "Monsters hit the walls.\nHelp hold one?"
+drill_wait = "Join a drill or siege fight.\nThen see me."
+
+[npc.casino]
+play_run = "Play a run. Then see me."
+first_offer = "Sit at my table.\nPlay one run?"
+house_wait = "Beat my score on a table.\nThen see me."
+house_offer = "Think you can beat the house?\nOut-score my table."
+deals = "The house deals.\nSit down?"
+sit = "Sit at the table"
+clan_wait = "Five of one family. Play it\nat the casino, then see me."
+clan_offer = "Five cards of one family:\na Clan. Play one?"
+nest_wait = "Three and two: a Nest. Play it\nat the casino, then see me."
+nest_offer = "Three of one monster, two of\nanother: a Nest. Play one?"
+pack_wait = "Four of a kind: a Pack. Play it\nat the casino, then see me."
+pack_offer = "Four of one monster: a Pack.\nPlay one?"
+play_first = "The casino is south of town.\nPlay a run first."
+all_hands = "You know every hand.\nSee the High Roller."
+streak_wait = "Win three runs at the casino.\nThen see me."
+streak_offer = "Win three runs and the\nhouse knows your name."
+streak_done = "The house knows your name."
+beat_house = "Beat the house first.\nThe casino is south of town."
+
+[npc.dokebi]
+done = "The red Dokebi is gone.\nThank you!"
+again = "The red Dokebi still waits\non the 5th floor. Go back?"
+offer = "A red Dokebi stalks the 5th floor.\nOne hit and you are done. Face it?"
+
+[npc.poporing]
+stragglers = "The stragglers fused again!\nFell it, then clear the rest."
+splits = "Split Poporings still roam\nPayon Cave 1F. Clear them!"
+calm = "The cave is calm again.\nThank you!"
+series = "Both beasts slain!\nA bonus for the whole job: 2000z."
+tip = "The cave is calm again.\nA little extra for you: 500z."
+roams = "The giant Poporing roams\nPayon Cave 1F."
+offer = "20 Poporings fused as one\nroam Payon Cave 1F. Slay it?"
+
+[npc.jakk]
+done = "The Jakk King is gone.\nThank you!"
+reward = "You beat the Jakk King!\nHere is your reward."
+again = "The Jakk King still waits\nunder the tower. Go back?"
+offer = "A Jakk King haunts the dungeon\nunder the tower. Face it?"
+
+[npc.mummy]
+done = "The Mummy Lord sleeps at last.\nThank you!"
+again = "The Mummy Lord still walks\nthe Pyramid's 3rd floor. Go back?"
+offer = "A Mummy Lord woke on\nthe Pyramid's 3rd floor. Face it?"
+
+[npc.culvert]
+done = "The culvert is quiet again.\nThank you!"
+wait = "The swarm still crawls\nthe culvert below."
+offer = "Thief Bugs swarmed as one\nin the culvert. Clear it?"
+
+[npc.quartermaster]
+ores = "Ores"
+refined = "Steel and elements"
+rare = "Rare ores"
+ware = "{0} ({1} Medals)"
+standing = "{0} R{1}: {2} Medals."
+source_first = "Win city invasions: {0} Medals earned opens my stock."
+source_more = "Win invasions: {0} Medals earned opens rarer goods."
+source_all = "Win city invasions to earn more Medals."
+done = "Done."
+unknown_item = "That is not on the Quartermaster's list."
+rank_low = "Your Garrison Rank is too low for that."
+no_medals = "Not enough Medals."
+no_account = "No account."
+bag_full = "Your bag is full."
+title_1 = "Recruit"
+title_2 = "Militia"
+title_3 = "Sentinel"
+title_5 = "Captain"
+title_7 = "Warden"
+title_9 = "Vanguard"
+title_10 = "Marshal"

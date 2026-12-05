@@ -1,0 +1,46 @@
+# Mismas claves y mismos {N} que en/ (NpcLocaleParityTests).
+
+[crossroads.notice]
+title = "La Kafra te espera"
+body = "EXP en pausa en base 30. Elige tu camino con la Kafra."
+
+[crossroads.refusal]
+closed = "Esa eleccion no esta disponible para ti ahora."
+stayed = "Elegiste quedarte como Super Novice, asi que el camino al primer oficio esta cerrado."
+bad_action = "La Kafra no entendio eso."
+level = "Solo un Super Novice en el nivel base 30 exacto puede tomar un primer oficio aqui. Aun puedes quedarte."
+job = "Ese primer oficio no esta abierto para ti."
+failed = "La Kafra no pudo terminar el cambio. No se cambio nada."
+
+# Las etiquetas de la ventana (CR.9.5). Mismas claves y mismos {N} que en/.
+
+[ui.crossroads]
+title = "Kafra"
+hold_title = "Tu camino, Super Novice"
+hold_intro = "Tu EXP esta en pausa en el nivel base 30. Elige como sigues."
+stay_title = "Seguir como Super Novice"
+stay_body = "Sigue subiendo hasta el 99. En el 99 puedes ser Ultra Novice, con todos los arboles de habilidades abiertos."
+stay_final = "Esta eleccion es definitiva y no se puede deshacer. La Kafra no volvera a ofrecerte un primer oficio."
+convert_title = "Tomar un primer oficio"
+convert_body = "Hazte un primer oficio ahora, en el nivel base 30. Elige uno abajo."
+convert_pick = "Elige un primer oficio. Cada tarjeta te muestra con ese oficio."
+convert_cost1 = "Dejas de ser Super Novice aqui, en nivel base 30 y nivel de oficio 30. Tus barras de EXP parten vacias."
+convert_cost2 = "Tus stats vuelven a 1 para repartirlos una vez gratis. Las habilidades se borran, salvo las de premio y el libro Novice."
+convert_cost3 = "El equipo que llevas puesto vuelve a tu mochila."
+convert_off = "Un primer oficio pide exactamente el nivel base 30. Aun puedes quedarte."
+confirm_stay = "Seguir como Super Novice?"
+confirm_convert = "Ser {0}?"
+confirm_ascend = "Ser Ultra Novice?"
+ascend_title = "Ser Ultra Novice"
+ascend_body = "Llegaste al nivel base 99. Todos los arboles de habilidades se abren para ti como Ultra Novice."
+ascend_cost = "Conservas tus niveles y dejas de ser Super Novice. Es definitivo."
+choose = "Elegir"
+confirm = "Confirmar"
+back = "Atras"
+later = "Ahora no"
+close = "Cerrar"
+refused = "La Kafra no pudo hacer eso ahora."
+done_stay = "Sigues como Super Novice. Sube hasta el 99."
+done_convert = "Ahora eres {0}. Reparte tus stats otra vez."
+done_ascend = "Eres Ultra Novice. Todos los arboles estan abiertos."
+exp_held = "Tu EXP esta en pausa en el nivel base 30. Habla con la Kafra para elegir tu camino."

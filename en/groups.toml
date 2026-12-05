@@ -1,0 +1,40 @@
+# GROUPS.1a.11 - the lines of the account rung (design/groups.md section 3). PROVISIONAL wording: the operator judges tone against
+# docs/reference/writing-voice.md. Source-of-truth locale: es/ and pt/ carry the same keys (NpcLocaleParityTests). Player-facing text is
+# never longer than two lines (GroupsLocaleBudgetTests: one line, at most 140 characters).
+
+[groups.duel]
+own_character = "You can't duel your own character."
+own_side = "One of your characters is on the other side."
+
+# GROUPS.2a.9 - the party cap and the leader-only options. PROVISIONAL wording, one line each.
+[groups.party]
+full = "The party is full."
+not_leader = "Only the leader can change this."
+
+# GROUPS.3a.12 - the guild's lines. PROVISIONAL wording, one line each (operator judges tone against writing-voice.md).
+[groups.guild]
+invited = "You were invited to a guild. Open the guild window to answer."
+joined = "You joined the guild."
+left = "You left the guild."
+kicked = "You were removed from the guild."
+promoted = "You were promoted in the guild."
+demoted = "Your guild rank was lowered."
+disbanded = "Your guild was disbanded."
+full = "The guild is full."
+cooldown = "You must wait before joining another guild."
+not_officer = "Only a guild officer can do that."
+not_member = "You are not in a guild."
+
+# GROUPS.4a.7 - the founding lines: one per unmet condition, then ready / done / skipped. PROVISIONAL wording, one line each; {0} is the dial number
+# the condition names (accounts, hours, feats, zeny) or the count of members who stay in their guild.
+[groups.found]
+accounts = "Your party needs {0} different accounts."
+time = "Your party needs {0} hours together."
+feats = "Your party needs {0} shared feats."
+fee = "Founding a guild costs {0} zeny."
+not_leader = "Only the party leader can found a guild."
+in_guild = "You are already in a guild."
+name = "Pick another guild name, 3 to 24 letters."
+ready = "Your party can become a guild!"
+done = "Your party became a guild!"
+skipped = "{0} members stay in their guild."

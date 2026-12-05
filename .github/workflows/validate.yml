@@ -1,0 +1,30 @@
+name: validate
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validator self-test
+        run: python -m unittest discover -s tools -p "test_*.py" -v
+      - name: Validate the tables
+        run: |
+          set -o pipefail
+          python tools/validate_locale.py | tee report.txt
+          {
+            echo '### Locale coverage'
+            echo '```'
+            cat report.txt
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"

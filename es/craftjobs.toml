@@ -1,0 +1,25 @@
+# CRAFT-JOBS.2a - todas las negativas que pueden dar la puerta 2 y el templado, más las líneas del Enlace Kafra para una buena pieza. Mismas claves que en/ (NpcLocaleParityTests).
+# Cada línea se lee en un aviso: una frase corta, dos líneas como máximo.
+
+[craftjobs.refusal]
+disabled = "Los oficios de fabricación están cerrados por ahora."
+lent = "Un cuerpo prestado no puede fabricar."
+workshop_only = "Eso solo lo hace el taller Kafra."
+need_blade = "Necesitas Forja de Hojas para las hojas."
+need_blunt = "Necesitas Forja de Contundentes para las mazas."
+need_piercing = "Necesitas Forja de Perforantes para las lanzas."
+need_brew = "Necesitas Farmacia para preparar pociones."
+need_binding = "Esa arma también necesita Ensamblar Arma."
+need_oridecon = "Ese nivel necesita Investigación de Oridecon."
+need_stone_skill = "Las piedras necesitan Piedra Encantada."
+bad_stone = "Eso no es una piedra elemental."
+bad_qty = "Las armas van de una en una; un lote tiene límite."
+no_crafter = "Ese artesano no está en tu cuenta, o no está."
+forge_later = "El juego de forja aún no está abierto."
+forge_busy = "Ya tienes un pedido de forja abierto."
+unknown_temper = "No existe ese templado."
+need_temper = "Necesitas la habilidad de templado para eso."
+
+[craftjobs.link]
+excellent = "¡Excelente trabajo!"
+masterpiece = "¡Obra maestra!"

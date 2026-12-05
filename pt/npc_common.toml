@@ -1,0 +1,28 @@
+# Diálogos de NPC (português do Brasil). Same keys as ../en/.
+
+[npc.common]
+accept = "Aceitar"
+details = "Detalhes"
+leave = "Sair"
+not_yet = "Agora não"
+never_mind = "Deixa pra lá."
+try_later = "Agora não.\nTente de novo daqui a pouco."
+well_done = "Muito bem.\nObrigado!"
+took_part = "Você participou!\nAqui está sua recompensa."
+well_played = "Bem jogado!\nAqui está sua recompensa."
+way_blocked = "O caminho está bloqueado.\nTente de novo daqui a pouco."
+way_blocked_talk = "O caminho está bloqueado.\nFale comigo de novo."
+gold_light = "Entre na luz dourada."
+open_way = "Abrir o caminho"
+face_it = "Enfrentar"
+
+[npc.forge]
+intro = "Sou {0}, o ferreiro.\nArmas, armaduras, equipamento: quer refinar algo?"
+refine = "Refinar equipamento"
+too_full = "Nossa, você está carregado!\nVolte com menos itens."
+purify = "Eu purifico Rough Oridecon e Rough Elunium.\n5 pedras brutas viram 1 pura."
+trade = "Trocar"
+metal = "Vendo <color=#007777>Phracon</color> para armas de nível 1\ne <color=#007777>Emveretarcon</color> para armas de nível 2."
+metal_merchant = "<color=#007777>Phracon</color> para nível 1, <color=#007777>Emveretarcon</color> para nível 2.\nSem desconto, desculpe."
+buy_ores = "Comprar minérios"
+repair = "Eu consertaria seu equipamento, mas nada quebra!\nVocês têm sorte."

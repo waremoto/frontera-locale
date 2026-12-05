@@ -1,0 +1,28 @@
+# NPC dialogue and options (server-side, passed as @key). Same keys in ../es/ and ../pt/. Two lines at most.
+
+[npc.common]
+accept = "Accept"
+details = "Details"
+leave = "Leave"
+not_yet = "Not now"
+never_mind = "Never mind."
+try_later = "Not now.\nTry again in a moment."
+well_done = "Well done.\nThank you!"
+took_part = "You took part!\nHere is your reward."
+well_played = "Well played!\nHere is your reward."
+way_blocked = "The way is blocked.\nTry again in a moment."
+way_blocked_talk = "The way is blocked.\nTalk to me again."
+gold_light = "Walk into the gold light."
+open_way = "Open the way"
+face_it = "Face it"
+
+[npc.forge]
+intro = "I'm {0}, the Armsmith.\nWeapons, armor, gear: want any of it refined?"
+refine = "Refine Gear"
+too_full = "Whoa, you sure are carrying a lot!\nCome back with fewer items."
+purify = "I purify Rough Oridecon and Rough Elunium.\n5 rough stones make 1 pure one."
+trade = "Trade"
+metal = "I sell <color=#007777>Phracon</color> for Level 1 weapons\nand <color=#007777>Emveretarcon</color> for Level 2 weapons."
+metal_merchant = "<color=#007777>Phracon</color> for Level 1 weapons, <color=#007777>Emveretarcon</color> for Level 2.\nNo discounts, sorry."
+buy_ores = "Buy ores"
+repair = "I'd repair your gear, but nothing ever breaks!\nYou people have it lucky."

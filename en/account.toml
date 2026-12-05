@@ -1,0 +1,79 @@
+# ACCOUNT-ROSTER.2.10 - every line the account roster says (Kafra Link lines, raiser "account"; Simulation/Account/AccountLines.cs).
+# PROVISIONAL wording: the operator judges the tone against docs/reference/writing-voice.md. Source-of-truth locale: es/ and pt/ carry the same keys and the same
+# {0} placeholders (NpcLocaleParityTests). {0} is the companion's name. A Link line is a title (line 1) and an optional body (line 2); every line, with a
+# 24-character name in {0}, fits 60 characters (AccountLocaleTests). Deadpan, warm, one specific noun each, no explaining, no winking.
+#
+# Refusals are KEYS first: the append-only RosterRefusal byte goes to the client, and these are the one-line texts the Link speaks for it. The roster being off
+# (disabled), nobody to tell (owner-offline) and the obsolete pvp-map refusal are not spoken.
+
+[account.called]
+title = "{0} caught up."
+body = "Brought a sandwich. Ate half."
+
+[account.dismissed]
+title = "{0} went back to the Kafra."
+body = "Your seat stays warm."
+
+[account.down]
+title = "{0} is down."
+body = "A Yggdrasil Leaf would help."
+
+[account.rested.dead]
+title = "{0} limped back to the Kafra."
+body = "There is soup."
+
+[account.rested.map]
+title = "{0} stayed outside."
+body = "The doorway is narrow."
+
+[account.rested.duel]
+title = "{0} sits this one out."
+body = "Someone has to hold the coats."
+
+[account.refusal]
+own-main = "You're already here. Call someone else."
+already-live = "{0} is already out there."
+call-pending = "{0} is still lacing boots."
+not-found = "That slot is an empty chair."
+load-failed = "The roster jammed. Try again."
+not-called = "Nobody's out. Nothing to send home."
+cap-reached = "The bench is full. Someone sits."
+on-cooldown = "Easy. The kettle is still hot."
+map-cap = "The hall is too narrow for company."
+party-duel = "No company mid-duel. Wait for the bell."
+in-combat = "Not mid-fight. Catch your breath."
+possessing = "You're inside someone else. Step out first."
+target-possessed = "Someone else is driving {0}."
+no-kafra = "Find a Kafra first."
+busy = "Hands full. Try in a moment."
+swap-pending = "One swap at a time."
+zone-locked = "Too rough out here to change seats."
+party-full = "The party has no chair for that swap."
+no-slot = "Every slot is taken."
+training-off = "Nobody is drilling today."
+rate-limited = "Slow down. The list can't keep up."
+unavailable = "That door is shut right now."
+
+# ACCOUNT-ROSTER.3 - the Kafra door, the swap of the main, the second character. PROVISIONAL wording, like everything above: the operator judges the tone.
+[account.menu]
+account = "Characters"
+
+[account.swap]
+cancelled = "Nobody changed seats."
+
+[account.swap.start]
+title = "Trading places with {0}."
+body = "Stand still."
+
+[account.swap.done]
+title = "{0} is up front now."
+body = "The rest fall in behind."
+
+[account.created]
+title = "{0} is on the list."
+body = "Fresh boots. Still stiff."
+
+# ACCOUNT-ROSTER.4.1 - Training. PROVISIONAL wording, like everything above: the operator judges the tone.
+[account.trained]
+title = "{0} came back from the yard."
+body = "Sore. Sharper. Hungry."

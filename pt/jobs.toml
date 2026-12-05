@@ -1,0 +1,114 @@
+# CLASSIC-RETURN lane A - Portuguese (Brazilian). Same keys as ../en/jobs.toml.
+
+[job.name]
+0 = "Novice"
+1 = "Swordsman"
+2 = "Archer"
+3 = "Mage"
+4 = "Acolyte"
+5 = "Thief"
+6 = "Merchant"
+7 = "Knight"
+8 = "Wizard"
+9 = "Priest"
+10 = "Hunter"
+11 = "Assassin"
+12 = "Blacksmith"
+13 = "Crusader"
+14 = "Sage"
+15 = "Bard"
+16 = "Dancer"
+17 = "Monk"
+18 = "Rogue"
+19 = "Alchemist"
+20 = "Super Novice"
+26 = "Ultra Novice"
+
+[job.pitch]
+0 = "Todos começam aqui. Aprenda o básico e escolha seu caminho."
+1 = "Linha de frente. Aguenta os golpes e acerta a multidão."
+2 = "Fica atrás e atira de longe."
+3 = "Frágil, mas domina fogo, gelo e raio."
+4 = "Cura e apoia o grupo inteiro."
+5 = "Rápido e sorrateiro. Ataca primeiro e ataca duas vezes."
+6 = "Carrega o butim e pechincha por mais."
+7 = "Cavalaria pesada com lança e muito dano."
+8 = "Lança enormes magias de área que limpam uma sala."
+9 = "Grande curandeiro que abençoa e segura a linha."
+10 = "Armadilhas e falcões, mortal de longe."
+11 = "Duas lâminas e veneno; some antes de ser visto."
+12 = "Forja equipamentos e maneja um martelo poderoso."
+13 = "Escudo e lança sagrados que protegem o grupo."
+14 = "Estuda os elementos e dobra a magia à sua vontade."
+15 = "Toca canções que fortalecem o grupo todo."
+16 = "Danças que abençoam aliados e atrapalham inimigos."
+17 = "Punhos, combos e esferas espirituais."
+18 = "Rouba, ataca pelas costas e abre qualquer fechadura."
+19 = "Prepara poções e arremessa bombas."
+20 = "Começa cedo e experimenta um pouco de tudo."
+26 = "Reúne todas as árvores de habilidades, uma habilidade por vez."
+
+[job.step]
+keep = "Você mantém: nível base, atributos e habilidades aprendidas."
+lose = "Seu nível de trabalho volta a 1. O equipamento sai,\nmas continua seu."
+notopen = "Ainda não disponível."
+maintenance = "As provas das guildas fecham hoje.\nA Kafra Corporation registra sua troca."
+done = "Pronto. Bem-vindo, {0}."
+
+[job.step.next]
+1 = "Próximo: Knight ou Crusader no nível de job 40."
+2 = "Próximo: Hunter, Bard ou Dancer no nível de job 40."
+3 = "Próximo: Wizard ou Sage no nível de job 40."
+4 = "Próximo: Priest ou Monk no nível de job 40."
+5 = "Próximo: Assassin ou Rogue no nível de job 40."
+6 = "Próximo: Blacksmith ou Alchemist no nível de job 40."
+
+[job.step.confirm]
+title = "Mudar para {0}?"
+body = "Seu nível de job volta a 1 e alguns equipamentos podem ser removidos. A mudança é permanente."
+yes = "Sim, mudar"
+no = "Espere, voltar"
+
+[job.refusal]
+level = "Seu nível de job ainda não é suficiente para esse job."
+notopen = "Esse job ainda não está disponível."
+branch = "Esse job não decorre do seu atual."
+other = "Essa troca de job não é possível agora."
+invalid = "A opção expirou. Reabra a lista de jobs com uma Kafra."
+nokafra = "Você precisa estar ao lado de uma Kafra para trocar de job."
+
+[ui]
+back = "Voltar"
+next = "Próximo"
+replay = "Repetir"
+step = "Passo {0} de {1}"
+eligible_job_change = "Nível de job 10! Fale com qualquer Kafra para mudar de job."
+
+[ui.conversation]
+title = "Conversa"
+leave = "Sair"
+enter = "Espaço"
+
+
+[ui.job_change]
+title = "Escolha um job"
+become = "Escolher"
+maintenance = "Sem prova"
+close = "Fechar"
+pick_hint = "Escolha um job. Cada cartão mostra você com ele."
+
+[ui.explainer.jobs]
+title = "O caminho"
+1 = "Você começa como Novice."
+2 = "Lute fora da cidade até o nível de job chegar a 10."
+3 = "No nível de job 10, qualquer Kafra registra seu primeiro job."
+4 = "O nível de job 40 abre o segundo job. O 50 dá todos os pontos."
+5 = "Toda a árvore de habilidades do seu job é sua para comprar com pontos."
+
+[ui.explainer.supernovice]
+title = "Super Novice"
+1 = "Uma Kafra pode te levar ao nível base 20 como Super Novice."
+2 = "No nível base 30, sua EXP espera enquanto você escolhe."
+3 = "Fique e chegue ao 99 para virar Ultra Novice com todas as árvores. Ou pegue um primeiro job no nível base 30."
+4 = "Peça a qualquer Kafra e você parte para Comodo, onde os Super Novice treinam."
+5 = "Para voltar, siga a leste pela caverna de Mao, ou pague uma Kafra para teleportar você."

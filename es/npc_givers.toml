@@ -1,0 +1,93 @@
+# Diálogos de NPC (español latinoamericano neutro). Same keys as ../en/.
+
+[npc.layer]
+superkill_wait = "Espera una arena. Juega una\nronda y vuelve a verme."
+superkill_offer = "A veces se abre una arena\nSuperKill. ¿Juegas una ronda?"
+landfall_wait = "Espera una ronda de Landfall.\nTermina una y vuelve a verme."
+landfall_offer = "Landfall abre de vez en cuando.\n¿Pintas unas casillas?"
+cards_wait = "Hay un campo de cartas en\nlas llanuras. Termínalo."
+cards_closed = "El campo de cartas está cerrado.\nVe al Duel Judge en Payon."
+duel_wait = "Gana o pierde, termina un duelo.\nLuego ven a verme."
+duel_offer = "Aquí todo se arregla con duelos\nde cartas. ¿Peleas uno?"
+rift_wait = "Busca una Blue Rift, límpiala\ny vuelve a verme."
+rift_offer = "De vez en cuando se abre una\nBlue Rift. ¿Limpias una?"
+caravan_wait = "Únete a una escolta hasta que\nllegue el carro. Luego ven."
+caravan_offer = "El carro necesita guardias en\nel camino norte. ¿Lo escoltas?"
+wall_wait = "Pelea cuando ataquen los muros.\nResiste y ven a verme."
+rank1_wait = "Únete a un simulacro en la\nciudad. Termínalo y ven."
+rank1_offer = "Hay simulacros en la ciudad.\n¿Peleas en uno, como salga?"
+rank2_offer = "Los monstruos atacan los muros.\n¿Ayudas a defender uno?"
+drill_wait = "Pelea en un simulacro o un\nasedio. Luego ven a verme."
+
+[npc.casino]
+play_run = "Juega una partida. Luego ven."
+first_offer = "Siéntate en mi mesa.\n¿Una partida?"
+house_wait = "Supera mi puntaje en una mesa.\nLuego ven a verme."
+house_offer = "¿Crees que le ganas a la casa?\nSupera el puntaje de mi mesa."
+deals = "La casa reparte.\n¿Te sientas?"
+sit = "Sentarse a la mesa"
+clan_wait = "Cinco de una familia. Júgalo\nen el casino y ven a verme."
+clan_offer = "Cinco cartas de una familia:\nun Clan. ¿Juegas uno?"
+nest_wait = "Tres y dos: un Nest. Júgalo\nen el casino y ven a verme."
+nest_offer = "Tres de un monstruo y dos de\notro: un Nest. ¿Juegas uno?"
+pack_wait = "Cuatro iguales: un Pack. Júgalo\nen el casino y ven a verme."
+pack_offer = "Cuatro de un monstruo: un Pack.\n¿Juegas uno?"
+play_first = "El casino está al sur.\nPrimero juega una partida."
+all_hands = "Ya conoces todas las manos.\nVe con el High Roller."
+streak_wait = "Gana tres partidas en el casino.\nLuego ven a verme."
+streak_offer = "Gana tres partidas y la casa\nsabrá tu nombre."
+streak_done = "La casa sabe tu nombre."
+beat_house = "Primero gánale a la casa.\nEl casino está al sur."
+
+[npc.dokebi]
+done = "El Dokebi rojo ya no está.\n¡Gracias!"
+again = "El Dokebi rojo sigue en el\n5º piso. ¿Regresas?"
+offer = "Un Dokebi rojo ronda el 5º piso.\nUn golpe y se acabó. ¿Vas?"
+
+[npc.poporing]
+stragglers = "¡Los rezagados se fusionaron!\nDerríbalo y limpia el resto."
+splits = "Aún hay Poporings sueltos en\nPayon Cave 1F. ¡Límpialos!"
+calm = "La cueva está en calma.\n¡Gracias!"
+series = "¡Cayeron las dos bestias!\nBono por todo el trabajo: 2000z."
+tip = "La cueva está en calma.\nUn extra para ti: 500z."
+roams = "El Poporing gigante ronda\nPayon Cave 1F."
+offer = "20 Poporings fusionados rondan\nPayon Cave 1F. ¿Lo cazas?"
+
+[npc.jakk]
+done = "El Jakk King ya no está.\n¡Gracias!"
+reward = "¡Venciste al Jakk King!\nAquí está tu recompensa."
+again = "El Jakk King sigue bajo la\ntorre. ¿Regresas?"
+offer = "Un Jakk King ronda la mazmorra\nbajo la torre. ¿Lo enfrentas?"
+
+[npc.mummy]
+done = "El Mummy Lord por fin duerme.\n¡Gracias!"
+again = "El Mummy Lord sigue en el\n3er piso. ¿Regresas?"
+offer = "Un Mummy Lord despertó en el\n3er piso. ¿Lo enfrentas?"
+
+[npc.culvert]
+done = "La alcantarilla está en calma.\n¡Gracias!"
+wait = "El enjambre sigue en la\nalcantarilla."
+offer = "Los Thief Bugs se juntaron en\nla alcantarilla. ¿La limpias?"
+
+[npc.quartermaster]
+ores = "Minerales"
+refined = "Acero y elementos"
+rare = "Minerales raros"
+ware = "{0} ({1} Medallas)"
+standing = "{0} R{1}: {2} Medallas."
+source_first = "Gana invasiones: {0} Medallas ganadas abren mi puesto."
+source_more = "Gana invasiones: {0} Medallas abren bienes raros."
+source_all = "Gana invasiones para conseguir más Medallas."
+done = "Listo."
+unknown_item = "Eso no está en la lista del intendente."
+rank_low = "Tu rango de guarnición no alcanza."
+no_medals = "No te alcanzan las Medallas."
+no_account = "No hay cuenta."
+bag_full = "Tu bolsa está llena."
+title_1 = "Recluta"
+title_2 = "Miliciano"
+title_3 = "Centinela"
+title_5 = "Capitán"
+title_7 = "Guardián"
+title_9 = "Vanguardia"
+title_10 = "Mariscal"

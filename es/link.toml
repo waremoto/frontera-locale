@@ -1,0 +1,47 @@
+# Mismas claves y mismos {N} que en/ (NpcLocaleParityTests). Cada valor cabe en el presupuesto del Link (LinkLocaleBudgetTests):
+# como mucho dos lineas de 60 caracteres y botones de 16. Sin acentos, como el resto de este idioma.
+
+[link]
+hello = "Hola, soy tu Kafra Link. Hablaré poco."
+away = "{0} avisos mientras no estabas"
+test = "Línea de prueba de Kafra Link."
+
+[link.action]
+mute = "Silenciar"
+
+[link.offer]
+gone = "Esa oferta ya no está."
+
+[link.accept]
+refused = "Ahora no puedo hacerlo."
+
+[link.sn]
+offer = "¿Quieres ventaja? Una Kafra puede hacerte Super Novice."
+action = "Cuéntame"
+
+[ui.link]
+window_title = "Kafra Link"
+summary = "{0} avisos"
+summary_one = "{0} aviso"
+today = "Hoy"
+away_group = "Mientras no estabas"
+all_history = "Historial"
+clear = "Borrar"
+mark_read = "Marcar leídas"
+active_one = "{0} aviso activo"
+active_many = "{0} avisos activos"
+recent = "{0} recientes"
+nothing = "Nada todavía"
+empty = "Nada todavía."
+toggle = "Kafra Link"
+focus = "Concentración"
+muted = "Kafra Link apagada"
+undo = "Deshacer"
+sn_start = "Empezar como Super Novice"
+sn_confirm = "Toca otra vez: te vuelves Super Novice."
+settings_enabled = "Mostrar líneas de Kafra Link"
+settings_focus = "Atajo de concentración"
+new_count = "{0} nuevas"
+no_detail = "Sin más detalles."
+settings_animate = "Agitar y brillar al llegar"
+settings_messages = "Mostrar las nuevas como mensajes"

@@ -1,0 +1,74 @@
+# ACCOUNT-ROSTER.2.10 - as linhas do roster da conta (linhas do Kafra Link, raiser "account"). Redacao PROVISORIA: o operador julga o tom.
+# Mesmas chaves e mesmos {0} que en/ (NpcLocaleParityTests). {0} e o nome do companheiro. Cada linha, com um nome de 24 caracteres, cabe em 60.
+
+[account.called]
+title = "{0} chegou."
+body = "Trouxe um sanduíche. Já comeu metade."
+
+[account.dismissed]
+title = "{0} voltou para a Kafra."
+body = "Seu lugar continua quente."
+
+[account.down]
+title = "{0} caiu."
+body = "Uma Folha de Yggdrasil ajudaria."
+
+[account.rested.dead]
+title = "{0} voltou mancando para a Kafra."
+body = "Tem sopa."
+
+[account.rested.map]
+title = "{0} ficou do lado de fora."
+body = "O corredor é estreito."
+
+[account.rested.duel]
+title = "{0} fica fora desta rodada."
+body = "Alguém tem que cuidar dos casacos."
+
+[account.refusal]
+own-main = "Você já está aqui. Chame outro."
+already-live = "{0} já está por aí."
+call-pending = "{0} ainda amarra as botas."
+not-found = "Esse lugar é uma cadeira vazia."
+load-failed = "A lista travou. Tente de novo."
+not-called = "Ninguém está fora. Nada a mandar de volta."
+cap-reached = "O banco está cheio. Alguém senta."
+on-cooldown = "Calma. A chaleira ainda está quente."
+map-cap = "O corredor é estreito demais para companhia."
+party-duel = "Sem companhia em duelo. Espere o sino."
+in-combat = "No meio da briga não. Respire primeiro."
+possessing = "Você está dentro de outro. Saia primeiro."
+target-possessed = "Outra pessoa controla {0}."
+no-kafra = "Procure uma Kafra primeiro."
+busy = "Mãos ocupadas. Tente em um instante."
+swap-pending = "Uma troca por vez."
+zone-locked = "Aqui fora está difícil demais para trocar."
+party-full = "O grupo não tem cadeira para essa troca."
+no-slot = "Todos os lugares estão ocupados."
+training-off = "Hoje ninguém treina."
+rate-limited = "Mais devagar. A lista não acompanha."
+unavailable = "Essa porta está fechada agora."
+
+# ACCOUNT-ROSTER.3 - a porta da Kafra, a troca do principal, o segundo personagem. Redacao PROVISORIA.
+[account.menu]
+account = "Personagens"
+
+[account.swap]
+cancelled = "Ninguém trocou de lugar."
+
+[account.swap.start]
+title = "Trocando de lugar com {0}."
+body = "Fique parado."
+
+[account.swap.done]
+title = "{0} vai à frente."
+body = "Os outros vão atrás."
+
+[account.created]
+title = "{0} está na lista."
+body = "Botas novas. Ainda duras."
+
+# ACCOUNT-ROSTER.4.1 - Training. Wording PROVISIONAL.
+[account.trained]
+title = "{0} voltou do pátio."
+body = "Dolorido. Mais afiado. Com fome."

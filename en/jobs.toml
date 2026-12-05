@@ -1,0 +1,116 @@
+# CLASSIC-RETURN lane A - job names, pitches and the strings the job-change and explainer windows show.
+# Source-of-truth locale: es/ and pt/ carry the same keys (NpcLocaleParityTests). The client mirrors these.
+# Job ids are Db/Jobs.csv ids (0-20 and 26); the raw Jobs.csv class name is never changed.
+
+[job.name]
+0 = "Novice"
+1 = "Swordsman"
+2 = "Archer"
+3 = "Mage"
+4 = "Acolyte"
+5 = "Thief"
+6 = "Merchant"
+7 = "Knight"
+8 = "Wizard"
+9 = "Priest"
+10 = "Hunter"
+11 = "Assassin"
+12 = "Blacksmith"
+13 = "Crusader"
+14 = "Sage"
+15 = "Bard"
+16 = "Dancer"
+17 = "Monk"
+18 = "Rogue"
+19 = "Alchemist"
+20 = "Super Novice"
+26 = "Ultra Novice"
+
+[job.pitch]
+0 = "Everyone starts here. Learn the basics, then pick a road."
+1 = "Front line. Takes the hits, hits the crowd."
+2 = "Stays back and shoots from range."
+3 = "Fragile, but bends fire, ice and lightning."
+4 = "Heals and supports the whole party."
+5 = "Fast and sneaky. Strikes first, strikes twice."
+6 = "Carries the loot and haggles for more."
+7 = "Heavy cavalry with a spear and big damage."
+8 = "Casts huge area spells that clear a room."
+9 = "Master healer who blesses and holds the line."
+10 = "Traps and falcons, deadly from afar."
+11 = "Dual blades and poison, gone before they see you."
+12 = "Forges gear and swings a mighty hammer."
+13 = "Holy shield and spear that guard the party."
+14 = "Studies the elements and bends magic to will."
+15 = "Plays songs that empower the whole group."
+16 = "Dances that bless allies and hinder foes."
+17 = "Fists, combos and spirit spheres."
+18 = "Steals, backstabs and picks every lock."
+19 = "Brews potions and throws bombs."
+20 = "Starts early and dabbles in everything."
+26 = "Holds every skill tree, gathered one skill at a time."
+
+[job.step]
+keep = "You keep: base level, stats and learned skills."
+lose = "Job level back to 1. Your gear comes off,\nbut it stays yours."
+notopen = "Not open yet."
+maintenance = "The guild trials are closed today.\nKafra Corporation files your job change."
+done = "Done. Welcome, {0}."
+
+[job.step.next]
+1 = "Next: Knight or Crusader at job level 40."
+2 = "Next: Hunter, Bard or Dancer at job level 40."
+3 = "Next: Wizard or Sage at job level 40."
+4 = "Next: Priest or Monk at job level 40."
+5 = "Next: Assassin or Rogue at job level 40."
+6 = "Next: Blacksmith or Alchemist at job level 40."
+
+[job.step.confirm]
+title = "Change to {0}?"
+body = "Your job level resets to 1 and gear may come off. This change is permanent."
+yes = "Yes, change"
+no = "Wait, go back"
+
+[job.refusal]
+level = "Your job level is not high enough for that job yet."
+notopen = "That job is not open yet."
+branch = "That job does not follow from your current one."
+other = "That job change is not possible right now."
+invalid = "That choice expired. Reopen the job list at a Kafra."
+nokafra = "You need to stand next to a Kafra to change jobs."
+
+[ui]
+back = "Back"
+next = "Next"
+replay = "Replay"
+step = "Step {0} of {1}"
+eligible_job_change = "Job level 10! Speak to any Kafra to change jobs."
+
+[ui.conversation]
+title = "Conversation"
+leave = "Leave"
+enter = "Space"
+
+
+[ui.job_change]
+title = "Choose a job"
+become = "Choose"
+maintenance = "No trial"
+close = "Close"
+pick_hint = "Pick a job. Each card shows you wearing it."
+
+[ui.explainer.jobs]
+title = "The road"
+1 = "You start as a Novice."
+2 = "Fight outside town until your job level reaches 10."
+3 = "At job level 10, any Kafra files your first job."
+4 = "Job level 40 opens the second job. Level 50 gives every point."
+5 = "Your job's whole skill tree is yours to buy with points."
+
+[ui.explainer.supernovice]
+title = "Super Novice"
+1 = "A Kafra can skip you ahead to base level 20 as a Super Novice."
+2 = "At base level 30, your EXP waits while you choose."
+3 = "Stay and reach 99 to become an Ultra Novice with every tree. Or take a first job at base level 30."
+4 = "Ask any Kafra and you leave for Comodo, where Super Novices train."
+5 = "To go home, walk east through the Mao cave, or pay a Kafra to warp you."

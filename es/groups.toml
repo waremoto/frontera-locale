@@ -1,0 +1,38 @@
+# Mismas claves y mismos {N} que en/ (NpcLocaleParityTests). Texto PROVISIONAL: el operador juzga el tono contra docs/reference/writing-voice.md.
+# Una linea, como mucho 140 caracteres. Sin acentos, como el resto de este idioma.
+
+[groups.duel]
+own_character = "No puedes batirte en duelo con tu propio personaje."
+own_side = "Uno de tus personajes esta del otro lado."
+
+# GROUPS.2a.9 - el limite del grupo y las opciones solo del lider. Texto PROVISIONAL, una linea cada uno.
+[groups.party]
+full = "El grupo esta lleno."
+not_leader = "Solo el lider puede cambiar esto."
+
+# GROUPS.3a.12 - las lineas del gremio. Texto PROVISIONAL, una linea cada uno.
+[groups.guild]
+invited = "Te invitaron a un gremio. Abre la ventana del gremio para responder."
+joined = "Te uniste al gremio."
+left = "Saliste del gremio."
+kicked = "Te sacaron del gremio."
+promoted = "Te ascendieron en el gremio."
+demoted = "Bajaron tu rango en el gremio."
+disbanded = "Tu gremio fue disuelto."
+full = "El gremio esta lleno."
+cooldown = "Debes esperar antes de unirte a otro gremio."
+not_officer = "Solo un oficial del gremio puede hacer eso."
+not_member = "No estas en un gremio."
+
+# GROUPS.4a.7 - las lineas de la fundacion: una por condicion, luego ready / done / skipped. Texto PROVISIONAL, una linea cada uno.
+[groups.found]
+accounts = "Tu grupo necesita {0} cuentas distintas."
+time = "Tu grupo necesita {0} horas juntos."
+feats = "Tu grupo necesita {0} hazanas compartidas."
+fee = "Fundar un gremio cuesta {0} zeny."
+not_leader = "Solo el lider del grupo puede fundar un gremio."
+in_guild = "Ya estas en un gremio."
+name = "Elige otro nombre de gremio, de 3 a 24 letras."
+ready = "Tu grupo puede convertirse en gremio!"
+done = "Tu grupo se convirtio en gremio!"
+skipped = "{0} miembros se quedan en su gremio."

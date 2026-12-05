@@ -1,0 +1,9 @@
+# CLASSIC-RETURN CR.4 - linhas dos premios de habilidade (design/classic-return.md secao 4).
+# Mesmas chaves e mesmos {N} que en/ (NpcLocaleParityTests).
+
+[prize]
+learned = "O pergaminho se desfaz. Voce ganhou {0}, agora nivel {1}."
+capped = "Voce ja tem {0} no nivel maximo. O pergaminho fica na sua bolsa."
+unlearnable = "Este pergaminho ficou em branco. Nada pode ser aprendido dele."
+out_of_chain = "{0} e uma habilidade de premio fora da sua classe. Pontos de habilidade nao a aumentam, so mais pergaminhos."
+minigame_first_win = "Um pergaminho de habilidade cai da maquina: {0}."

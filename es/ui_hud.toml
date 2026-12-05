@@ -1,0 +1,14 @@
+# Shared HUD lines: character box, error prefix, mod permission prompt.
+
+[ui.hud]
+weight = "Peso:"
+zeny = "Zeny:"
+error_prefix = "Error:"
+error_line = "Error: {0}"
+allow = "Permitir"
+deny = "Denegar"
+mod_permissions = "<b>{0}</b> (v{1}) pide estos permisos:\n\n{2}\n\n¿Permitir que este mod se ejecute?"
+sign_shop = "Tienda"
+sign_too_far = "No puedes abrir esa tienda desde aquí. Acércate al puesto."
+drop_equipment_open = "No puedes soltar objetos con la ventana de equipo abierta."
+drop_storage_open = "No puedes soltar objetos con el almacén abierto."

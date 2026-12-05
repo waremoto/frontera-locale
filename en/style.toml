@@ -1,0 +1,31 @@
+# STYLE-BRIDGE SB.2.6 - Settings > Interface > Overhead elements. Mirrored to the client
+# (Resources/Locale) by Ragnarok > Localization > Regenerate Locale Mirror. Same keys in en/es/pt.
+
+[ui.style]
+overhead_label = "Overhead elements"
+overhead_follow = "Follow theme"
+overhead_dark = "Always dark"
+overhead_light = "Always light"
+overhead_hint = "Chat bubbles and bars over characters. They follow the UI theme, or stay dark or light on any map."
+bubble_text_label = "Readable bubble text"
+bubble_text_auto = "Automatic"
+bubble_text_always = "Always"
+bubble_text_never = "Never (pixel face)"
+bubble_text_hint = "Automatic uses the plain face only for lines with accents. Names stay pixel."
+
+[ui.explainer]
+kafra = "Kafra"
+joblv = "Job level {0}"
+baselv = "Base level {0}"
+firstjob = "First job"
+hold = "EXP holds"
+way_walk = "Walk east"
+way_warp = "Kafra warp"
+way_peco = "Peco ride"
+
+[ui.lang]
+label = "Language"
+en = "English"
+es = "Español"
+pt = "Português"
+hint = "Changes the game text. Your account remembers it."

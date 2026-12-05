@@ -1,0 +1,22 @@
+# Spoken lines of client-side cinematic scenes (Resources/Cinematics/*.json, StreamingAssets/cinematics/*.cinematic.json). Two lines at most.
+
+[ui.cinematic.quiver]
+paid = "Eu paguei por essas flechas!"
+stole = "Ele roubou minhas flechas!"
+stop = "Parem esse ladrão!"
+which_way = "Não o vejo. Para onde ele foi?"
+no_prints = "Sem pegadas depois da curva. Perdemos ele."
+sight = "Sight!"
+not_light = "Agh! A luz não!"
+right_there = "Ele estava bem ali?!"
+found_me = "Agh! Me acharam!"
+next_to_me = "Do meu lado? O tempo todo?"
+keep_them = "Fiquem com elas! Fui!"
+come_back = "Volte aqui!"
+let_run = "Deixa correr. Ele largou."
+thank_you = "Minhas flechas! Obrigada."
+good_eyes = "Belo olhar, amigo."
+
+[ui.cinematic.bells]
+ask = "Você ouviu os sinos na fonte?"
+answer = "Sinos? Ninguém os toca há anos."

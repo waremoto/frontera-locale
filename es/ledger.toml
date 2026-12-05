@@ -1,0 +1,152 @@
+# Mismas claves y mismos {N} que en/ (NpcLocaleParityTests + LedgerLineRuleTests). Cada valor cabe en dos lineas de unos 60 caracteres.
+# Sin acentos, como el resto de este idioma.
+
+[ledger.example.have]
+title = "Ten {1} {0}"
+
+[ledger.example.defeat]
+title = "Derrota {1} {0}"
+
+[ledger.example.reach]
+title = "Llega a {0}"
+
+[ledger.state]
+ready = "Listo!"
+done = "Hecho!"
+paused = "Esperando a quien lo dio"
+
+[ledger.reward]
+line = "Premio: {0}"
+zeny = "{0}z"
+exp_base = "{0}% EXP base"
+exp_job = "{0}% EXP de job"
+item = "{0} x{1}"
+more = "+{0} mas"
+
+[ledger.refuse]
+version = "Actualiza el juego, por favor."
+admin = "Solo admins."
+unknown = "Ese encargo ya no esta."
+pin_limit = "Suelta otro encargo primero."
+not_abandonable = "Este encargo no se puede dejar."
+not_offer = "Eso no es una oferta."
+bad_request = "No pude hacerlo."
+not_ready = "Aun no esta listo."
+unavailable = "El Ledger esta ocupado. Reintenta."
+
+[ledger.opp]
+material_kill = "{0} suelta {1}. {2}/{3}."
+scroll_use = "Pergamino de habilidad: {0}. Usarlo?"
+skill_offer = "Aprende {0}"
+
+[ledger.offer]
+accept = "Aceptar"
+
+[ledger.deliver]
+done = "Entregaste {0}."
+short = "No tienes nada que entregar aqui."
+
+[ledger.quest.dokebi_hunter]
+title = "Derrota al Dokebi rojo"
+
+[ledger.quest.poporing_bounty]
+title = "Derrota al Poporing gigante"
+
+[ledger.quest.poporing_cleanup]
+title = "Limpia los Poporings divididos"
+
+[ledger.quest.culvert_swarm]
+title = "Derrota al enjambre de Thief Bugs"
+
+[ledger.quest.jakk_king]
+title = "Derrota al Rey Jakk"
+
+[ledger.quest.mummy_lord]
+title = "Derrota al Señor Momia"
+
+[ledger.quest.superkill_takepart]
+title = "Termina una ronda de SuperKill"
+where = "Donde: Isla Naufragio, 10 min cada 2 h"
+counts = "Cuenta: terminar una ronda Super Kill"
+
+[ledger.quest.landfall_takepart]
+title = "Termina una ronda de Landfall"
+where = "Donde: el Puesto Fronterizo, 10 min cada 90 min"
+counts = "Cuenta: estar al terminar Landfall"
+
+[ledger.quest.spawn_cards_takepart]
+title = "Termina un campo de Spawn Cards"
+where = "Donde: el campo de cartas, al abrir"
+counts = "Cuenta: estar en el campo al terminar"
+
+[ledger.quest.spawn_cards_duel_takepart]
+title = "Termina un duelo de Spawn Cards"
+where = "Donde: un duelo de cartas, sin hora fija"
+counts = "Cuenta: jugar un duelo hasta el final"
+
+[ledger.quest.rift_takepart]
+title = "Despeja una Grieta Azul"
+where = "Donde: puerta Campo Morroc 1, 15 min cada 3 h"
+counts = "Cuenta: estar al despejar una Grieta azul"
+
+[ledger.quest.caravan_takepart]
+title = "Escolta una carreta hasta su destino"
+where = "Donde: camino Campo Prontera 8, 10 min cada 1 h"
+counts = "Cuenta: escoltar la carreta a Izlude"
+
+[ledger.quest.poker_first_hand]
+title = "Juega una partida de Poker"
+
+[ledger.quest.poker_clan]
+title = "Juega una mano Clan"
+
+[ledger.quest.poker_nest]
+title = "Juega una mano Nest"
+
+[ledger.quest.poker_pack]
+title = "Juega una mano Pack"
+
+[ledger.quest.poker_house]
+title = "Vence a la casa en el Poker"
+
+[ledger.quest.poker_streak]
+title = "Gana tres partidas de Poker"
+
+[ledger.quest.invasion_wall_takepart]
+title = "Defiende la muralla"
+where = "Donde: la muralla de Geffen, cuando hay Asedio"
+counts = "Cuenta: pelear en un Asedio que gana el pueblo"
+
+[ledger.quest.invasion_drill_takepart]
+title = "Pelea en un simulacro o asedio"
+where = "Donde: Simulacro o Asedio, sin hora fija"
+counts = "Cuenta: pelear en uno, ganes o pierdas"
+
+[ledger.quest.invasion_rank1_takepart]
+title = "Rango 1: pelea en un Simulacro"
+where = "Donde: Simulacro de la ciudad, sin hora fija"
+counts = "Cuenta: termina un Simulacro, ganes o pierdas"
+
+[ledger.quest.invasion_rank2_takepart]
+title = "Rango 2: defiende la muralla"
+where = "Donde: la muralla de Geffen, cuando hay Asedio"
+counts = "Cuenta: pelea en un Asedio que la ciudad gana"
+
+[ledger.quest.payon_quiver]
+title = "El carcaj robado"
+
+# QUEST-AUDIT: the take-part givers' Details lines (LayerGivers.txt): line one of the timed layers, the whole two lines of the untimed ones.
+[ledger.layer]
+superkill = "Donde: Isla Naufragio."
+landfall = "Donde: el Puesto Fronterizo."
+rift = "Donde: puerta Campo Morroc 1."
+caravan = "Donde: camino Campo Prontera 8."
+wall = "Donde: la muralla de Geffen.\nCuando hay Asedio; sin hora fija."
+drill = "Donde: Simulacro o Asedio.\nCuando empieza uno; sin hora fija."
+duel = "Donde: un duelo de cartas.\nCuando inicies uno; sin hora fija."
+level = "Vuelve al nivel {0}.\nTu nivel es {1}."
+rank1 = "Donde: Simulacro de la ciudad.\nCuando empieza uno; sin hora fija."
+rank2 = "Donde: la muralla de Geffen.\nCuando hay Asedio; sin hora fija."
+cards = "Donde: el campo de cartas.\nQuédate en él hasta el final."
+moved = "El Capitán de la Muralla\nen Geffen dirige los simulacros."
+ranks = "Primero el Simulacro. Luego la muralla.\n¿Tomas el rango?"

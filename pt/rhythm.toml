@@ -1,0 +1,16 @@
+
+[ui.rhythm]
+title = "Ataque rítmico"
+lead = "Clique de novo quando seu próximo ataque sair para manter a velocidade. O tempo perfeito pode causar crítico."
+practice = "Prática"
+bar = "Mostrar a barra em combate"
+sound = "Sons de ritmo"
+continue = "Continuar"
+cap_click = "Clique no palco quando a marca tocar a linha dourada."
+cap_perfect = "Perfeito"
+cap_good = "Bom"
+cap_normal = "Normal: o ataque ainda acerta"
+cap_ontime = "No tempo: Perfeito"
+cap_early = "Um pouco cedo: Bom, espera o golpe"
+cap_late = "Um pouco tarde: ainda Bom"
+cap_none = "Sem clique: ataque normal, nada perdido"

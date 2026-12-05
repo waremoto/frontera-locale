@@ -1,0 +1,52 @@
+# KAFRA-LINK.2.4 - the Kafra Link's own lines (design/rompe-sandbox.md 3). Source-of-truth locale: es/ and pt/ carry the same keys
+# (NpcLocaleParityTests). Every value fits the Link's budget (LinkLocaleBudgetTests): at most two drawn lines of 60 characters, button labels at
+# most 16. Player-facing text is never longer than two lines.
+#
+# [link.*]    raised by the SERVER through KafraLink.Say (resolved per account language).
+# [ui.link.*] raised by the CLIENT (summary chip, Kafra window, settings); mirrored to the client's Resources/Locale by
+#             Ragnarok > Localization > Regenerate Locale Mirror.
+
+[link]
+hello = "Hi, I am your Kafra Link. I will keep it short."
+away = "{0} updates while you were away"
+test = "Kafra Link test line."
+
+[link.action]
+mute = "Mute"
+
+[link.offer]
+gone = "That offer is gone."
+
+[link.accept]
+refused = "I cannot do that right now."
+
+[link.sn]
+offer = "Want a head start? A Kafra can make you a Super Novice."
+action = "Tell me"
+
+[ui.link]
+window_title = "Kafra Link"
+summary = "{0} updates"
+summary_one = "{0} update"
+today = "Today"
+away_group = "While away"
+all_history = "All history"
+clear = "Clear"
+mark_read = "Mark read"
+active_one = "{0} notification active"
+active_many = "{0} notifications active"
+recent = "{0} recent"
+nothing = "Nothing yet"
+empty = "Nothing yet."
+toggle = "Kafra Link"
+focus = "Focus mode"
+muted = "Kafra Link off"
+undo = "Undo"
+sn_start = "Start as Super Novice"
+sn_confirm = "Tap again: you become a Super Novice."
+settings_enabled = "Show Kafra Link lines"
+settings_focus = "Focus hotkey"
+new_count = "{0} new"
+no_detail = "No further detail."
+settings_animate = "Shake and light up on new"
+settings_messages = "Show new ones as messages"
