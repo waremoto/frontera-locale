@@ -2,7 +2,7 @@
 # Mismas claves y mismos {0} que en/ (NpcLocaleParityTests). {0} es el nombre del companero. Cada linea, con un nombre de 24 caracteres, cabe en 60.
 
 [account.called]
-title = "{0} llegó."
+title = "Llegó."
 body = "Trajo un sándwich. Ya se comió la mitad."
 
 [account.dismissed]
