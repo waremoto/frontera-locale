@@ -76,6 +76,20 @@ class ValidateLocaleTests(unittest.TestCase):
         problems, _ = self.run_with(es=BASE["es"].replace("Línea corta.", long))
         self.assertTrue(any("npc.x.line" in p and "two lines" in p for p in problems), problems)
 
+    def test_a_key_in_a_different_file_than_english_fails(self):
+        # The game's NpcLocaleParityTests compare per file; the validator must too, or a green public pull request
+        # leaves a pin this repo cannot take.
+        tables = dict(BASE)
+        f = Fixture(tables)
+        try:
+            es = f.root / "es" / "t.toml"
+            es.write_text(BASE["es"].replace('greeting = "Hola {0}"\n', ""), encoding="utf-8")
+            (f.root / "es" / "other.toml").write_text('[t]\ngreeting = "Hola {0}"\n', encoding="utf-8")
+            problems = validate_locale.check(f.root)[0]
+        finally:
+            f.close()
+        self.assertTrue(any("t.greeting" in p and "es/other.toml" in p and "t.toml" in p for p in problems), problems)
+
     def test_a_non_string_value_fails(self):
         problems, _ = self.run_with(es=BASE["es"] + "[n]\ncount = 3\n")
         self.assertTrue(any("n.count" in p and "string" in p for p in problems), problems)

@@ -7,6 +7,8 @@ fine contribution.
 
 1. **English is the reference.** Change an English line only to fix the English. Add or remove a key only in a
    pull request that also changes the game; translators never invent keys.
+   Keep every key in the file of the same name as English: a key of `en/npc_towns.toml` lives in
+   `es/npc_towns.toml`, under the same header.
 2. **Keep the game terms in English.** Write these exactly as the English table does, inside your translated
    sentence: job, skill and stat names; item, card, monster, map, city and NPC names; Kafra, zeny; status effects,
    elements, races, sizes; HP, SP, ASPD, Base level, Job level. Players search wikis and talk to each other with

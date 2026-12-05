@@ -7,6 +7,8 @@ Layout: <root>/<lang>/*.toml. Table headers and keys join into dotted keys
 Rules
 - Every file parses as TOML and every leaf is a string.
 - Shipped languages (en, es, pt): exactly the English keys, no missing key, no orphan key.
+- Every key sits in the file of the same name as in English (`es/npc_towns.toml` for a key of `en/npc_towns.toml`),
+  as the game's parity test reads them per file.
 - Any other language may be partial: a missing key falls back to English in the game and is
   reported as coverage only. Orphan keys are still problems.
 - Every language: the same {N} placeholders as English and balanced <b> <i> <color=...> <size=...> tags.
@@ -44,11 +46,11 @@ def _flatten(prefix, node, out, problems, where):
 
 
 def load(root):
-    """Return ({lang: {key: value}}, problems)."""
+    """Return ({lang: {key: value}}, {lang: {key: file name}}, problems)."""
     root = Path(root)
-    tables, problems = {}, []
+    tables, files, problems = {}, {}, []
     for lang_dir in sorted(p for p in root.iterdir() if p.is_dir() and LANG_DIR.match(p.name)):
-        keys = {}
+        keys, file_of = {}, {}
         for path in sorted(lang_dir.glob("*.toml")):
             where = f"{lang_dir.name}/{path.name}"
             try:
@@ -62,8 +64,10 @@ def load(root):
                 if key in keys:
                     problems.append(f"{where}: {key} is defined twice in {lang_dir.name}")
                 keys[key] = value
+                file_of[key] = path.name
         tables[lang_dir.name] = keys
-    return tables, problems
+        files[lang_dir.name] = file_of
+    return tables, files, problems
 
 
 def _placeholders(text):
@@ -91,7 +95,7 @@ def _npc_lines(text):
 
 def check(root):
     """Return (problems, coverage). coverage = {lang: (translated, total English keys)}."""
-    tables, problems = load(root)
+    tables, files, problems = load(root)
     if REFERENCE not in tables or not tables[REFERENCE]:
         return problems + [f"{REFERENCE}: missing or empty (the reference language)"], {}
     ref = tables[REFERENCE]
@@ -106,6 +110,9 @@ def check(root):
                 problems.append(f"{lang}: {key} is missing")
         for key in present:
             text, source = keys[key], ref[key]
+            here, there = files[lang][key], files[REFERENCE][key]
+            if here != there:
+                problems.append(f"{lang}: {key} is in {lang}/{here} but {REFERENCE} has it in {REFERENCE}/{there}")
             if lang != REFERENCE and _placeholders(text) != _placeholders(source):
                 problems.append(f"{lang}: {key} placeholder set {_placeholders(text)} differs from {REFERENCE} {_placeholders(source)}")
             bad = _tags_balanced(text)
