@@ -91,3 +91,9 @@ title_5 = "Capitán"
 title_7 = "Guardián"
 title_9 = "Vanguardia"
 title_10 = "Mariscal"
+
+[npc.geftower]
+offer = "Abajo hay un campo de tiro.\nElige un piso."
+floor_b1 = "Torre, piso B1"
+floor_b2 = "Torre, piso B2"
+geffenia = "Geffenia"

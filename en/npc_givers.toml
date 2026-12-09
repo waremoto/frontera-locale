@@ -91,3 +91,9 @@ title_5 = "Captain"
 title_7 = "Warden"
 title_9 = "Vanguard"
 title_10 = "Marshal"
+
+[npc.geftower]
+offer = "The floors below hold a shooting\nrange. Pick one."
+floor_b1 = "Tower, floor B1"
+floor_b2 = "Tower, floor B2"
+geffenia = "Geffenia"
