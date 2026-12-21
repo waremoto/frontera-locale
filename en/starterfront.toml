@@ -45,6 +45,16 @@ quest_socket = "A card also fits gear with a slot.\nThat one is for later."
 quest_done = "There it is, your companion!\nTake it to the gate."
 quest_again = "Your companion looks happy."
 
+# ROM-395: the skill cards (ModData/StarterFront/skill-cards.toml). A tag is 24 characters at most, a line 48.
+step_tag = "New skill"
+step_up_tag = "Skill up"
+step_basic = "You recover faster after each hit."
+step_aid = "Spend a little SP to heal a little HP."
+step_dash = "Slip away from danger."
+step_stance = "Stand still and dash to block every hit."
+step_stance_shield = "Stand still and block. You need a shield."
+step_jump = "Hop over gaps and low walls."
+
 [kafra.front]
 send = "Monsters at the north gate! Hold it until job {0}."
 follow = "Follow the arrow!"

@@ -45,6 +45,16 @@ quest_socket = "Una carta también va en equipo con ranura.\nEso es para despué
 quest_done = "¡Ahí está tu compañero!\nLlévalo a la puerta."
 quest_again = "Tu compañero se ve feliz."
 
+# ROM-395: the skill cards (ModData/StarterFront/skill-cards.toml). A tag is 24 characters at most, a line 48.
+step_tag = "Nueva habilidad"
+step_up_tag = "Habilidad mejorada"
+step_basic = "Te recuperas antes tras cada golpe."
+step_aid = "Gasta un poco de SP y cura un poco de HP."
+step_dash = "Escapa rápido del peligro."
+step_stance = "Sin moverte, bloquea todos los golpes."
+step_stance_shield = "Bloquea sin moverte. Necesitas un escudo."
+step_jump = "Salta huecos y muros bajos."
+
 [kafra.front]
 send = "¡Monstruos en la puerta norte! Resiste hasta trabajo {0}."
 follow = "¡Sigue la flecha!"

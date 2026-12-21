@@ -45,6 +45,16 @@ quest_socket = "Uma carta também vai em equipamento com slot.\nIsso fica para d
 quest_done = "Aí está seu companheiro!\nLeve-o ao portão."
 quest_again = "Seu companheiro parece feliz."
 
+# ROM-395: the skill cards (ModData/StarterFront/skill-cards.toml). A tag is 24 characters at most, a line 48.
+step_tag = "Nova habilidade"
+step_up_tag = "Habilidade melhorada"
+step_basic = "Você se recupera mais rápido a cada golpe."
+step_aid = "Gaste um pouco de SP e cure um pouco de HP."
+step_dash = "Fuja rápido do perigo."
+step_stance = "Parado, bloqueie todos os golpes."
+step_stance_shield = "Bloqueie parado. Você precisa de um escudo."
+step_jump = "Pule vãos e muros baixos."
+
 [kafra.front]
 send = "Monstros no portão norte! Resista até o trabalho {0}."
 follow = "Siga a seta!"
