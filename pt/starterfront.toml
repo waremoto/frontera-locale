@@ -47,7 +47,7 @@ quest_again = "Seu companheiro parece feliz."
 
 # ROM-395: the skill cards (ModData/StarterFront/skill-cards.toml). A tag is 24 characters at most, a line 48.
 step_tag = "Nova habilidade"
-step_up_tag = "Habilidade melhorada"
+step_up_tag = "Melhoria"
 step_basic = "Você se recupera mais rápido a cada golpe."
 step_aid = "Gaste um pouco de SP e cure um pouco de HP."
 step_dash = "Fuja rápido do perigo."
