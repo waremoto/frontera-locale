@@ -129,3 +129,6 @@ surrender = "Tá, tá! Leva.\nEla queima minhas mãos mesmo."
 bag_full = "Sua mochila está cheia.\nAbra espaço primeiro."
 pitch = "Flechas soltas? Traga 500.\nPor 500 zeny eu faço uma aljava."
 make = "Fazer uma aljava"
+
+[npc.white_bird]
+chirp = "Piu!"

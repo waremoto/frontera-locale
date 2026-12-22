@@ -129,3 +129,6 @@ surrender = "Fine, fine! Take it.\nIt burns my hands anyway."
 bag_full = "Your bag is full.\nMake some room first."
 pitch = "Loose arrows? Bring 500.\nFor 500 zeny I make a quiver."
 make = "Make a quiver"
+
+[npc.white_bird]
+chirp = "Chirp!"

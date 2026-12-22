@@ -129,3 +129,6 @@ surrender = "¡Bueno, bueno! Tómalo.\nIgual me quema las manos."
 bag_full = "Tu bolsa está llena.\nHaz espacio primero."
 pitch = "¿Flechas sueltas? Trae 500.\nPor 500 zeny te armo un carcaj."
 make = "Armar un carcaj"
+
+[npc.white_bird]
+chirp = "¡Pío!"
