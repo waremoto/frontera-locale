@@ -19,6 +19,8 @@
 "routine.seli.read.board" = "La lectura es aquí. El villano tiene una letra preciosa."
 "routine.nilo.inspect.road" = "Reviso las lámparas. La oscuridad siempre cambia las reglas."
 "routine.nilo.sit.tower" = "Se apagó una lámpara al este. Marca el tramo junto a la lámpara del camino."
+"routine.hana.work.square" = "Pan caliente. Uso la fragua al amanecer, antes de que las espadas opinen."
+"routine.ivo.work.counter" = "Turno de noche. Las camas están arriba. Las quejas bajan todas conmigo."
 "routine.hint.board" = "¿Gorro rojo? Mira el tablón sur cuando empiece el próximo turno."
 "routine.hint.shop" = "Está cerca de la tienda en este turno. Busca el gorro entre la gente."
 "routine.hint.tower" = "Junto a la torre en este turno. Da la vuelta larga."
