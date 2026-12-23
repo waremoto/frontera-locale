@@ -143,6 +143,12 @@ job = "Tu job no puede usar esa montura."
 level = "Puedes montar desde el nivel base 20 o al tener un job."
 already = "Ya estás montado."
 cooldown = "Tu montura necesita un momento."
+not_unlocked = "No has desbloqueado esa montura."
+added = "Añadida a tu establo."
+reins_bound = "Las riendas se quedan contigo."
+rental_ended = "El alquiler de tu montura terminó."
+already_owned = "Ya tienes esa montura."
+no_zeny = "No tienes suficiente zeny."
 
 [msg.trade]
 buy_zeny = "No se pudo comprar: no tienes suficiente Zeny."

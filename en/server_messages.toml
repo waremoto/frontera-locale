@@ -143,6 +143,12 @@ job = "Your job cannot ride that mount."
 level = "You can ride from base level 20, or once you have a job."
 already = "You are already riding."
 cooldown = "Your mount needs a moment."
+not_unlocked = "You have not unlocked that mount."
+added = "Added to your Stable."
+reins_bound = "Reins stay with you."
+rental_ended = "Your mount rental has ended."
+already_owned = "You already own that mount."
+no_zeny = "You do not have enough zeny."
 
 [msg.trade]
 buy_zeny = "Could not complete purchase, you don't have enough zeny."

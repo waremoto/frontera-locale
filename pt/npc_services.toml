@@ -65,3 +65,15 @@ slot_accessory = "Acessório"
 
 [npc.plaque]
 quiet = "Uma placa quieta, esperando\numa cidade para salvar."
+
+[npc.stable]
+hello = "Estábulo Kafra. Montarias por\nmeia hora ou fabricadas."
+mine = "Meu estábulo"
+rent = "Alugar montaria"
+build = "Fabricar rédeas"
+costs = "Caminhão: 40 Jellopy, 3000 z.\nBotas: 30 Fluff, 1000 z."
+truck = "Rédeas do caminhão"
+runners = "Rédeas das botas"
+have = "Você já tem essa."
+short = "Volte com os\nmateriais e o zeny."
+done = "Pronto. Use uma vez\npara liberar a montaria."

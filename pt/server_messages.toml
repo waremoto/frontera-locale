@@ -143,6 +143,12 @@ job = "Seu job não pode usar essa montaria."
 level = "Você pode montar a partir do nível base 20 ou com um job."
 already = "Você já está montado."
 cooldown = "Sua montaria precisa de um momento."
+not_unlocked = "Você não desbloqueou essa montaria."
+added = "Adicionada ao seu estábulo."
+reins_bound = "As rédeas ficam com você."
+rental_ended = "O aluguel da sua montaria acabou."
+already_owned = "Você já tem essa montaria."
+no_zeny = "Você não tem zeny suficiente."
 
 [msg.trade]
 buy_zeny = "Compra não concluída: Zeny insuficiente."
