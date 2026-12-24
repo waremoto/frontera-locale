@@ -150,3 +150,6 @@ rank2 = "Onde: a muralha de Geffen.\nQuando há Cerco; sem hora fixa."
 cards = "Onde: o campo de cartas.\nEsteja nele quando acabar."
 moved = "O Capitão da Muralha\nem Geffen comanda os treinos."
 ranks = "Primeiro o Treino. Depois a muralha.\nAceita o rank?"
+
+[ledger.quest.peco_trial]
+title = "Cavalgue um Peco até o campo sul"

@@ -155,3 +155,6 @@ rank2 = "Where: Geffen's walls.\nWhen a Siege hits; no set time."
 cards = "Where: the card field.\nBe on it when it ends."
 moved = "The Wall Captain in Geffen\nruns the drills now."
 ranks = "Drill first. Then the wall.\nTake the rank?"
+
+[ledger.quest.peco_trial]
+title = "Ride a Peco to the south field"
