@@ -54,6 +54,11 @@ step_dash = "Escapa rápido del peligro."
 step_stance = "Sin moverte, bloquea todos los golpes."
 step_stance_shield = "Bloquea sin moverte. Necesitas un escudo."
 step_jump = "Salta huecos y muros bajos."
+step_basic_2 = "Pulsa al ritmo: crítico seguro."
+step_basic_3 = "Pulsa al ritmo y golpea el doble de rápido."
+step_dash_air = "Esquiva otra vez en el aire."
+step_dash_reach = "Tras esquivar, golpeas una casilla más lejos."
+step_jump_wall = "Salta otra vez desde un muro."
 
 [kafra.front]
 send = "¡Monstruos en la puerta norte! Resiste hasta trabajo {0}."

@@ -54,6 +54,11 @@ step_dash = "Slip away from danger."
 step_stance = "Stand still and dash to block every hit."
 step_stance_shield = "Stand still and block. You need a shield."
 step_jump = "Hop over gaps and low walls."
+step_basic_2 = "Press on the beat for a sure crit."
+step_basic_3 = "Press on the beat to swing twice as fast."
+step_dash_air = "Dash once more while in the air."
+step_dash_reach = "Right after a dash, hit from one cell further."
+step_jump_wall = "Jump again off a wall."
 
 [kafra.front]
 send = "Monsters at the north gate! Hold it until job {0}."
