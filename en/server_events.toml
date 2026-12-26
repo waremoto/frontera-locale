@@ -219,6 +219,10 @@ damage = "more damage"
 tie = "a tie"
 by_admin = "decided by an admin"
 equal_excluded = "Equal: not applied to you - you are in another event ({0}). Leave it and you are equalised."
+ranked_players_only = "Ranked Clash is for players."
+ranked_rating = "Ranked Clash rating: {0}"
+ranked_unavailable = "Ranked Clash is unavailable."
+entering = "You are entering Clash."
 
 [msg.poker]
 prefix = "Poker: {0}"

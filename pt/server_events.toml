@@ -219,6 +219,10 @@ damage = "mais dano"
 tie = "igualdade total"
 by_admin = "decidido por um admin"
 equal_excluded = "Equal: não se aplica a você em outro evento ({0}). Saia e será igualado."
+ranked_players_only = "O Clash ranqueado é para jogadores."
+ranked_rating = "Pontuação do Clash ranqueado: {0}"
+ranked_unavailable = "O Clash ranqueado não está disponível."
+entering = "Você está entrando no Clash."
 
 [msg.poker]
 prefix = "Poker: {0}"
