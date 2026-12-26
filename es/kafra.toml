@@ -3,7 +3,6 @@
 [kafra]
 sign = "¿Eres nuevo? Háblame."
 welcome = "Bienvenido a la Corporación Kafra~ ¿En qué puedo ayudarte hoy?"
-notmine = "Tu ficha está en {0}. Aun así puedo ayudarte."
 
 [kafra.menu]
 guide = "¿Qué debo hacer ahora?"
@@ -83,7 +82,7 @@ firstjob = "El nivel de trabajo 40 abre tu segundo trabajo. El 50 te da todos lo
 nooffer = "Ahora no tengo nada que tramitar para ti. ¡Sigue aventurándote!"
 far = "Has llegado lejos, aventurero. Sigue adelante, te estoy animando."
 jobless = "Reúne habilidades del mundo mientras avanzas. Maestros y misiones te encontrarán."
-ready = "Estás listo para un trabajo."
+ready = "¡Hay prisa: están atacando la ciudad!\nY ya tienes la preparación."
 choose = "Elegir un trabajo"
 
 [kafra.sn]

@@ -52,7 +52,7 @@
 keep = "Conservas: nivel base, stats y habilidades aprendidas."
 lose = "Tu nivel de trabajo vuelve a 1. Tu equipo se quita,\npero sigue siendo tuyo."
 notopen = "Aún no disponible."
-maintenance = "Las pruebas de gremio cierran hoy.\nKafra Corporation tramita tu cambio."
+maintenance = "Los tutoriales no están listos: aprende jugando.\n¡Ahora elige tu trabajo!"
 done = "Listo. Bienvenido, {0}."
 
 [job.step.next]
@@ -93,7 +93,7 @@ enter = "Espacio"
 [ui.job_change]
 title = "Elige un trabajo"
 become = "Elegir"
-maintenance = "Sin prueba"
+maintenance = "Bajo ataque"
 close = "Cerrar"
 pick_hint = "Elige un trabajo. Cada tarjeta te muestra con él puesto."
 

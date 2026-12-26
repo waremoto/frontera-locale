@@ -5,7 +5,6 @@
 [kafra]
 sign = "New here? Talk to me."
 welcome = "Welcome to the Kafra Corporation~ How can I help you today?"
-notmine = "Your file is kept in {0}. I can still help."
 
 [kafra.menu]
 guide = "What should I do now?"
@@ -85,7 +84,7 @@ firstjob = "Job level 40 opens your second job. Level 50 gives you every point."
 nooffer = "I have nothing to file for you right now. Keep adventuring!"
 far = "You have come far, adventurer. Keep going, I'm cheering for you."
 jobless = "Gather skills from the world as you go. Teachers and quests will find you."
-ready = "You are ready for a job."
+ready = "We're in a hurry: the city is under attack!\nAnd you are already prepared."
 choose = "Choose a job"
 
 [kafra.sn]

@@ -54,7 +54,7 @@
 keep = "You keep: base level, stats and learned skills."
 lose = "Job level back to 1. Your gear comes off,\nbut it stays yours."
 notopen = "Not open yet."
-maintenance = "The guild trials are closed today.\nKafra Corporation files your job change."
+maintenance = "Tutorials aren't finished, so learn as you go.\nNow choose your job!"
 done = "Done. Welcome, {0}."
 
 [job.step.next]
@@ -95,7 +95,7 @@ enter = "Space"
 [ui.job_change]
 title = "Choose a job"
 become = "Choose"
-maintenance = "No trial"
+maintenance = "Under siege"
 close = "Close"
 pick_hint = "Pick a job. Each card shows you wearing it."
 
