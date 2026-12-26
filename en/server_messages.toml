@@ -362,3 +362,7 @@ cannot = "You cannot join."
 
 [msg.quest]
 not_installed = "You don't have '{0}' installed. Open the quest store and install it first."
+
+[msg.offgrid]
+return_fighting = "You can't go back while fighting."
+return_too_soon = "Wait a moment, then try again."

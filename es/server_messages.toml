@@ -362,3 +362,7 @@ cannot = "No puedes unirte."
 
 [msg.quest]
 not_installed = "No tienes '{0}' instalada. Ábrela en la tienda de quests e instálala."
+
+[msg.offgrid]
+return_fighting = "No puedes volver mientras peleas."
+return_too_soon = "Espera un momento e inténtalo de nuevo."

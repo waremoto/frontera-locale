@@ -362,3 +362,7 @@ cannot = "Você não pode entrar."
 
 [msg.quest]
 not_installed = "Você não instalou '{0}'. Abra a loja de quests e instale primeiro."
+
+[msg.offgrid]
+return_fighting = "Você não pode voltar enquanto luta."
+return_too_soon = "Espere um momento e tente novamente."
