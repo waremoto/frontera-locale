@@ -78,6 +78,8 @@ branch = "That job does not follow from your current one."
 other = "That job change is not possible right now."
 invalid = "That choice expired. Reopen the job list at a Kafra."
 nokafra = "You need to stand next to a Kafra to change jobs."
+trialbusy = "You are already in a trial."
+trialfail = "The trial could not start. Try again."
 
 [ui]
 back = "Back"
@@ -98,6 +100,9 @@ become = "Choose"
 maintenance = "Under siege"
 close = "Close"
 pick_hint = "Pick a job. Each card shows you wearing it."
+try = "Try"
+trial = "Trying {0}. Nothing here is kept."
+leave_trial = "Back to job choice"
 
 [ui.explainer.jobs]
 title = "The road"

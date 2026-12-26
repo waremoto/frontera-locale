@@ -76,6 +76,8 @@ branch = "Esse job não decorre do seu atual."
 other = "Essa troca de job não é possível agora."
 invalid = "A opção expirou. Reabra a lista de jobs com uma Kafra."
 nokafra = "Você precisa estar ao lado de uma Kafra para trocar de job."
+trialbusy = "Você já está em um teste."
+trialfail = "Não foi possível iniciar o teste. Tente de novo."
 
 [ui]
 back = "Voltar"
@@ -96,6 +98,9 @@ become = "Escolher"
 maintenance = "Sob ataque"
 close = "Fechar"
 pick_hint = "Escolha um job. Cada cartão mostra você com ele."
+try = "Testar"
+trial = "Testando {0}. Nada daqui é guardado."
+leave_trial = "Voltar à escolha de job"
 
 [ui.explainer.jobs]
 title = "O caminho"
