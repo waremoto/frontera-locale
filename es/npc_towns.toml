@@ -16,6 +16,10 @@ pitch = "¿Conoces Amatsu, allende el mar?\nPaga y te llevo."
 go = "Viajar a Amatsu -> 3000z"
 poor = "¿Me escuchaste? 3000 zeny.\nSaquea algo y vuelve."
 depart = "¡Bien, enciendo el motor!"
+return_q = "¿Ya extrañas tu tierra?\nPuedo llevarte de vuelta a Alberta."
+return = "Zarpar a Alberta"
+not_yet = "Todavía no"
+home = "¡Todos a bordo! ¡Rumbo a Alberta!"
 
 [npc.fisk]
 where = "¡Ahoy! ¿A dónde quieres ir?"

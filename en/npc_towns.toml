@@ -16,6 +16,10 @@ pitch = "Heard of Amatsu, beyond the sea?\nPay up and I'll take you there."
 go = "Travel to Amatsu -> 3000z"
 poor = "Were you listening? 3000 zeny.\nGo loot something and come back."
 depart = "Alright, I'll start the engine!"
+return_q = "Homesick already?\nI can sail you back to Alberta."
+return = "Sail to Alberta"
+not_yet = "Not yet"
+home = "All aboard. Next stop, Alberta!"
 
 [npc.fisk]
 where = "Ahoy mate, where'd ya wanna go?"
