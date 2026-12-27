@@ -188,3 +188,16 @@ link_chat = "Enlazar al chat"
 
 [ui.stats]
 per_second = "{0}/s"
+
+[ui.skilldet]
+title = "Detalles de la habilidad"
+level = "Nivel"
+sp_cost = "Costo de SP"
+target = "Objetivo"
+target_passive = "Pasiva"
+target_enemy = "Enemigo"
+target_ally = "Aliado"
+target_any = "Cualquiera"
+target_ground = "Suelo"
+target_self = "Uno mismo"
+target_trap = "Trampa"
