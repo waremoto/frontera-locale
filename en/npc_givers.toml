@@ -1,6 +1,9 @@
 # NPC dialogue and options (server-side, passed as @key). Same keys in ../es/ and ../pt/. Two lines at most.
 
 [npc.layer]
+pet_offer = "Call a companion.\nWin 15 fights beside it."
+pet_wait = "Keep fighting beside your\ncompanion, then see me."
+pet_nocard = "Come back with a\ncompanion card."
 superkill_wait = "Watch for an arena. Play one\nround, then see me."
 superkill_offer = "A SuperKill arena opens now\nand then. Play one round?"
 landfall_wait = "Watch for a Landfall round.\nFinish one, then see me."

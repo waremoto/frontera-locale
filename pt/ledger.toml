@@ -74,6 +74,12 @@ title = "Termine uma rodada de Landfall"
 where = "Onde: o Posto de Fronteira, 10 min a cada 90 min"
 counts = "Conta: estar la quando Landfall acabar"
 
+[ledger.quest.companion_wins]
+title = "Vitórias com companheiro"
+row = "Vitórias com companheiro"
+where = "Onde: campos, não em cidades"
+counts = "Conta: seu companheiro fere mais"
+
 [ledger.quest.spawn_cards_takepart]
 title = "Termine um campo de Spawn Cards"
 where = "Onde: o campo de cartas, ao abrir"
@@ -137,6 +143,7 @@ title = "A aljava roubada"
 
 # QUEST-AUDIT: the take-part givers' Details lines (LayerGivers.txt): line one of the timed layers, the whole two lines of the untimed ones.
 [ledger.layer]
+pet = "Onde: campos, não em cidades.\nSeu companheiro causa mais dano."
 superkill = "Onde: Ilha do Naufrágio."
 landfall = "Onde: o Posto de Fronteira."
 rift = "Onde: porta Campo Morroc 1."

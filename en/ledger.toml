@@ -79,6 +79,12 @@ title = "Finish a Landfall round"
 where = "Where: the Border Post, 10 min every 90 min"
 counts = "Counts: be there when Landfall ends"
 
+[ledger.quest.companion_wins]
+title = "Companion wins"
+row = "Companion wins"
+where = "Where: any field, not a town"
+counts = "Counts: your companion hits hardest"
+
 [ledger.quest.spawn_cards_takepart]
 title = "Finish a Spawn Cards field"
 where = "Where: the card field, when it opens"
@@ -142,6 +148,7 @@ title = "The stolen quiver"
 
 # QUEST-AUDIT: the take-part givers' Details lines (LayerGivers.txt): line one of the timed layers, the whole two lines of the untimed ones.
 [ledger.layer]
+pet = "Where: any field, not a town.\nYour companion does most damage."
 superkill = "Where: Shipwreck Island."
 landfall = "Where: the Border Post."
 rift = "Where: Morroc Field 1 gate."

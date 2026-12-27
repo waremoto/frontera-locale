@@ -1,6 +1,9 @@
 # Diálogos de NPC (português do Brasil). Same keys as ../en/.
 
 [npc.layer]
+pet_offer = "Chame um companheiro.\nVença 15 lutas ao lado dele."
+pet_wait = "Continue lutando com seu\ncompanheiro e volte."
+pet_nocard = "Volte com uma carta\nde companheiro."
 superkill_wait = "Fique de olho numa arena. Jogue\numa rodada e volte."
 superkill_offer = "Às vezes abre uma arena\nSuperKill. Joga uma rodada?"
 landfall_wait = "Espere uma rodada de Landfall.\nTermine uma e volte."
