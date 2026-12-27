@@ -348,3 +348,13 @@ bridge = "a bridge has no ground"
 lane = "a lane is cut"
 blocked = "too much of the ground is blocked"
 no_path = "the two castles are not connected by walkable ground"
+
+[msg.cards_starter]
+guests = "not available to guests."
+none = "no starter card for that."
+room = "no room for a card."
+chosen = "you already chose your starter card."
+later = "no starter card right now."
+received = "starter card received."
+here = "no starter card here."
+usage = "usage /cards starter 4001|4002|4006"

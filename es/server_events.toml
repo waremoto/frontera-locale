@@ -348,3 +348,13 @@ bridge = "un puente no tiene suelo"
 lane = "un carril está cortado"
 blocked = "hay demasiado terreno bloqueado"
 no_path = "no hay camino entre los dos castillos"
+
+[msg.cards_starter]
+guests = "no disponible para invitados."
+none = "no hay carta inicial para eso."
+room = "no queda espacio para una carta."
+chosen = "ya elegiste tu carta inicial."
+later = "ahora no hay carta inicial."
+received = "recibiste tu carta inicial."
+here = "aquí no hay carta inicial."
+usage = "uso /cards starter 4001|4002|4006"
