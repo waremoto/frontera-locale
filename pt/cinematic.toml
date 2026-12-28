@@ -32,3 +32,8 @@ there = "Lá está ela. Leve-a para baixo, até Iven."
 top = "Eu só queria acender a de cima."
 sorry = "Desculpe, mestre Iven."
 home = "As lamparinas podem esperar. Você está em casa."
+
+[ui.cinematic.moro]
+bell = "Aí está o sino. Vá, Sana. Está tudo calmo."
+quiet = "Está calmo. Consigo ouvir você de novo, amor."
+goodbye = "Boa noite. Eu volto amanhã."

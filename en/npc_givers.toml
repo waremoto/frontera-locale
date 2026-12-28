@@ -129,3 +129,15 @@ floor3 = "Past the bell. Surveyor Sel\nlights the way to the top."
 reward = "You brought her down. Take her lamp.\nShe gets a new one, and a scolding."
 done = "Nobody is missing tonight."
 pim_home = "I only wanted to light the top one.\nThank you for coming up after me."
+
+[npc.sana]
+ask = "My husband lies by the old fence.\nThe dead walk over him every night."
+accept = "I will hold the yard"
+brief = "Gravekeeper Moro rings a bell when it is over.\nHold until his bell and I can go to him."
+ledger_full = "You carry too many errands already.\nCome back with room for one more."
+wait = "Moro is by the graves.\nI will wait here until his bell."
+thanks = "He wore this ring every day.\nIt belongs on a living hand."
+
+[npc.moro]
+win = "There is the bell, and you still stand.\nThe yard is quiet tonight."
+loss = "They took the yard tonight.\nThe bell never rang."

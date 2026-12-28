@@ -129,3 +129,15 @@ floor3 = "Depois do sino. O agrimensor Sel\nilumina o caminho até o topo."
 reward = "Você a trouxe de volta. Fique com a lamparina.\nEla ganha uma nova, e uma bronca."
 done = "Hoje não falta ninguém."
 pim_home = "Eu só queria acender a de cima.\nObrigada por subir atrás de mim."
+
+[npc.sana]
+ask = "Meu marido descansa junto à cerca velha.\nOs mortos passam por cima dele toda noite."
+accept = "Vou defender o cemitério"
+brief = "O coveiro Moro toca um sino quando acaba.\nAguente até o sino e eu poderei ir até ele."
+ledger_full = "Você já carrega tarefas demais.\nVolte quando tiver lugar para mais uma."
+wait = "Moro está junto aos túmulos.\nVou esperar aqui até o sino dele."
+thanks = "Ele usava este anel todos os dias.\nO lugar dele é numa mão viva."
+
+[npc.moro]
+win = "Aí está o sino, e você ainda está de pé.\nO cemitério está em paz esta noite."
+loss = "Eles tomaram o cemitério esta noite.\nO sino nunca tocou."

@@ -32,3 +32,8 @@ there = "There she is. Take her down to Iven."
 top = "I only wanted to light the top one."
 sorry = "I'm sorry, master Iven."
 home = "The lamps can wait. You are home."
+
+[ui.cinematic.moro]
+bell = "There's the bell. Go on, Sana. It's quiet."
+quiet = "It is quiet. I can hear you again, love."
+goodbye = "Goodnight. I will come again tomorrow."

@@ -129,3 +129,15 @@ floor3 = "Más allá de la campana. El agrimensor Sel\nilumina el camino a la ci
 reward = "La trajiste de vuelta. Llévate su lámpara.\nA ella le toca una nueva, y un reto."
 done = "Esta noche no falta nadie."
 pim_home = "Solo quería encender la de arriba.\nGracias por subir a buscarme."
+
+[npc.sana]
+ask = "Mi esposo descansa junto a la cerca vieja.\nLos muertos le pasan por encima cada noche."
+accept = "Defenderé el cementerio"
+brief = "El sepulturero Moro toca una campana al final.\nAguanta hasta su campana y podré ir con él."
+ledger_full = "Ya cargas con demasiados encargos.\nVuelve cuando tengas lugar para uno más."
+wait = "Moro está junto a las tumbas.\nEsperaré aquí hasta su campana."
+thanks = "Él llevaba este anillo todos los días.\nDebe estar en una mano viva."
+
+[npc.moro]
+win = "Ahí está la campana, y sigues en pie.\nEl cementerio está en calma esta noche."
+loss = "Esta noche tomaron el cementerio.\nLa campana nunca sonó."
