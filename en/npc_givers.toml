@@ -194,3 +194,62 @@ greeting = "The bats roost above the bell.\nClear the air till it rings."
 title = "Tower Ascent"
 blurb = "Land at all three ward beacons.\nReach the last before time runs out."
 greeting = "Three ward lights mark the route.\nLight them before the fog rolls in."
+
+# Story quests on the wrapper, second set (Script/Npcs/StoryQuests.txt): Tavi's Letter, Hana's Flour, Olin's Guest and the
+# Geffen Fair stands. Two lines of 60 characters at most.
+[npc.tavi]
+title = "Tavi's Letter"
+blurb = "Run Tavi's round through town.\nFive posts in order, faster than he does."
+ask = "Tavi swore: beat my round and I post the letter.\nNobody has. Will you run it?"
+accept = "I will run his round"
+brief = "Five posts, in order, back to this box.\nDash and jump. He does."
+ledger_full = "You carry too many errands already.\nCome back with room for one more."
+busy = "Not now.\nCome back when your legs are free."
+paid = "The tower signed for it. This is from Tavi.\nHe walked home slowly, for once."
+closed = "The round is Tavi's bet.\nTalk to Postmaster Edda first."
+win = "You beat Tavi's round. He posted the letter.\nFirst time in a year his bag is light."
+near = "So close he heard your boots.\nRun it again."
+loss = "Tavi is still faster.\nThe letter stays in his bag."
+prize = "Tavi's old Sandals"
+board_empty = "No times posted this week."
+
+[npc.hana]
+name = "Hana"
+ask = "No caravan, no flour. No flour, no bread.\nWill you ride guard on the next wagon?"
+accept = "I will guard the wagon"
+brief = "Join a caravan as escort and bring it in.\nMy flour rides with it."
+ledger_full = "You carry too many errands already.\nCome back with room for one more."
+waiting = "The shelf is still empty.\nThe wagon needs an escort, not a customer."
+lost = "The wagon never came, and you came back anyway.\nTake this. Ride the next one for me."
+paid = "Flour! The oven is lit and the shelf is full.\nYour share, and the first loaves."
+thanks = "The flour came in. Take a loaf.\nYou earned the smell at least."
+done = "Bread's up, thanks to you.\nThe corner loaf has your name on it."
+
+[npc.olin]
+name = "Olin"
+ask = "Room four never came down. He is burning up.\nWill you bring him medicine?"
+accept = "I will bring medicine"
+brief = "Anodyne, brewed fresh at an Alchemist Still.\nShop bottles sit too long."
+ledger_full = "You carry too many errands already.\nCome back with room for one more."
+waiting = "No Anodyne yet? He is still up there.\nThe Still brews it best."
+bring = "You brewed it. I can smell the herbs.\nBring the bottle to the register."
+paid_brewed = "Still warm. He drank it and he is asleep.\nTake this. A guest left it, long ago."
+paid_bought = "A shop bottle. It will do, slowly.\nThank you. The room is on me next time."
+done = "Room four checked out on his own feet.\nI wrote your name beside his."
+
+[npc.fair]
+play = "Let me try"
+closed = "This game has its own keeper.\nTalk to them first, then come back."
+board_empty = "Nothing on the board yet."
+zombie = "Payon's dead are walking. Hold the village.\nI send you there and bring you back."
+storm = "Two wizards, one broken bridge.\nShape the field and outscore the other."
+purge = "The tower's lower lamps are out.\nKeep one lit until the bell."
+skeet = "Bats roost over the tower bell.\nClear the air until it rings."
+ascent = "Three ward lights up the tower.\nReach the last before the fog."
+watch = "Nilo's east road, held till dawn.\nBeat Sergeant Brask's count."
+courier = "Tavi's round, five posts through town.\nRun it faster than the courier."
+
+[npc.course]
+ready = "Leave the start and the clock runs. {0} gates, in order."
+gate = "Gate {0} of {1}. {2} s left."
+ten = "10 seconds."

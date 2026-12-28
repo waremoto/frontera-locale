@@ -169,3 +169,12 @@ title = "La aprendiz"
 
 [ledger.quest.moro_bell]
 title = "La campana de Moro"
+
+[ledger.quest.tavi_letter]
+title = "La carta de Tavi"
+
+[ledger.quest.hana_flour]
+title = "La harina de Hana"
+
+[ledger.quest.olin_guest]
+title = "El huésped de Olin"

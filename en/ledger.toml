@@ -174,3 +174,12 @@ title = "The Apprentice"
 
 [ledger.quest.moro_bell]
 title = "Moro's Bell"
+
+[ledger.quest.tavi_letter]
+title = "Tavi's Letter"
+
+[ledger.quest.hana_flour]
+title = "Hana's Flour"
+
+[ledger.quest.olin_guest]
+title = "Olin's Guest"

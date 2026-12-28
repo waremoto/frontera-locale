@@ -169,3 +169,12 @@ title = "A aprendiz"
 
 [ledger.quest.moro_bell]
 title = "O sino de Moro"
+
+[ledger.quest.tavi_letter]
+title = "A carta do Tavi"
+
+[ledger.quest.hana_flour]
+title = "A farinha da Hana"
+
+[ledger.quest.olin_guest]
+title = "O hóspede do Olin"

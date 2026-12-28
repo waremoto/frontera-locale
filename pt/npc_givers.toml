@@ -194,3 +194,62 @@ greeting = "Os morcegos dormem acima do sino.\nLimpe o ar até ele tocar."
 title = "Subida da torre"
 blurb = "Chegue às três balizas de guarda.\nAlcance a última antes do tempo acabar."
 greeting = "Três luzes de guarda marcam a rota.\nAcenda-as antes que a névoa desça."
+
+# Story quests on the wrapper, second set (Script/Npcs/StoryQuests.txt): Tavi's Letter, Hana's Flour, Olin's Guest and the
+# Geffen Fair stands. Two lines of 60 characters at most.
+[npc.tavi]
+title = "A carta do Tavi"
+blurb = "Corra a ronda do Tavi pela cidade.\nCinco postes em ordem, mais rápido que ele."
+ask = "Tavi jurou: vença minha ronda e eu envio a carta.\nNinguém conseguiu. Você corre?"
+accept = "Vou correr a ronda dele"
+brief = "Cinco postes, em ordem, até esta caixa.\nCorra e salte. Ele faz isso."
+ledger_full = "Você já leva tarefas demais.\nVolte quando tiver lugar para mais uma."
+busy = "Agora não.\nVolte quando estiver com as pernas livres."
+paid = "A torre assinou o recibo. Isto é do Tavi.\nHoje ele voltou para casa devagar."
+closed = "A ronda é a aposta do Tavi.\nFale antes com a chefe do correio Edda."
+win = "Você venceu a ronda do Tavi. Ele enviou a carta.\nPela primeira vez em um ano a bolsa está leve."
+near = "Tão perto que ele ouviu suas botas.\nCorra de novo."
+loss = "Tavi ainda é mais rápido.\nA carta continua na bolsa dele."
+prize = "As velhas sandálias do Tavi"
+board_empty = "Nenhum tempo nesta semana."
+
+[npc.hana]
+name = "Hana"
+ask = "Sem caravana não há farinha nem pão.\nVocê escolta a próxima carroça?"
+accept = "Vou escoltar a carroça"
+brief = "Junte-se a uma caravana como escolta e traga-a.\nMinha farinha viaja nela."
+ledger_full = "Você já leva tarefas demais.\nVolte quando tiver lugar para mais uma."
+waiting = "A prateleira continua vazia.\nA carroça precisa de escolta, não de fregueses."
+lost = "A carroça não chegou e você voltou mesmo assim.\nTome isto. Escolte a próxima por mim."
+paid = "Farinha! O forno está aceso e a prateleira cheia.\nSua parte, e os primeiros pães."
+thanks = "A farinha chegou. Pegue um pão.\nVocê mereceu ao menos o cheiro."
+done = "Tem pão, graças a você.\nO pão do canto tem o seu nome."
+
+[npc.olin]
+name = "Olin"
+ask = "O do quarto quatro não desceu. Arde em febre.\nVocê traz remédio para ele?"
+accept = "Vou trazer o remédio"
+brief = "Anódino, feito na hora em um Alchemist Still.\nOs de loja ficam parados demais."
+ledger_full = "Você já leva tarefas demais.\nVolte quando tiver lugar para mais uma."
+waiting = "Ainda sem anódino? Ele continua lá em cima.\nO Alchemist Still faz o melhor."
+bring = "Você preparou. Sinto o cheiro das ervas.\nTraga o frasco ao registro."
+paid_brewed = "Ainda morno. Ele bebeu e já dorme.\nTome isto. Um hóspede deixou há muito tempo."
+paid_bought = "Um frasco de loja. Vai servir, devagar.\nObrigado. A próxima noite é por minha conta."
+done = "O do quarto quatro saiu pelos próprios pés.\nAnotei seu nome ao lado do dele."
+
+[npc.fair]
+play = "Quero tentar"
+closed = "Este jogo tem seu próprio guardião.\nFale com ele primeiro e depois volte."
+board_empty = "Ainda não há nada no quadro."
+zombie = "Os mortos de Payon andam. Defenda a vila.\nEu mando você para lá e trago de volta."
+storm = "Dois magos e uma ponte quebrada.\nMolde o campo e supere o outro."
+purge = "As lâmpadas baixas da torre apagaram.\nMantenha uma acesa até o sino."
+skeet = "Há morcegos sobre o sino da torre.\nLimpe o ar até ele tocar."
+ascent = "Três luzes de guarda torre acima.\nChegue à última antes da névoa."
+watch = "A estrada leste do Nilo, até o amanhecer.\nSupere a contagem do sargento Brask."
+courier = "A ronda do Tavi, cinco postes pela cidade.\nCorra mais rápido que o mensageiro."
+
+[npc.course]
+ready = "Saia do início e o relógio corre. {0} postes, em ordem."
+gate = "Poste {0} de {1}. Restam {2} s."
+ten = "10 segundos."
