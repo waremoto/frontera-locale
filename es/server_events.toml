@@ -358,3 +358,9 @@ later = "ahora no hay carta inicial."
 received = "recibiste tu carta inicial."
 here = "aquí no hay carta inicial."
 usage = "uso /cards starter 4001|4002|4006"
+
+[msg.holdout]
+start = "Aguanta. No van a dejar de venir."
+half = "Mitad. Cada vez responden más."
+thirty = "30 segundos."
+ten = "10 segundos."

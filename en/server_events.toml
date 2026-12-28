@@ -358,3 +358,9 @@ later = "no starter card right now."
 received = "starter card received."
 here = "no starter card here."
 usage = "usage /cards starter 4001|4002|4006"
+
+[msg.holdout]
+start = "Hold out. They will not stop coming."
+half = "Halfway. More are answering."
+thirty = "30 seconds."
+ten = "10 seconds."

@@ -142,3 +142,14 @@ thanks = "Él llevaba este anillo todos los días.\nDebe estar en una mano viva.
 [npc.moro]
 win = "Ahí está la campana, y sigues en pie.\nEl cementerio está en calma esta noche."
 loss = "Esta noche tomaron el cementerio.\nLa campana nunca sonó."
+
+[npc.dalla]
+ask = "Allá afuera, un grito trae diez.\n¿Dónde vas a resistir?"
+meadow = "La pradera de porings"
+goblin = "El campo goblin"
+kobold = "El campo kobold"
+meadow_title = "Resiste en la pradera"
+goblin_title = "Resiste en el campo goblin"
+kobold_title = "Resiste en el campo kobold"
+blurb = "Sigue vivo hasta que calle el cuerno.\nLos llamados solo crecen."
+busy = "Ahora no.\nVuelve cuando tengas las manos libres."
