@@ -165,3 +165,6 @@ ranks = "Drill first. Then the wall.\nTake the rank?"
 
 [ledger.quest.peco_trial]
 title = "Ride a Peco to the south field"
+
+[ledger.quest.nilo_watch]
+title = "Nilo's Watch"

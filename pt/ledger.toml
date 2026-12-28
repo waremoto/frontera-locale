@@ -160,3 +160,6 @@ ranks = "Primeiro o Treino. Depois a muralha.\nAceita o rank?"
 
 [ledger.quest.peco_trial]
 title = "Cavalgue um Peco até o campo sul"
+
+[ledger.quest.nilo_watch]
+title = "A vigia de Nilo"

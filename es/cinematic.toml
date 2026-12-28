@@ -20,3 +20,7 @@ good_eyes = "Buen ojo, amigo."
 [ui.cinematic.bells]
 ask = "¿Oíste las campanas en la fuente?"
 answer = "¿Campanas? Nadie las toca hace años."
+
+[ui.cinematic.nilo]
+dawn = "El alba. Y el camino sigue siendo nuestro."
+brask = "¿Toda la noche? Hum. Tú ganas, Nilo."

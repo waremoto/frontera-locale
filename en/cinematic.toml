@@ -20,3 +20,7 @@ good_eyes = "Good eyes, friend."
 [ui.cinematic.bells]
 ask = "Did you hear the bells at the fountain?"
 answer = "Bells? Nobody has rung them in years."
+
+[ui.cinematic.nilo]
+dawn = "Dawn. And the road is still ours."
+brask = "Held all night? Hmph. You win, Nilo."

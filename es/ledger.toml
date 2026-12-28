@@ -160,3 +160,6 @@ ranks = "Primero el Simulacro. Luego la muralla.\n¿Tomas el rango?"
 
 [ledger.quest.peco_trial]
 title = "Monta un Peco hasta el campo sur"
+
+[ledger.quest.nilo_watch]
+title = "La guardia de Nilo"
