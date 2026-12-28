@@ -153,3 +153,44 @@ goblin_title = "Resista no campo goblin"
 kobold_title = "Resista no campo kobold"
 blurb = "Fique vivo até a trombeta calar.\nOs chamados só crescem."
 busy = "Agora não.\nVolte com as mãos livres."
+
+# Built-in minigame givers (QuestGiverNpc, MinigameChallengeDef.BuiltIn): npc.challenge.<challenge id, - as _>.<part>.
+# Two lines of 60 characters at most. {0} is the challenge's title.
+[npc.challenge]
+play = "Jogar {0}"
+later = "Talvez depois"
+sign = "Assinar o livro"
+find_rival = "Buscar rival"
+practice = "Praticar"
+try = "Quer tentar {0}?"
+
+[npc.challenge.zombie_rush]
+title = "Horda zumbi"
+blurb = "Os mortos andam em Payon.\nResista e encadeie abates com estilo."
+greeting = "À noite eles saem das covas velhas.\nAcha que consegue defender a aldeia?"
+
+[npc.challenge.stormbreak]
+title = "Quebra-tormenta"
+blurb = "Dois magos entram na ponte.\nMolde o campo e lute pela maior pontuação."
+greeting = "A Tábua Reserva. Um teste de campo.\nA torre assinou. A ponte continua no rio."
+ready = "Ainda inteiro? O livro está aberto."
+cleared = "Seu nome está no livro. Pegue uma toalha seca."
+
+[npc.challenge.stormbreak_practice]
+title = "Treino de Quebra-tormenta"
+blurb = "Enfrente o mago de treino da torre.\nEsta rodada não conta para o ranking."
+
+[npc.challenge.tower_purge]
+title = "Purga da torre"
+blurb = "Resista até o sino.\nEncadeie abates com estilo."
+greeting = "As lâmpadas de baixo apagaram de novo.\nMantenha uma acesa até o sino."
+
+[npc.challenge.tower_skeet]
+title = "Tiro na torre"
+blurb = "Resista até o sino.\nEncadeie acertos em alvos voadores."
+greeting = "Os morcegos dormem acima do sino.\nLimpe o ar até ele tocar."
+
+[npc.challenge.tower_ascent]
+title = "Subida da torre"
+blurb = "Chegue às três balizas de guarda.\nAlcance a última antes do tempo acabar."
+greeting = "Três luzes de guarda marcam a rota.\nAcenda-as antes que a névoa desça."

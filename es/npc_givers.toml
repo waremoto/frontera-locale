@@ -153,3 +153,44 @@ goblin_title = "Resiste en el campo goblin"
 kobold_title = "Resiste en el campo kobold"
 blurb = "Sigue vivo hasta que calle el cuerno.\nLos llamados solo crecen."
 busy = "Ahora no.\nVuelve cuando tengas las manos libres."
+
+# Built-in minigame givers (QuestGiverNpc, MinigameChallengeDef.BuiltIn): npc.challenge.<challenge id, - as _>.<part>.
+# Two lines of 60 characters at most. {0} is the challenge's title.
+[npc.challenge]
+play = "Jugar {0}"
+later = "Quizás luego"
+sign = "Firmar el libro"
+find_rival = "Buscar rival"
+practice = "Practicar"
+try = "¿Te animas con {0}?"
+
+[npc.challenge.zombie_rush]
+title = "Oleada zombi"
+blurb = "Los muertos caminan en Payon.\nResiste y encadena bajas con estilo."
+greeting = "De noche salen de las tumbas viejas.\n¿Crees que puedes defender la aldea?"
+
+[npc.challenge.stormbreak]
+title = "Rompetormentas"
+blurb = "Dos magos entran al puente.\nModela el campo y pelea por el mejor puntaje."
+greeting = "El Tablón de Repuesto. Una prueba de campo.\nLa torre firmó. El puente sigue en el río."
+ready = "¿Sigues de una pieza? El libro está abierto."
+cleared = "Tu nombre está en el libro. Toma una toalla seca."
+
+[npc.challenge.stormbreak_practice]
+title = "Práctica de Rompetormentas"
+blurb = "Enfrenta al mago de práctica de la torre.\nEsta ronda no cuenta para el ranking."
+
+[npc.challenge.tower_purge]
+title = "Purga de la torre"
+blurb = "Resiste hasta la campana.\nEncadena bajas con estilo."
+greeting = "Las lámparas de abajo se apagaron otra vez.\nMantén una encendida hasta la campana."
+
+[npc.challenge.tower_skeet]
+title = "Tiro en la torre"
+blurb = "Resiste hasta la campana.\nEncadena aciertos a blancos en vuelo."
+greeting = "Los murciélagos duermen sobre la campana.\nDespeja el aire hasta que suene."
+
+[npc.challenge.tower_ascent]
+title = "Ascenso de la torre"
+blurb = "Llega a las tres balizas de guarda.\nAlcanza la última antes de que se acabe el tiempo."
+greeting = "Tres luces de guarda marcan la ruta.\nEnciéndelas antes de que baje la niebla."

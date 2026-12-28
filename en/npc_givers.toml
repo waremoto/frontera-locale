@@ -153,3 +153,44 @@ goblin_title = "Hold the Goblin Field"
 kobold_title = "Hold the Kobold Field"
 blurb = "Stay alive till the horn stops.\nThe calls only grow."
 busy = "Not now.\nCome back when your hands are free."
+
+# Built-in minigame givers (QuestGiverNpc, MinigameChallengeDef.BuiltIn): npc.challenge.<challenge id, - as _>.<part>.
+# Two lines of 60 characters at most. {0} is the challenge's title.
+[npc.challenge]
+play = "Play {0}"
+later = "Maybe later"
+sign = "Sign the book"
+find_rival = "Find rival"
+practice = "Practice"
+try = "Care to try {0}?"
+
+[npc.challenge.zombie_rush]
+title = "Zombie Rush"
+blurb = "The dead are walking in Payon.\nHold out and chain kills for style."
+greeting = "They come up through the old graves at night.\nThink you can hold the village?"
+
+[npc.challenge.stormbreak]
+title = "Stormbreak"
+blurb = "Two wizards enter the bridge.\nShape the field and fight for the highest score."
+greeting = "The Spare Plank. One field test.\nThe tower signed off. The bridge is still in the river."
+ready = "Still in one piece? The book is open."
+cleared = "Your name's in the inspection book. Take a dry towel."
+
+[npc.challenge.stormbreak_practice]
+title = "Stormbreak Practice"
+blurb = "Face the tower's sparring wizard.\nThis round is unranked."
+
+[npc.challenge.tower_purge]
+title = "Tower Purge"
+blurb = "Hold out till the bell.\nChain kills for style."
+greeting = "The lower lamps went out again.\nKeep one lit till the bell."
+
+[npc.challenge.tower_skeet]
+title = "Tower Skeet"
+blurb = "Hold out till the bell.\nChain hits on flying targets."
+greeting = "The bats roost above the bell.\nClear the air till it rings."
+
+[npc.challenge.tower_ascent]
+title = "Tower Ascent"
+blurb = "Land at all three ward beacons.\nReach the last before time runs out."
+greeting = "Three ward lights mark the route.\nLight them before the fog rolls in."
