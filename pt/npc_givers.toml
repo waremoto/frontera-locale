@@ -119,6 +119,7 @@ prize = "A velha Guarda de Nilo"
 board_empty = "O quadro está em branco esta noite."
 
 [npc.apprentice]
+name = "Acendedor Iven"
 ask = "PROCURA-SE: minha aprendiz, Pim. Subiu a\ntorre com uma lamparina só. - Iven"
 accept = "Vou procurar por ela"
 brief = "Três andares, três guardiões.\nVença cada prova e ouça o que eles viram."

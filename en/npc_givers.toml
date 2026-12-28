@@ -119,6 +119,7 @@ prize = "Nilo's old Guard"
 board_empty = "The board is blank tonight."
 
 [npc.apprentice]
+name = "Lamplighter Iven"
 ask = "MISSING: my apprentice, Pim. She went up\nthe tower with one lamp. - Iven"
 accept = "I will look for her"
 brief = "Three floors, three keepers.\nWin each trial and hear what they saw."
