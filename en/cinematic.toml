@@ -23,7 +23,7 @@ answer = "Bells? Nobody has rung them in years."
 
 [ui.cinematic.nilo]
 dawn = "Dawn. And the road is still ours."
-brask = "Held all night? Hmph. You win, Nilo."
+brask = "Held all night? Hmph, you win, Nilo."
 
 [ui.cinematic.apprentice]
 oil = "Her lamp oil, there on the stairs. She went up."
@@ -34,6 +34,6 @@ sorry = "I'm sorry, master Iven."
 home = "The lamps can wait. You are home."
 
 [ui.cinematic.moro]
-bell = "There's the bell. Go on, Sana. It's quiet."
+bell = "There's the bell. Go on, Sana, it's quiet."
 quiet = "It is quiet. I can hear you again, love."
 goodbye = "Goodnight. I will come again tomorrow."

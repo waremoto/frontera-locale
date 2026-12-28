@@ -23,7 +23,7 @@ answer = "¿Campanas? Nadie las toca hace años."
 
 [ui.cinematic.nilo]
 dawn = "El alba. Y el camino sigue siendo nuestro."
-brask = "¿Toda la noche? Hum. Tú ganas, Nilo."
+brask = "¿Toda la noche? Hum, tú ganas, Nilo."
 
 [ui.cinematic.apprentice]
 oil = "Su aceite, ahí en la escalera. Subió."
@@ -34,6 +34,6 @@ sorry = "Perdón, maestro Iven."
 home = "Las lámparas pueden esperar. Estás en casa."
 
 [ui.cinematic.moro]
-bell = "Ahí está la campana. Ve, Sana. Hay calma."
+bell = "Ahí está la campana. Ve, Sana, hay calma."
 quiet = "Hay calma. Te vuelvo a oír, amor."
 goodbye = "Buenas noches. Volveré mañana."

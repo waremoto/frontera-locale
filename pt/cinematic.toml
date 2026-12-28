@@ -23,7 +23,7 @@ answer = "Sinos? Ninguém os toca há anos."
 
 [ui.cinematic.nilo]
 dawn = "Amanheceu. E a estrada ainda é nossa."
-brask = "A noite inteira? Hum. Você venceu, Nilo."
+brask = "A noite inteira? Hum, você venceu, Nilo."
 
 [ui.cinematic.apprentice]
 oil = "O óleo dela, ali na escada. Ela subiu."
@@ -34,6 +34,6 @@ sorry = "Desculpe, mestre Iven."
 home = "As lamparinas podem esperar. Você está em casa."
 
 [ui.cinematic.moro]
-bell = "Aí está o sino. Vá, Sana. Está tudo calmo."
+bell = "Aí está o sino. Vá, Sana, está tudo calmo."
 quiet = "Está calmo. Consigo ouvir você de novo, amor."
 goodbye = "Boa noite. Eu volto amanhã."
