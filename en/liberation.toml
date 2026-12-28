@@ -4,6 +4,6 @@
 # — see NpcLocaleParityTests. Read by GameConfig/ServerData/Script/Npcs/OpenPath/LiberationPlaques.txt.
 
 [liberation]
-intro = "The city stands again because people like you fought for it. I have one gift left from the old order — pick what calls to you."
-none_qualify = "I have nothing left to teach you right now — you already carry everything I could offer, or you are not yet ready for what remains. Come back when that changes."
+intro = "You helped this city stand again. Choose a gift from the old order."
+none_qualify = "I have nothing to teach you yet. Come back when you are ready."
 granted = "Learn it well. The city will not forget what you did here."

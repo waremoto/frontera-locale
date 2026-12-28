@@ -3,6 +3,6 @@
 # rich-text tags — see NpcLocaleParityTests.
 
 [liberation]
-intro = "A cidade se ergue de novo porque pessoas como você lutaram por ela. Ainda tenho um último presente da velha ordem — escolha o que fala mais alto para você."
-none_qualify = "Não tenho mais nada para te ensinar agora — você já carrega tudo que eu poderia oferecer, ou ainda não está pronto para o que resta. Volte quando isso mudar."
+intro = "Você ajudou a reerguer a cidade. Escolha um presente da antiga ordem."
+none_qualify = "Ainda não posso ensinar nada. Volte quando estiver pronto."
 granted = "Aprenda bem. A cidade não vai esquecer o que você fez aqui."
