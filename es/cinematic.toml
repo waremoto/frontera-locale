@@ -24,3 +24,11 @@ answer = "¿Campanas? Nadie las toca hace años."
 [ui.cinematic.nilo]
 dawn = "El alba. Y el camino sigue siendo nuestro."
 brask = "¿Toda la noche? Hum. Tú ganas, Nilo."
+
+[ui.cinematic.apprentice]
+oil = "Su aceite, ahí en la escalera. Subió."
+bell = "¿Una chica con una lámpara? Pasó junto a mi campana."
+there = "Ahí está. Llévala abajo con Iven."
+top = "Solo quería encender la de arriba."
+sorry = "Perdón, maestro Iven."
+home = "Las lámparas pueden esperar. Estás en casa."

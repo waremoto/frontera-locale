@@ -24,3 +24,11 @@ answer = "Bells? Nobody has rung them in years."
 [ui.cinematic.nilo]
 dawn = "Dawn. And the road is still ours."
 brask = "Held all night? Hmph. You win, Nilo."
+
+[ui.cinematic.apprentice]
+oil = "Her lamp oil, there on the stairs. She went up."
+bell = "A girl with a lamp? She climbed past my bell."
+there = "There she is. Take her down to Iven."
+top = "I only wanted to light the top one."
+sorry = "I'm sorry, master Iven."
+home = "The lamps can wait. You are home."
