@@ -199,7 +199,7 @@ greeting = "Três luzes de guarda marcam a rota.\nAcenda-as antes que a névoa d
 # Geffen Fair stands. Two lines of 60 characters at most.
 [npc.tavi]
 title = "A carta do Tavi"
-blurb = "Corra a ronda do Tavi pela cidade.\nCinco postes em ordem. Ele leva 17 s."
+blurb = "Corra a ronda do Tavi pela cidade.\nCinco postes em ordem. Ele leva 21 s."
 ask = "Tavi jurou: vença minha ronda e eu envio a carta.\nNinguém conseguiu. Você corre?"
 accept = "Vou correr a ronda dele"
 brief = "Cinco postes, em ordem, até esta caixa.\nCorra e salte. Ele faz isso."
