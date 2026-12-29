@@ -34,6 +34,6 @@ sorry = "Desculpe, mestre Iven."
 home = "As lamparinas podem esperar. Você está em casa."
 
 [ui.cinematic.moro]
-bell = "Aí está o sino. Vá, Sana, está tudo calmo."
+bell = "Aí está o sino. Vá, Sana; está tudo calmo."
 quiet = "Está calmo. Consigo ouvir você de novo, amor."
 goodbye = "Boa noite. Eu volto amanhã."

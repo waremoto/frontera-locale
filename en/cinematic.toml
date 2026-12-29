@@ -34,6 +34,6 @@ sorry = "I'm sorry, master Iven."
 home = "The lamps can wait. You are home."
 
 [ui.cinematic.moro]
-bell = "There's the bell. Go on, Sana, it's quiet."
+bell = "There's the bell. Go on, Sana; it's quiet."
 quiet = "It is quiet. I can hear you again, love."
 goodbye = "Goodnight. I will come again tomorrow."
