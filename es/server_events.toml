@@ -157,6 +157,7 @@ target_away = "{0} no está en el mundo."
 target_cannot = "{0} no puede batirse: {1}."
 clash_unavailable = "Clash no está disponible aquí."
 one_busy = "uno de los dos ya está en cola o confirmando."
+one_entering = "uno de los dos está entrando a Clash."
 challenged = "retaste a {0}; tiene {1} s para /cards accept."
 forfeit = "abandonas el duelo."
 left_queue = "saliste de la cola."
@@ -224,6 +225,12 @@ ranked_players_only = "El Clash clasificatorio es para jugadores."
 ranked_rating = "Puntuación de Clash clasificatorio: {0}"
 ranked_unavailable = "El Clash clasificatorio no está disponible."
 entering = "Estás entrando al Clash."
+
+[msg.card_club]
+unavailable = "Mesa no disponible."
+deal_failed = "No pude repartir. Intenta de nuevo."
+all_three = "3/3 · ¡Venciste a los tres habituales!"
+stamp = "{0}/3 · ¡Sello del club: {1}!"
 
 [msg.poker]
 prefix = "Poker: {0}"

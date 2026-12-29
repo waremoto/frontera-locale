@@ -157,6 +157,7 @@ target_away = "{0} is not in the world."
 target_cannot = "{0} cannot duel: {1}."
 clash_unavailable = "Clash is not available here."
 one_busy = "one of you is already queued or in a ready check."
+one_entering = "one of you is entering Clash."
 challenged = "challenged {0}; they have {1} seconds to /cards accept."
 forfeit = "you forfeit the duel."
 left_queue = "you left the queue."
@@ -224,6 +225,12 @@ ranked_players_only = "Ranked Clash is for players."
 ranked_rating = "Ranked Clash rating: {0}"
 ranked_unavailable = "Ranked Clash is unavailable."
 entering = "You are entering Clash."
+
+[msg.card_club]
+unavailable = "Table unavailable."
+deal_failed = "Couldn't deal. Try again."
+all_three = "3/3 · You beat all three regulars!"
+stamp = "{0}/3 · Club stamp: {1}!"
 
 [msg.poker]
 prefix = "Poker: {0}"
