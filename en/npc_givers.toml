@@ -199,7 +199,7 @@ greeting = "Three ward lights mark the route.\nLight them before the fog rolls i
 # Geffen Fair stands. Two lines of 60 characters at most.
 [npc.tavi]
 title = "Tavi's Letter"
-blurb = "Run Tavi's round through town.\nFive posts in order. He does it in 21 s."
+blurb = "Run Tavi's round through town.\nFive posts in order. He does it in 17 s."
 ask = "Tavi swore: beat my round and I post the letter.\nNobody has. Will you run it?"
 accept = "I will run his round"
 brief = "Five posts, in order, back to this box.\nDash and jump. He does."
